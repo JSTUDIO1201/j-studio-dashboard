@@ -1,0 +1,26 @@
+{
+  "name": "J STUDIO 업무 대시보드",
+  "short_name": "J STUDIO",
+  "description": "J STUDIO 전자책 판매·정산·발행 진행 대시보드",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6FA",
+  "theme_color": "#1E293B",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
