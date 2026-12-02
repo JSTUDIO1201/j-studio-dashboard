@@ -49,7 +49,16 @@ main{padding:14px 14px 10px}
 .bar{display:flex;height:9px;border-radius:999px;overflow:hidden;background:#EEF2F7;gap:2px}
 .bar i{display:block;height:100%}
 .legend{display:flex;gap:12px;margin-top:10px;font-size:11px;color:var(--muted);flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:7px;height:7px;border-radius:2px;display:inline-block;flex:none}
 .legend b{color:var(--ink)}
+/* 플랫폼별 진행 바 (KDP · Gumroad) */
+.plat + .plat{margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+.plat .hero-h{margin-bottom:9px;flex-wrap:wrap;gap:2px 8px}
+.plat .hero-h span{white-space:normal}
+.ptag{font-size:10.5px;font-weight:700;color:var(--muted);margin-left:1px}
+.pstat{font-size:11px;color:var(--muted);margin-top:9px;line-height:1.45}
+.pstat b{color:var(--ink);font-weight:700}
 .vline{font-size:10.5px;color:var(--muted);margin-top:9px;line-height:1.45}
 .gline{margin-top:9px;padding-top:9px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);line-height:1.45}
 .gline b{color:var(--ink);font-weight:700}
@@ -191,9 +200,10 @@ function monthDay(dateStr){
 }
 
 /* ── 컬러링북 발행 진행 (coloring 배열에서 동적 계산) ── */
-function entryState(s){
+function platState(s){
   s = String(s || '');
-  if (/live|판매 중/i.test(s)) return 'live';
+  if (/비공개|초안|draft|unpublished/i.test(s)) return 'wait';
+  if (/live|판매 ?중|발행|공개/i.test(s)) return 'live';
   if (/review|심사/i.test(s)) return 'review';
   return 'wait';
 }
@@ -208,42 +218,48 @@ function volInfo(c){
 }
 function volText(list, want){
   var vs = [];
-  list.forEach(function(c){ var v = volInfo(c); if (v && entryState(c.status) === want) vs.push(v); });
+  list.forEach(function(c){
+    var v = volInfo(c);
+    if (v && platState(c.status) === want) vs.push(v);
+  });
   if (!vs.length) return '';
-  var multi = false;
-  vs.forEach(function(v){ if (v.series !== vs[0].series) multi = true; });
-  if (multi) {
-    var order = [], groups = {};
-    vs.forEach(function(v){
-      if (!groups[v.series]) { groups[v.series] = []; order.push(v.series); }
-      groups[v.series].push(v);
-    });
-    return order.map(function(s){
-      var g = groups[s];
-      var lb = s + ' Vol. ' + g.map(function(v){ return v.n; }).join('·');
-      if (want === 'wait') {
-        var d = '';
-        for (var i = 0; i < g.length && !d; i++) d = noteDate(g[i].note);
-        if (d) lb += ' (' + d + ')';
-      }
-      return lb;
-    }).join(' · ');
-  }
-  var label = 'Vol. ' + vs.map(function(v){ return v.n; }).join('·');
-  if (want === 'wait') {
-    var dt = '';
-    for (var i = 0; i < vs.length && !dt; i++) dt = noteDate(vs[i].note);
-    if (dt) label += ' (' + dt + ')';
-  }
-  return label;
+  var order = [], groups = {};
+  vs.forEach(function(v){
+    if (!groups[v.series]) { groups[v.series] = []; order.push(v.series); }
+    groups[v.series].push(v);
+  });
+  return order.map(function(s){
+    var g = groups[s];
+    return (order.length > 1 ? s + ' ' : '') + 'Vol. ' + g.map(function(v){
+      var d = want === 'wait' ? noteDate(v.note) : '';
+      return v.n + (d ? '(' + d + ')' : '');
+    }).join('·');
+  }).join(' · ');
 }
 function coloringStats(d){
   var all = d.coloring || [];
   var kdp = [], gm = [];
   all.forEach(function(c){
-    var p = String(c.platform || '');
-    if (/KDP|Amazon/i.test(p)) kdp.push(c);
-    else if (/Gumroad/i.test(p)) gm.push(c);
+    if (/KDP|Amazon/i.test(String(c.platform || ''))) kdp.push(c);
+    else gm.push(c);
+  });
+  var kLive = 0, kReview = 0, kWait = 0;
+  kdp.forEach(function(c){
+    var st = platState(c.status);
+    if (st === 'live') kLive++;
+    else if (st === 'review') kReview++;
+    else kWait++;
+  });
+  var gLive = 0, gReview = 0, gWait = 0, gViews = 0, gSales = 0, gFree = 0, gWaitNames = [], gReviewNames = [];
+  gm.forEach(function(c){
+    var st = platState(c.status);
+    var nm = String(c.name || '').replace(/\s*\([^)]*\)\s*$/, '');
+    if (st === 'live') gLive++;
+    else if (st === 'review') { gReview++; gReviewNames.push(nm); }
+    else { gWait++; gWaitNames.push(nm); }
+    gViews += (Number(c.views) || 0);
+    if (/^\$?0/.test(String(c.price || '').trim())) gFree += (Number(c.sales) || 0);
+    else gSales += (Number(c.sales) || 0);
   });
   var seen = {}, vols = 0;
   all.forEach(function(c){
@@ -251,25 +267,53 @@ function coloringStats(d){
     if (!v) return;
     var k = v.series.toLowerCase() + '#' + v.n;
     if (seen[k]) return;
-    seen[k] = 1;
-    vols++;
+    seen[k] = 1; vols++;
   });
-  var live = 0, review = 0, wait = 0;
-  kdp.forEach(function(c){
-    var st = entryState(c.status);
-    if (st === 'live') live++;
-    else if (st === 'review') review++;
-    else wait++;
-  });
-  if (!vols) vols = live + review + wait;
-  var den = Math.max(vols, live + review + wait);
-  var gmLive = 0, gmViews = 0;
-  gm.forEach(function(c){
-    if (entryState(c.status) === 'live') gmLive++;
-    gmViews += (Number(c.views) || 0);
-  });
-  return {kdp: kdp, gm: gm, vols: vols, live: live, review: review, wait: wait,
-    rest: Math.max(0, den - live - review - wait), den: den, gmLive: gmLive, gmViews: gmViews};
+  var kTotal = Math.max(vols, kLive + kReview + kWait);
+  if (!kTotal) kTotal = kdp.length;
+  return {kdp: kdp, gm: gm, kVols: vols,
+    kLive: kLive, kReview: kReview, kWait: kWait, kRest: Math.max(0, kTotal - kLive - kReview - kWait), kTotal: kTotal,
+    gLive: gLive, gReview: gReview, gWait: gWait, gWaitNames: gWaitNames, gReviewNames: gReviewNames,
+    gTotal: Math.max(gm.length, gLive + gReview + gWait), gViews: gViews, gSales: gSales, gFree: gFree};
+}
+
+/* ── 컬러링북 진행 카드: Amazon KDP(페이퍼백) + Gumroad(디지털 PDF) 두 그래프 ── */
+function coloringCard(d){
+  var cs = coloringStats(d);
+  function seg(n, total, color){
+    var w = Math.max(0, Math.min(100, ((Number(n) || 0) / (Number(total) || 1)) * 100));
+    return w ? '<i style="width:' + w + '%;background:' + color + '"></i>' : '';
+  }
+  var html = '<div class="card">';
+
+  /* Amazon KDP (페이퍼백) */
+  html += '<div class="plat"><div class="hero-h"><b>Amazon KDP <span class="ptag">(페이퍼백)</span></b><span>발행 ' + cs.kLive + ' · 심사 ' + cs.kReview + ' · 대기 ' + cs.kWait + '</span></div>';
+  html += '<div class="bar">' + seg(cs.kLive, cs.kTotal, '#12A150') + seg(cs.kReview, cs.kTotal, '#E8A317') + seg(cs.kWait, cs.kTotal, '#D7DEE7') + seg(cs.kRest, cs.kTotal, '#9AB6E8') + '</div>';
+  html += '<div class="legend"><span><i style="background:#12A150"></i><b>Live</b> ' + cs.kLive + '권</span>';
+  html += '<span><i style="background:#E8A317"></i><b>심사 중</b> ' + cs.kReview + '권</span>';
+  html += '<span><i style="background:#D7DEE7"></i><b>등록 대기</b> ' + cs.kWait + '권</span>';
+  if (cs.kRest > 0) html += '<span><i style="background:#9AB6E8"></i><b>등록 전</b> ' + cs.kRest + '권</span>';
+  html += '</div>';
+  var kd = [];
+  if (cs.kReview) kd.push('심사 중 ' + volText(cs.kdp, 'review'));
+  if (cs.kWait) kd.push('등록 대기 ' + volText(cs.kdp, 'wait'));
+  if (kd.length) html += '<div class="vline">' + esc(kd.join(' · ')) + '</div>';
+  html += '</div>';
+
+  /* Gumroad (디지털 PDF) */
+  html += '<div class="plat"><div class="hero-h"><b>Gumroad <span class="ptag">(디지털 PDF)</span></b><span>라이브 ' + cs.gLive + (cs.gReview ? ' · 심사 ' + cs.gReview : '') + (cs.gWait ? ' · 대기 ' + cs.gWait : '') + '</span></div>';
+  html += '<div class="bar">' + seg(cs.gLive, cs.gTotal, '#12A150') + seg(cs.gReview, cs.gTotal, '#E8A317') + seg(cs.gWait, cs.gTotal, '#D7DEE7') + '</div>';
+  html += '<div class="legend"><span><i style="background:#12A150"></i><b>Live</b> ' + cs.gLive + '개</span>';
+  if (cs.gReview > 0) html += '<span><i style="background:#E8A317"></i><b>심사 중</b> ' + cs.gReview + '개</span>';
+  if (cs.gWait > 0) html += '<span><i style="background:#D7DEE7"></i><b>대기·비공개</b> ' + cs.gWait + '개</span>';
+  html += '</div>';
+  html += '<div class="pstat">라이브 <b>' + cs.gLive + '개</b> · 조회 <b>' + cs.gViews.toLocaleString('ko-KR') + '회</b> · 판매 <b>' + cs.gSales.toLocaleString('ko-KR') + '건</b>' + (cs.gFree > 0 ? ' · 무료 <b>' + cs.gFree.toLocaleString('ko-KR') + '건</b>' : '') + '</div>';
+  if (cs.gReviewNames.length) html += '<div class="vline">심사 중 ' + esc(cs.gReviewNames.join(', ')) + '</div>';
+  if (cs.gWaitNames.length) html += '<div class="vline">대기·비공개 ' + esc(cs.gWaitNames.join(', ')) + '</div>';
+  html += '</div>';
+
+  html += '</div>';
+  return html;
 }
 
 function viewSummary(d){
@@ -298,21 +342,8 @@ function viewSummary(d){
 
   var cs = coloringStats(d);
   if (cs.kdp.length || cs.gm.length) {
-    var cpct = function(n){ return Math.max(0, Math.min(100, (n / (cs.den || 1)) * 100)); };
-    html += '<div class="sect">컬러링북 · ' + cs.vols + '권<em>KDP ' + cs.kdp.length + ' · Gumroad ' + cs.gm.length + '개</em></div>';
-    html += '<div class="card"><div class="hero-h"><b>발행 진행</b><span>발행 ' + cs.live + ' · 심사 ' + cs.review + ' · 대기 ' + cs.wait + '</span></div>';
-    html += '<div class="bar"><i style="width:' + cpct(cs.live) + '%;background:#12A150"></i><i style="width:' + cpct(cs.review) + '%;background:#E8A317"></i><i style="width:' + cpct(cs.wait) + '%;background:#D7DEE7"></i>';
-    if (cs.rest > 0) html += '<i style="width:' + cpct(cs.rest) + '%;background:#9AB6E8"></i>';
-    html += '</div>';
-    html += '<div class="legend"><span><b>Live</b> ' + cs.live + '권</span><span><b>심사 중</b> ' + cs.review + '권</span><span><b>등록 대기</b> ' + cs.wait + '권</span>';
-    if (cs.rest > 0) html += '<span><b>KDP 등록 전</b> ' + cs.rest + '권</span>';
-    html += '</div>';
-    var cdet = [];
-    if (cs.review) cdet.push('심사 중 ' + volText(cs.kdp, 'review'));
-    if (cs.wait) cdet.push('등록 대기 ' + volText(cs.kdp, 'wait'));
-    if (cdet.length) html += '<div class="vline">' + esc(cdet.join(' · ')) + '</div>';
-    if (cs.gm.length) html += '<div class="gline">Gumroad <b>라이브 ' + cs.gmLive + '개</b> · 조회 <b>' + cs.gmViews + '회</b></div>';
-    html += '</div>';
+    html += '<div class="sect">컬러링북 · ' + cs.kVols + '권<em>Amazon KDP ' + cs.kdp.length + ' · Gumroad ' + cs.gm.length + '개</em></div>';
+    html += coloringCard(d);
   }
 
   if (s.next_kdp_date) {
