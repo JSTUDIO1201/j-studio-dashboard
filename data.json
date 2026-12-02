@@ -130,6 +130,61 @@
         "views": 2,
         "sales": 1,
         "note": "$0 다운로드 2회 (12/1 16:26 포함)"
+      },
+      {
+        "name": "Cozy Forest Vol. 1 (디지털 PDF)",
+        "platform": "Gumroad",
+        "price": "$4.99",
+        "status": "Live",
+        "isbn": "",
+        "link": "https://kejinny.gumroad.com/l/cozy-forest-vol1",
+        "views": 0,
+        "sales": 0,
+        "note": "게시 완료 · 47p PDF · 12/2 공개"
+      },
+      {
+        "name": "Cozy Forest Vol. 2 (디지털 PDF)",
+        "platform": "Gumroad",
+        "price": "$4.99",
+        "status": "Live",
+        "isbn": "",
+        "link": "https://kejinny.gumroad.com/l/cozy-forest-vol2",
+        "views": 0,
+        "sales": 0,
+        "note": "게시 완료 · 47p PDF · 12/2 공개"
+      },
+      {
+        "name": "Cozy Forest Vol. 3 (디지털 PDF)",
+        "platform": "Gumroad",
+        "price": "$4.99",
+        "status": "Live",
+        "isbn": "",
+        "link": "https://kejinny.gumroad.com/l/cozy-forest-vol3",
+        "views": 0,
+        "sales": 0,
+        "note": "게시 완료 · 47p PDF · 겨울·크리스마스 장면 포함"
+      },
+      {
+        "name": "Cozy Forest 1~3권 합본 번들",
+        "platform": "Gumroad",
+        "price": "$9.99",
+        "status": "Live",
+        "isbn": "",
+        "link": "https://kejinny.gumroad.com/l/cozy-forest-bundle",
+        "views": 0,
+        "sales": 0,
+        "note": "135장 3권 묶음 · 개별 대비 33% 할인"
+      },
+      {
+        "name": "Cozy Forest 무료 샘플 5장",
+        "platform": "Gumroad",
+        "price": "$0+",
+        "status": "Live",
+        "isbn": "",
+        "link": "https://kejinny.gumroad.com/l/cozy-forest-free-sample",
+        "views": 0,
+        "sales": 0,
+        "note": "$0+ · 5장 샘플 PDF · 12/2 공개"
       }
     ],
     "note": "유료 판매 0건 · 무료 샘플 $0 1건(12/1 16:26) · 조회 9는 대부분 자동 점검 브라우저 방문 추정 · 12/2 10:00 확인 변동 없음"
