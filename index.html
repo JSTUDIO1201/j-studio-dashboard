@@ -452,7 +452,9 @@ function viewColoring(d){
   var all = d.coloring || [];
   var kdp = all.filter(function(c){ return /KDP|Amazon/i.test(c.platform); });
   var gm = all.filter(function(c){ return /Gumroad/i.test(c.platform); });
-  var html = '<div class="sect">Amazon KDP (페이퍼백)</div><div class="card">';
+  var html = '<div class="sect">발행 현황<em>Amazon KDP ' + kdp.length + ' · Gumroad ' + gm.length + '</em></div>';
+  html += coloringCard(d);
+  html += '<div class="sect">Amazon KDP (페이퍼백)</div><div class="card">';
   kdp.forEach(function(c){
     html += '<div class="row"><div class="body"><div class="title">' + esc(c.name.replace(' (페이퍼백)','')) + '</div>';
     html += '<div class="concept">' + esc(c.note) + '</div>';
