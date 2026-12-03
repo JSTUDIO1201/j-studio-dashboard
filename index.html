@@ -316,6 +316,73 @@ function coloringCard(d){
   return html;
 }
 
+/* ── 동화책 집계 (Kindle eBook = Amazon KDP 단일 채널) ── */
+function bookStats(d){
+  var list = d.storybooks || [];
+  var live = 0, review = 0, wait = 0, sales = 0, kenp = 0;
+  list.forEach(function(b){
+    var k = platState(b.status);
+    if (k === 'live') live++; else if (k === 'review') review++; else wait++;
+    sales += (Number(b.sales) || 0);
+    kenp += (Number(b.kenp) || 0);
+  });
+  /* 등록 일정: reg_date(일요일) 묶음 = 1주차. 전부 Live인 주차만 완료로 셈 */
+  var batches = {}, order = [];
+  list.forEach(function(b){
+    var dt = String(b.reg_date || '').slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dt)) return;
+    if (!batches[dt]) { batches[dt] = []; order.push(dt); }
+    batches[dt].push(b);
+  });
+  order.sort();
+  var doneWeeks = 0, next = null, later = 0;
+  order.forEach(function(dt){
+    var allLive = batches[dt].every(function(b){ return platState(b.status) === 'live'; });
+    if (allLive) { doneWeeks++; return; }
+    if (!next) {
+      next = {date: dt, vols: batches[dt].map(function(b){ return Number(b.vol) || 0; }).filter(function(v){ return v; })};
+    } else later++;
+  });
+  var total = Math.max(list.length, live + review + wait);
+  return {list: list, total: total, live: live, review: review, wait: wait,
+    sales: sales, kenp: kenp, weeks: order.length, doneWeeks: doneWeeks, next: next, later: later};
+}
+
+/* ── 동화책 진행 카드: Amazon KDP(Kindle eBook) 발행 바 + 주간 등록 일정 바 ── */
+function booksCard(d){
+  var bs = bookStats(d);
+  function seg(n, total, color){
+    var w = Math.max(0, Math.min(100, ((Number(n) || 0) / (Number(total) || 1)) * 100));
+    return w ? '<i style="width:' + w + '%;background:' + color + '"></i>' : '';
+  }
+  var html = '<div class="card">';
+
+  /* Amazon KDP (Kindle eBook) */
+  html += '<div class="plat"><div class="hero-h"><b>Amazon KDP <span class="ptag">(Kindle eBook)</span></b><span>발행 ' + bs.live + ' · 심사 ' + bs.review + ' · 대기 ' + bs.wait + '</span></div>';
+  html += '<div class="bar">' + seg(bs.live, bs.total, '#12A150') + seg(bs.review, bs.total, '#E8A317') + seg(bs.wait, bs.total, '#D7DEE7') + '</div>';
+  html += '<div class="legend"><span><i style="background:#12A150"></i><b>Live</b> ' + bs.live + '권</span>';
+  html += '<span><i style="background:#E8A317"></i><b>심사 중</b> ' + bs.review + '권</span>';
+  html += '<span><i style="background:#D7DEE7"></i><b>등록 대기</b> ' + bs.wait + '권</span></div>';
+  html += '<div class="pstat">누적 판매 <b>' + bs.sales.toLocaleString('ko-KR') + '부</b> · KENP <b>' + bs.kenp.toLocaleString('ko-KR') + 'p</b> · $3.99 · 로열티 70% · KDP Select(KU)</div>';
+  html += '</div>';
+
+  /* 주간 등록 일정 */
+  if (bs.weeks) {
+    var nextTxt = bs.next ? '다음 ' + bs.next.date.slice(5).replace('-', '/') + (bs.next.vols.length ? ' · Vol. ' + bs.next.vols.join('·') : '') : '모든 주차 완료';
+    html += '<div class="plat"><div class="hero-h"><b>등록 일정 <span class="ptag">(주 2권 · 일요일 09:00)</span></b><span>' + bs.doneWeeks + '/' + bs.weeks + '주 완료 · ' + nextTxt + '</span></div>';
+    html += '<div class="bar">' + seg(bs.doneWeeks, bs.weeks, '#12A150') + seg(bs.next ? 1 : 0, bs.weeks, '#2F6FED') + seg(bs.later, bs.weeks, '#9AB6E8') + '</div>';
+    html += '<div class="legend"><span><i style="background:#12A150"></i><b>등록 완료</b> ' + bs.doneWeeks + '주</span>';
+    html += '<span><i style="background:#2F6FED"></i><b>다음 등록</b> ' + (bs.next ? 1 : 0) + '주</span>';
+    html += '<span><i style="background:#9AB6E8"></i><b>이후</b> ' + bs.later + '주</span></div>';
+    if (bs.next) html += '<div class="vline">' + esc(bs.next.date) + ' KDP 등록' + (bs.next.vols.length ? ' · Vol. ' + esc(bs.next.vols.join('·')) : '') + (dday(bs.next.date) ? ' (' + dday(bs.next.date) + ')' : '') + '</div>';
+    html += '</div>';
+  }
+
+  html += '<div class="vline">Gumroad 디지털 PDF · 아직 없음 (동화책은 Kindle eBook으로만 판매 중)</div>';
+  html += '</div>';
+  return html;
+}
+
 function viewSummary(d){
   var s = d.summary || {};
   var sales = (s.kdp_units || 0) + (s.gumroad_paid_sales || 0);
@@ -365,9 +432,8 @@ function viewSummary(d){
 
 function viewBooks(d){
   var list = d.storybooks || [];
-  var rev = 0, wait = 0, live = 0;
-  list.forEach(function(b){ if (/review|심사/i.test(b.status)) rev++; else if (/live|발행/i.test(b.status)) live++; else wait++; });
-  var html = '<div class="chips"><div class="chip"><b>' + list.length + '</b><span>전체</span></div><div class="chip"><b style="color:#0F8A44">' + live + '</b><span>Live</span></div><div class="chip"><b style="color:#B26A00">' + rev + '</b><span>심사 중</span></div><div class="chip"><b style="color:#6B7A8C">' + wait + '</b><span>등록 대기</span></div></div>';
+  var html = '<div class="sect">발행 현황<em>' + list.length + '권 · Live ' + bookStats(d).live + '</em></div>';
+  html += booksCard(d);
   html += '<div class="card">';
   list.forEach(function(b){
     var dd = dday(b.reg_date);
