@@ -94,6 +94,15 @@ main{padding:14px 14px 10px}
 .tl .d span{display:block;color:var(--muted);font-weight:600;font-size:10px;margin-top:2px}
 .tl .c{font-size:12px;line-height:1.45;color:#31414F}
 .done{opacity:.55}
+.tl.done{opacity:.72}
+.tl.done .c{text-decoration:line-through;text-decoration-thickness:1px;text-decoration-color:var(--muted)}
+.callab{font-size:10px;font-weight:800;color:var(--muted);letter-spacing:.25px;margin-top:11px;padding-top:9px;border-top:1px dashed var(--line)}
+.callab:first-child{margin-top:0;padding-top:0;border-top:0}
+.callab + .tl{padding-top:5px}
+.calempty{font-size:11.5px;color:var(--muted);padding:3px 0 1px}
+.caltoggle{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:9px;padding:10px 12px;border:1px dashed #DCE4EE;border-radius:12px;background:#F7F9FC;color:var(--muted);font-family:inherit;font-size:11.5px;font-weight:800;letter-spacing:-.1px;cursor:pointer}
+.caltoggle:active{background:#EAF1FF;color:var(--blue)}
+.caltoggle .ar{font-size:8.5px;color:var(--muted)}
 .state{text-align:center;padding:56px 20px;color:var(--muted);font-size:13px;line-height:1.6}
 .money3{display:grid;grid-template-columns:1fr 1fr 1fr}
 .mcol{padding:0 8px;min-width:0}
@@ -174,6 +183,7 @@ nav button .n{font-size:9px;color:var(--muted);font-weight:700}
 </nav>
 <script>
 var D = null, TAB = 'summary';
+var CAL_UI = { up: false, done: false };
 
 function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 function badge(status){
@@ -475,6 +485,27 @@ function viewColoring(d){
   return html;
 }
 
+function calStamp(v){
+  var m = String(v || '').match(/(\d{4})-(\d{2})-(\d{2})(?:[^\d]*(\d{1,2}):(\d{2}))?/);
+  if (!m) return null;
+  var t = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]), Number(m[4] || 0), Number(m[5] || 0));
+  return isFinite(t.getTime()) ? t.getTime() : null;
+}
+function calSort(list, desc){
+  return list.slice().sort(function(a, b){
+    var x = calStamp(a.date), y = calStamp(b.date);
+    if (x == null && y == null) return 0;
+    if (x == null) return 1;
+    if (y == null) return -1;
+    return desc ? y - x : x - y;
+  });
+}
+function calRow(e){
+  var parts = String(e.date || '').split(' ');
+  return '<div class="tl' + (e.done ? ' done' : '') + '"><div class="d">' + esc(parts[0] || e.date) + '<span>' + esc(parts.slice(1).join(' ')) + '</span></div>' +
+    '<div class="c">' + esc(e.items) + (e.done ? ' ✓' : '') + '</div></div>';
+}
+
 function viewPlan(d){
   var sc = d.schedule || {};
   var html = '';
@@ -488,13 +519,34 @@ function viewPlan(d){
   }
   var cal = sc.calendar || [];
   if (cal.length) {
-    html += '<div class="sect">등록 캘린더</div><div class="card">';
-    cal.forEach(function(e){
-      var parts = String(e.date || '').split(' ');
-      html += '<div class="tl' + (e.done ? ' done' : '') + '"><div class="d">' + esc(parts[0] || e.date) + '<span>' + esc(parts.slice(1).join(' ')) + '</span></div>';
-      html += '<div class="c">' + esc(e.items) + (e.done ? ' ✓' : '') + '</div></div>';
-    });
-    html += '</div>';
+    var calDone = calSort(cal.filter(function(e){ return e.done === true; }), true);   /* 최신 먼저 */
+    var calUp = calSort(cal.filter(function(e){ return e.done !== true; }), false);    /* 가까운 먼저 */
+    var DONE_TOP = 2, UP_TOP = 5;
+    var doneTop = calDone.slice(0, DONE_TOP);
+    var doneRest = calDone.slice(DONE_TOP);
+    var upTop = calUp.slice(0, UP_TOP);
+    var upRest = calUp.slice(UP_TOP);
+    var cl = '';
+    if (doneTop.length) {
+      cl += '<div class="callab">최근 완료</div>';
+      doneTop.forEach(function(e){ cl += calRow(e); });
+    }
+    cl += '<div class="callab">예정</div>';
+    if (upTop.length) upTop.forEach(function(e){ cl += calRow(e); });
+    else cl += '<div class="calempty">예정된 일정이 없어요</div>';
+    if (upRest.length) {
+      if (CAL_UI.up) upRest.forEach(function(e){ cl += calRow(e); });
+      cl += '<button type="button" class="caltoggle" data-cal-toggle="up" aria-expanded="' + (CAL_UI.up ? 'true' : 'false') + '">' +
+        (CAL_UI.up ? '예정 일정 접기' : '+ 예정 일정 ' + upRest.length + '건 더보기') +
+        '<span class="ar">' + (CAL_UI.up ? '▲' : '▼') + '</span></button>';
+    }
+    if (doneRest.length) {
+      if (CAL_UI.done) doneRest.forEach(function(e){ cl += calRow(e); });
+      cl += '<button type="button" class="caltoggle" data-cal-toggle="done" aria-expanded="' + (CAL_UI.done ? 'true' : 'false') + '">' +
+        (CAL_UI.done ? '지난 완료 내역 접기' : '지난 완료 내역 (' + doneRest.length + '건)') +
+        '<span class="ar">' + (CAL_UI.done ? '▲' : '▼') + '</span></button>';
+    }
+    html += '<div class="sect">등록 캘린더<em>예정 ' + calUp.length + '건 · 완료 ' + calDone.length + '건</em></div><div class="card">' + cl + '</div>';
   }
   html += '<div class="sect">정산</div><div class="card"><div class="todo"><div><div class="tt">' + esc((d.summary && d.summary.expected_payout) || '') + '</div><div class="td">KDP $100 · Gumroad ₩40,000 이상 누적 시 지급</div></div></div></div>';
   return html;
@@ -633,6 +685,20 @@ function load(){
 
 document.querySelectorAll('nav button').forEach(function(b){
   b.addEventListener('click', function(){ TAB = b.getAttribute('data-tab'); render(); window.scrollTo(0, 0); });
+});
+/* 등록 캘린더 더보기·접기 (다시 그려도 상태 유지) */
+document.getElementById('view').addEventListener('click', function(ev){
+  var view = document.getElementById('view');
+  var node = ev.target;
+  while (node && node !== view && !(node.getAttribute && node.getAttribute('data-cal-toggle'))) node = node.parentNode;
+  if (!node || node === view) return;
+  var k = node.getAttribute('data-cal-toggle');
+  if (k === 'up') CAL_UI.up = !CAL_UI.up;
+  else if (k === 'done') CAL_UI.done = !CAL_UI.done;
+  else return;
+  render();
+  var again = document.querySelector('[data-cal-toggle="' + k + '"]');
+  if (again && again.scrollIntoView) { try { again.scrollIntoView({block:'nearest'}); } catch(e) {} }
 });
 document.getElementById('refresh').addEventListener('click', load);
 load();
