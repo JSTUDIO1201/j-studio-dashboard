@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-04 12:00 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + 매시간 점검 노트 (12:00 KST 기준)",
-  "updated_at": "2026-12-04T12:00:00+09:00",
+  "as_of": "2026-12-04 13:00 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + 매시간 점검 노트 (13:00 KST 기준)",
+  "updated_at": "2026-12-04T13:00:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -32,7 +32,7 @@
   "units": 0,
   "kenp_pages": 0,
   "royalty_usd": 0.0,
-  "reports_note": "KDP Reports: 1·4권 판매 0 · KENP 0 (2026-12-04 12:00 기준)",
+  "reports_note": "KDP Reports: 1·4권 판매 0 · KENP 0 (2026-12-04 13:00 기준)",
   "coloring": [
    {
     "name": "Cozy Rooms Vol. 1 (페이퍼백)",
@@ -297,7 +297,7 @@
     "note": "$0+ · 7p 샘플 PDF · 12/4 공개"
    }
   ],
-  "note": "유료 판매 0건 · 무료 샘플 $0 1건(12/1 16:26) · 조회 23 (Rooms 10 / Forest 7 / Cats&Dogs 6 / 빵집 0 — 11:00 22 → +1, Cozy Forest Vol.1 1→2 · Direct·미국) · 빵집·디저트가게 Gumroad 5종 Published(조회 0·판매 0) · 12/4 12:00 확인"
+  "note": "유료 판매 0건 · 무료 샘플 $0 1건(12/1 16:26) · 조회 23 (Rooms 10 / Forest 7 / Cats&Dogs 6 / 빵집 0 — 12:00과 동일) · 빵집·디저트가게 Gumroad 5종 Published(조회 0·판매 0) · 12/4 13:00 확인"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -307,7 +307,7 @@
   "engagement_24h": 1,
   "outbound_clicks_24h": 0,
   "saves_24h": 0,
-  "note": "핀 24개(Cozy Rooms 7 · Cozy Forest 5 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 동화책 아마존 핀 2) · 지난 24시간(12/3~12/4) 노출 219(11:00 123 → +96), 참여 1, 아웃바운드 0, 저장 0 (12/4 12:00 점검 기준) · Pinterest가 실시간 추정치로 크게 잡았고 상위 핀 합(67)과는 차이가 있어 다음 회차 재확인 필요 · 지난 30일(11/3~12/3) 노출 131 · 지난 7일(11/27~12/4) 269"
+  "note": "핀 24개(Cozy Rooms 7 · Cozy Forest 5 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 동화책 아마존 핀 2) · 지난 24시간(12/3~12/4) 노출 219(12:00과 동일, 1시간째 변동 없음), 참여 1, 아웃바운드 0, 저장 0 (12/4 13:00 점검 기준) · 핀별 표 합(67·7일 표도 67)과는 계속 어긋남 — 24시간 집계가 일 단위로 갱신되는 것으로 보이며, 다음 회차에도 재확인 · 지난 30일(11/3~12/3) 노출 131 · 지난 7일(11/27~12/4) 269"
  },
  "storybooks": [
   {
@@ -1053,7 +1053,7 @@
  "settlement": {
   "exchange_rate": 1450,
   "rate_label": "1 USD = 1,450원",
-  "as_of": "2026-12-04 12:00 KST",
+  "as_of": "2026-12-04 13:00 KST",
   "source": "전자책-출간-판매정산표.xlsx · 연도별_월별_정산현황 / 플랫폼별_정산규칙",
   "status_rule": "정산 대기 = 판매 후 지급일 전이거나 최소 지급액 미달 · 입금 예정 = 지급일이 31일 안으로 다가옴 · 입금 완료 = 실제 입금 확인",
   "summary": {
