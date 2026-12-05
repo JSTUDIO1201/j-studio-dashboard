@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-05 15:00 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + 매시간 점검 노트 (15:00 KST 기준)",
-  "updated_at": "2026-12-05T15:00:00+09:00",
+  "as_of": "2026-12-05 16:00 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + 매시간 점검 노트 (16:00 KST 기준)",
+  "updated_at": "2026-12-05T16:00:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -14,7 +14,7 @@
   "gumroad_paid_sales": 0,
   "gumroad_free_downloads": 2,
   "gumroad_revenue_usd": 0.0,
-  "pinterest_impressions_24h": 33,
+  "pinterest_impressions_24h": 14,
   "pinterest_clicks_24h": 0,
   "storybooks_total": 20,
   "storybooks_live": 2,
@@ -32,7 +32,7 @@
   "units": 0,
   "kenp_pages": 0,
   "royalty_usd": 0.0,
-  "reports_note": "KDP Reports: 1·4권 판매 0 · KENP 0 (2026-12-05 15:00 기준)",
+  "reports_note": "KDP Reports: 1·4권 판매 0 · KENP 0 (2026-12-05 16:00 기준)",
   "coloring": [
    {
     "name": "Cozy Rooms Vol. 1 (페이퍼백)",
@@ -352,17 +352,17 @@
     "note": "$0+ · 7p 샘플 PDF · 12/5 공개"
    }
   ],
-  "note": "조회 43(11/4~12/4) — 14:00과 동일 · Direct/미국 40 · Pinterest 1 · github.io 1 · kejinny 1 = 43 · 유료 판매 0 · 무료 샘플 $0 다운로드 2회 · 상품 25개 모두 게시(변동 없음) (12/5 15:00 점검 기준)"
+  "note": "조회 43(11/4~12/4) — 15:00과 동일 · Direct/미국 40 · Pinterest 1 · github.io 1 · kejinny 1 = 43 · 유료 판매 0 · 무료 샘플 $0 다운로드 2회 · 상품 25개 모두 게시(변동 없음) (12/5 16:00 점검 기준)"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides",
   "pins": 29,
-  "impressions_24h": 33,
-  "engagement_24h": 6,
+  "impressions_24h": 14,
+  "engagement_24h": 0,
   "outbound_clicks_24h": 0,
   "saves_24h": 0,
-  "note": "핀 29개(Cozy Rooms 7 · Cozy Forest 5 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · 동화책 아마존 핀 2) · 지난 24시간(12/4~12/5) 노출 33·참여 6(핀 클릭 6)·아웃바운드 0·저장 0 — 14:00과 동일 (12/5 15:00 점검 기준) · 지난 7일(11/28~12/5) 노출 302·참여 7·클릭 0·저장 0 · 지난 30일(11/4~12/4) 295/7 · 아기 동물·탈것 핀 5개 노출 0 · 프로필 월별 조회수 14"
+  "note": "핀 29개(Cozy Rooms 7 · Cozy Forest 5 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · 동화책 아마존 핀 2) · 지난 24시간(12/4~12/5) 노출 14·참여 0·아웃바운드 0·저장 0 (15:00의 33/6 → 창 이동으로 12/4 15~16시분이 빠짐) (12/5 16:00 점검 기준) · 지난 7일(11/28~12/5) 노출 309·참여 7·클릭 0·저장 0 (+7) · 지난 30일(11/4~12/4) 295/7 · 아기 동물·탈것 핀 5개 노출 0 · 프로필 월별 조회수 14"
  },
  "storybooks": [
   {
@@ -1179,7 +1179,7 @@
  "settlement": {
   "exchange_rate": 1450,
   "rate_label": "1 USD = 1,450원",
-  "as_of": "2026-12-05 15:00 KST",
+  "as_of": "2026-12-05 16:00 KST",
   "source": "전자책-출간-판매정산표.xlsx · 연도별_월별_정산현황 / 플랫폼별_정산규칙",
   "status_rule": "정산 대기 = 판매 후 지급일 전이거나 최소 지급액 미달 · 입금 예정 = 지급일이 31일 안으로 다가옴 · 입금 완료 = 실제 입금 확인",
   "summary": {
