@@ -692,12 +692,13 @@
    "name": "Cozy Rooms Vol. 1 (페이퍼백)",
    "platform": "Amazon KDP",
    "price": "$9.99",
-   "status": "In review",
+   "status": "Live",
    "isbn": "979-8-1477-2429-3",
-   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "link": "https://www.amazon.com/dp/B0HTZLC1Y1",
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626185951/",
    "views": null,
    "sales": 0,
-   "note": "심사 중 · 승인 즉시 판매 개시"
+   "note": "Live · 12/5 승인 · 아마존 판매 개시 · $9.99 · 92p · ASIN B0HTZLC1Y1 · 12/6 04:15 핀터레스트 아마존 핀 게시(Cozy Rooms 보드, 핀 8개)"
   },
   {
    "name": "Cozy Rooms Vol. 2 (페이퍼백)",
@@ -708,7 +709,7 @@
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "views": null,
    "sales": 0,
-   "note": "심사 중 (최대 72시간)"
+   "note": "심사 중 (12/1 제출 후 5일째)"
   },
   {
    "name": "Cozy Rooms Vol. 3 (페이퍼백)",
