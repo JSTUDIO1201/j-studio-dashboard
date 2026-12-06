@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-06 17:00 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/6 17:00 KST)",
-  "updated_at": "2026-12-06T17:00:00+09:00",
+  "as_of": "2026-12-06 17:15 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/6 17:15 KST)",
+  "updated_at": "2026-12-06T17:15:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -55,7 +55,8 @@
     "link": "https://www.amazon.com/dp/B0HV1FL9RK",
     "views": null,
     "sales": 0,
-    "note": "Live · 12/6 16시경 승인(11:52 반려 후 책등 글자 제거→12:20 재제출) · 아마존 판매 개시($9.99 · In Stock) · ASIN B0HV1FL9RK · 92p · ISBN 979-8-1477-2696-9"
+    "note": "Live · 12/6 16시경 승인(11:52 반려 후 책등 글자 제거→12:20 재제출) · 아마존 판매 개시($9.99 · In Stock · 17:04 확인) · ASIN B0HV1FL9RK · 92p · ISBN 979-8-1477-2696-9 · 17:08 핀터레스트 아마존 핀 게시(Cozy Rooms 보드 10핀, 총 38핀)",
+    "pinterest_pin": "https://kr.pinterest.com/pin/678917712626194337/"
    },
    {
     "name": "Cozy Rooms Vol. 3 (페이퍼백)",
@@ -66,7 +67,8 @@
     "link": "https://www.amazon.com/dp/B0HTZSQSWL",
     "views": null,
     "sales": 0,
-    "note": "Live(12/6 12:00) · 17:00 구매 버튼 개시($9.99 · In Stock) · $9.99 · 92p · ASIN B0HTZSQSWL"
+    "note": "Live(12/6 12:00) · 구매 버튼 개시($9.99 · In Stock · 17:04 확인) · $9.99 · 92p · ASIN B0HTZSQSWL · 17:10 핀터레스트 아마존 핀 게시(Cozy Rooms 보드 10핀, 총 38핀)",
+    "pinterest_pin": "https://kr.pinterest.com/pin/678917712626194396/"
    }
   ],
   "storybooks_note": "Kindle eBook 20권 · $3.99 · 로열티 70% · KDP Select(KU) · 1~4권 Live(ASIN B0HTKLF26T·B0HTKFL6Q8·B0HTZTGZLR·B0HTKDLFQ2) · 2·3권은 아마존 예약판매(12/6 자동 배달) · 다음 12/13(일) 5·6권"
@@ -413,12 +415,12 @@
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure",
-  "pins": 36,
+  "pins": 38,
   "impressions_24h": 100,
   "engagement_24h": 0,
   "outbound_clicks_24h": 0,
   "saves_24h": 0,
-  "note": "핀 36개(Cozy Rooms 8 · Cozy Forest 6 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · 동화책 아마존 핀 2) · 24h 노출 100 · 참여 0 · 아웃바운드 0 · 저장 0 · 7일 409 · 30일(11/4~12/4) 295 · 17:00 Forest Vol.1 아마존 핀 게시(pin/678917712626194229)"
+  "note": "핀 38개(Cozy Rooms 10 · Cozy Forest 6 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · 동화책 아마존 핀 2) · 24h 노출 100 · 참여 0 · 아웃바운드 0 · 저장 0 · 7일 409 · 30일(11/4~12/4) 295 · 17:08·17:10 Cozy Rooms Vol.2·Vol.3 아마존 페이퍼백 핀 게시(pin/678917712626194337, pin/678917712626194396)"
  },
  "storybooks": [
   {
@@ -764,7 +766,8 @@
    "link": "https://www.amazon.com/dp/B0HV1FL9RK",
    "views": null,
    "sales": 0,
-   "note": "Live · 12/6 16시경 승인(11:52 반려 후 책등 글자 제거→12:20 재제출) · 아마존 판매 개시($9.99 · In Stock) · ASIN B0HV1FL9RK · 92p · ISBN 979-8-1477-2696-9"
+   "note": "Live · 12/6 16시경 승인(11:52 반려 후 책등 글자 제거→12:20 재제출) · 아마존 판매 개시($9.99 · In Stock · 17:04 확인) · ASIN B0HV1FL9RK · 92p · ISBN 979-8-1477-2696-9 · 17:08 핀터레스트 아마존 핀 게시(Cozy Rooms 보드 10핀, 총 38핀)",
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626194337/"
   },
   {
    "name": "Cozy Rooms Vol. 3 (페이퍼백)",
@@ -775,7 +778,8 @@
    "link": "https://www.amazon.com/dp/B0HTZSQSWL",
    "views": null,
    "sales": 0,
-   "note": "Live(12/6 12:00) · 17:00 구매 버튼 개시($9.99 · In Stock) · $9.99 · 92p · ASIN B0HTZSQSWL"
+   "note": "Live(12/6 12:00) · 구매 버튼 개시($9.99 · In Stock · 17:04 확인) · $9.99 · 92p · ASIN B0HTZSQSWL · 17:10 핀터레스트 아마존 핀 게시(Cozy Rooms 보드 10핀, 총 38핀)",
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626194396/"
   },
   {
    "name": "Cozy Rooms Vol. 1 (디지털 PDF)",
