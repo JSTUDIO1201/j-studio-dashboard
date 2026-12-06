@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-06 09:00 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + 매시간 점검 노트 (09:00 KST 기준)",
-  "updated_at": "2026-12-06T09:00:00+09:00",
+  "as_of": "2026-12-06 09:48 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/6 09:48 KST)",
+  "updated_at": "2026-12-06T09:48:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -22,10 +22,10 @@
   "storybooks_waiting": 18,
   "coloring_titles": 38,
   "coloring_live": 26,
-  "coloring_in_review": 1,
-  "coloring_waiting": 11,
-  "next_kdp_date": "2026-12-06 (일) 09:00 KST",
-  "next_kdp_items": "Cozy Rooms Vol. 3 · Cozy Forest Vol. 1·2·3 · Cozy Cats & Dogs Vol. 1·2·3 · 빵집·디저트가게 Vol. 1·2·3",
+  "coloring_in_review": 3,
+  "coloring_waiting": 9,
+  "next_kdp_date": "2026-12-13 (일) 09:00 KST",
+  "next_kdp_items": "포근한 숲속 Vol. 2·3 (12/13) · Cats&Dogs Vol. 1·2 (12/20) · Cats&Dogs Vol.3·빵집 Vol.1 (12/27) · 빵집 Vol.2·3 (2027-01-03) · 아기 동물·탈것 Vol.1·2 (01-10) · Vol.3 (01-17)",
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)"
  },
  "kdp": {
@@ -61,12 +61,12 @@
     "name": "Cozy Rooms Vol. 3 (페이퍼백)",
     "platform": "Amazon KDP",
     "price": "$9.99",
-    "status": "등록 대기",
-    "isbn": "발급 예정",
+    "status": "In review",
+    "isbn": "979-8-14-907707-6",
     "link": "https://kdp.amazon.com/en_US/bookshelf",
     "views": null,
     "sales": 0,
-    "note": "PDF 완성 · 12/6(일) 09:00 KST 주간 한도 리셋 후 등록"
+    "note": "12/6 09:21 KDP 제출 완료 · In review · $9.99 · 92p · 시리즈 cozy rooms #03 · 인쇄비 $2.84·로열티 $3.15"
    }
   ],
   "storybooks_note": "Kindle eBook 20권 · $3.99 · 로열티 70% · KDP Select(KU) · 1·4권 Live(ASIN B0HTKLF26T·B0HTKDLFQ2) · 나머지 일요일 주 2권 등록"
@@ -715,12 +715,12 @@
    "name": "Cozy Rooms Vol. 3 (페이퍼백)",
    "platform": "Amazon KDP",
    "price": "$9.99",
-   "status": "등록 대기",
-   "isbn": "발급 예정",
+   "status": "In review",
+   "isbn": "979-8-14-907707-6",
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "views": null,
    "sales": 0,
-   "note": "PDF 완성 · 12/6(일) 09:00 KST 주간 한도 리셋 후 등록"
+   "note": "12/6 09:21 KDP 제출 완료 · In review · $9.99 · 92p · 시리즈 cozy rooms #03 · 인쇄비 $2.84·로열티 $3.15"
   },
   {
    "name": "Cozy Rooms Vol. 1 (디지털 PDF)",
@@ -781,12 +781,12 @@
    "name": "Cozy Forest Vol. 1 (페이퍼백)",
    "platform": "Amazon KDP",
    "price": "$9.99",
-   "status": "등록 대기",
-   "isbn": "발급 예정",
+   "status": "In review",
+   "isbn": "979-8-14-908572-9",
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "views": null,
    "sales": 0,
-   "note": "PDF 완성 · 12/6(일) 09:00 KST 주간 한도 리셋 후 등록"
+   "note": "12/6 09:33 KDP 제출 완료 · In review · $9.99 · 92p · 시리즈 cozy forest & animal friends #01(신규 생성) · 인쇄비 $2.84·로열티 $3.15"
   },
   {
    "name": "Cozy Forest Vol. 2 (페이퍼백)",
@@ -1113,7 +1113,7 @@
    {
     "time": "09:00",
     "title": "KDP 주간 한도 리셋",
-    "detail": "Cozy Rooms Vol.3 · 포근한 숲속 1~3권 · 고양이·강아지 1~3권 · 빵집 1~3권 순차 등록 예정(주 2권 한도)"
+    "detail": "Cozy Rooms Vol.3 · 포근한 숲속 Vol.1 페이퍼백 등록 완료(둘 다 In review) · 다음 12/13 Vol.2·3"
    },
    {
     "time": "09:20",
@@ -1128,7 +1128,7 @@
    {
     "time": "—",
     "title": "Cozy Rooms Vol. 1 페이퍼백",
-    "detail": "Live · 아마존 판매 개시(12/5 승인 · ASIN B0HTZLC1Y1 · $9.99 · 92p) · 12/6 04:15 아마존 핀 게시(24h 노출 6) · Vol.2 심사 중(9일째)"
+    "detail": "Live · 아마존 판매 개시(12/5 승인 · ASIN B0HTZLC1Y1) · Vol.2 심사 중(9일째) · Vol.3·Forest Vol.1 In review(12/6 등록)"
    }
   ],
   "calendar": [
@@ -1164,7 +1164,8 @@
    },
    {
     "date": "2026-12-06 (일) 09:05",
-    "items": "Cozy Rooms Vol. 3 페이퍼백 등록"
+    "items": "Cozy Rooms Vol.3 · 포근한 숲속 Vol.1 페이퍼백 KDP 등록 → In review",
+    "done": true
    },
    {
     "date": "2026-12-06 (일) 09:20",
@@ -1172,7 +1173,7 @@
    },
    {
     "date": "2026-12-13 (일)",
-    "items": "동화책 5·6권 등록"
+    "items": "동화책 5·6권 등록 · 컬러링북 포근한 숲속 Vol.2·3 등록"
    },
    {
     "date": "2026-12-20 (일)",
@@ -1191,7 +1192,7 @@
  "settlement": {
   "exchange_rate": 1450,
   "rate_label": "1 USD = 1,450원",
-  "as_of": "2026-12-06 09:00 KST",
+  "as_of": "2026-12-06 09:48 KST",
   "source": "전자책-출간-판매정산표.xlsx · 연도별_월별_정산현황 / 플랫폼별_정산규칙",
   "status_rule": "정산 대기 = 판매 후 지급일 전이거나 최소 지급액 미달 · 입금 예정 = 지급일이 31일 안으로 다가옴 · 입금 완료 = 실제 입금 확인",
   "summary": {
