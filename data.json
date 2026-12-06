@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-06 12:00 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/6 12:00 KST)",
-  "updated_at": "2026-12-06T12:00:00+09:00",
+  "as_of": "2026-12-06 12:25 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/6 12:25 KST)",
+  "updated_at": "2026-12-06T12:25:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -22,8 +22,8 @@
   "storybooks_waiting": 16,
   "coloring_titles": 44,
   "coloring_live": 33,
-  "coloring_in_review": 0,
-  "coloring_waiting": 11,
+  "coloring_in_review": 1,
+  "coloring_waiting": 10,
   "next_kdp_date": "2026-12-13 (일) 09:00 KST",
   "next_kdp_items": "포근한 숲속 Vol. 2·3 (12/13) · Cats&Dogs Vol. 1·2 (12/20) · Cats&Dogs Vol.3·빵집 Vol.1 (12/27) · 빵집 Vol.2·3 (2027-01-03) · 아기 동물·탈것 Vol.1·2 (01-10) · Vol.3 (01-17)",
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)"
@@ -50,12 +50,12 @@
     "name": "Cozy Rooms Vol. 2 (페이퍼백)",
     "platform": "Amazon KDP",
     "price": "$9.99",
-    "status": "Draft · 재등록 대기",
+    "status": "In review",
     "isbn": "979-8-1477-2696-9",
     "link": "https://kdp.amazon.com/en_US/bookshelf",
     "views": null,
     "sales": 0,
-    "note": "12/1 제출 → 12/6 11:52 KDP 심사 반려(Draft) · 표지 책등 글자가 위·아래 가장자리에서 0.375in(9.6mm) 이상 떨어져야 함 · 표지 수정 후 재업로드·재제출 필요"
+    "note": "12/1 제출 → 12/6 11:52 심사 반려(Draft, 책등 글자 여백) → 12/6 12:20 표지 수정(책등 글자 제거·하단 문구 재단선 0.21in 안쪽) 후 재업로드·Previewer 승인·재제출 완료 → In review · $9.99 · 92p · ISBN 979-8-1477-2696-9"
    },
    {
     "name": "Cozy Rooms Vol. 3 (페이퍼백)",
@@ -759,12 +759,12 @@
    "name": "Cozy Rooms Vol. 2 (페이퍼백)",
    "platform": "Amazon KDP",
    "price": "$9.99",
-   "status": "Draft · 재등록 대기",
+   "status": "In review",
    "isbn": "979-8-1477-2696-9",
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "views": null,
    "sales": 0,
-   "note": "12/1 제출 → 12/6 11:52 KDP 심사 반려(Draft) · 표지 책등 글자가 위·아래 가장자리에서 0.375in(9.6mm) 이상 떨어져야 함 · 표지 수정 후 재업로드·재제출 필요"
+   "note": "12/1 제출 → 12/6 11:52 심사 반려(Draft, 책등 글자 여백) → 12/6 12:20 표지 수정(책등 글자 제거·하단 문구 재단선 0.21in 안쪽) 후 재업로드·Previewer 승인·재제출 완료 → In review · $9.99 · 92p · ISBN 979-8-1477-2696-9"
   },
   {
    "name": "Cozy Rooms Vol. 3 (페이퍼백)",
@@ -1254,10 +1254,15 @@
    {
     "time": "—",
     "title": "Cozy Rooms Vol. 1 페이퍼백",
-    "detail": "Live · Vol.1·Vol.3(B0HTZSQSWL) · Vol.2 심사 반려→Draft(책등 글자 수정 필요) · Forest Vol.1 Live(ASIN B0HTZX1KC7 · 구매 버튼 개시 대기)"
+    "detail": "Live · Vol.1·Vol.3(B0HTZSQSWL) · Vol.2는 11:52 반려(Draft) 후 12:20 표지 수정(책등 글자 제거) 재제출 → In review · Forest Vol.1 Live(ASIN B0HTZX1KC7 · 구매 버튼 개시 대기)"
    }
   ],
   "calendar": [
+   {
+    "date": "2026-12-06 (일) 12:25 확인",
+    "items": "Cozy Rooms Vol.2 페이퍼백 표지 수정(책등 글자 제거·하단 문구 0.21in) → Previewer 통과 → 재제출 In review ($9.99)",
+    "done": true
+   },
    {
     "date": "2026-12-06 (일) 12:00 확인",
     "items": "동화책 2·3권 · Cozy Rooms Vol.3 KDP Live · Cozy Rooms Vol.2 심사 반려→Draft(표지 책등 글자 수정 필요)",
