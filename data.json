@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-06 10:00 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/6 10:00 KST)",
-  "updated_at": "2026-12-06T10:00:00+09:00",
+  "as_of": "2026-12-06 11:00 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/6 11:00 KST)",
+  "updated_at": "2026-12-06T11:00:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -14,15 +14,15 @@
   "gumroad_paid_sales": 0,
   "gumroad_free_downloads": 2,
   "gumroad_revenue_usd": 0.0,
-  "pinterest_impressions_24h": 46,
+  "pinterest_impressions_24h": 93,
   "pinterest_clicks_24h": 0,
   "storybooks_total": 20,
   "storybooks_live": 2,
   "storybooks_in_review": 2,
   "storybooks_waiting": 16,
   "coloring_titles": 44,
-  "coloring_live": 31,
-  "coloring_in_review": 3,
+  "coloring_live": 32,
+  "coloring_in_review": 2,
   "coloring_waiting": 10,
   "next_kdp_date": "2026-12-13 (일) 09:00 KST",
   "next_kdp_items": "포근한 숲속 Vol. 2·3 (12/13) · Cats&Dogs Vol. 1·2 (12/20) · Cats&Dogs Vol.3·빵집 Vol.1 (12/27) · 빵집 Vol.2·3 (2027-01-03) · 아기 동물·탈것 Vol.1·2 (01-10) · Vol.3 (01-17)",
@@ -32,7 +32,7 @@
   "units": 0,
   "kenp_pages": 0,
   "royalty_usd": 0.0,
-  "reports_note": "KDP Reports: 판매 0 · KENP 0 (2026-12-06 10:00 기준 · 페이퍼백 포함)",
+  "reports_note": "KDP Reports: 판매 0 · KENP 0 (2026-12-06 11:00 기준 · 페이퍼백 포함)",
   "coloring": [
    {
     "name": "Cozy Rooms Vol. 1 (페이퍼백)",
@@ -66,10 +66,10 @@
     "link": "https://kdp.amazon.com/en_US/bookshelf",
     "views": null,
     "sales": 0,
-    "note": "12/6 09:21 제출 → 10:00 Publishing(심사 통과) · ASIN B0HTZSQSWL · 아마존 페이지 '현재 구매 불가'(판매 개시 전) · $9.99 · 92p"
+    "note": "12/6 09:21 제출 → 11:00 Publishing 유지 · ASIN B0HTZSQSWL · 아마존 구매 불가 · $9.99 · 92p"
    }
   ],
-  "storybooks_note": "Kindle eBook 20권 · $3.99 · 로열티 70% · KDP Select(KU) · 1·4권 Live(ASIN B0HTKLF26T·B0HTKDLFQ2) · 2권 Publishing(ASIN B0HTKFL6Q8 · 아마존 페이지 준비 중) · 3권 In review · 다음 12/13(일) 5·6권"
+  "storybooks_note": "Kindle eBook 20권 · $3.99 · 로열티 70% · KDP Select(KU) · 1·4권 Live(ASIN B0HTKLF26T·B0HTKDLFQ2) · 2권 Publishing(ASIN B0HTKFL6Q8 · 아마존 예약판매) · 3권 Publishing(ASIN B0HTZTGZLR) · 다음 12/13(일) 5·6권"
  },
  "gumroad": {
   "views": 43,
@@ -408,7 +408,7 @@
     "note": "$0+ · 7p 샘플 PDF · 12/6 공개"
    }
   ],
-  "note": "유료 판매 0 · 무료 샘플 $0 다운로드 2회 · Dino Valley Adventure 5종 신규 게시(12/6 09:30) · 상품 30개 게시"
+  "note": "유료 판매 0 · 무료 샘플 $0 다운로드 2회 · 상품 30개 전부 게시 · Dino Valley Adventure 5종(12/6 09:30) 조회 0 · 11:00 조회 43 그대로"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -418,7 +418,7 @@
   "engagement_24h": 0,
   "outbound_clicks_24h": 0,
   "saves_24h": 0,
-  "note": "핀 35개(Cozy Rooms 7 · Cozy Forest 5 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · 동화책 아마존 핀 2 등) · 새 보드 'Dino Valley Adventure · Coloring'에 5핀 게시(Vol.1·Vol.2·Vol.3·번들·무료샘플, 각 1000×1500 © J STUDIO 워터마크, 보드에서 5핀 확인)"
+  "note": "핀 35개(Cozy Rooms 7 · Cozy Forest 5 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · 동화책 아마존 핀 2 등) · 24h 노출 93(직전 46, 24시간 창 이동+신규 Dino 5핀 10회) · 참여 0 · 아웃바운드 0 · 저장 0 · 7일 395 · 30일(11/4~12/4) 295"
  },
  "storybooks": [
   {
@@ -451,7 +451,7 @@
    "title_id": "B0HTKFL6Q8",
    "sales": 0,
    "kenp": 0,
-   "link": "https://kdp.amazon.com/en_US/bookshelf"
+   "link": "https://www.amazon.com/dp/B0HTKFL6Q8"
   },
   {
    "vol": 3,
@@ -461,13 +461,13 @@
    "price_usd": 3.99,
    "royalty_pct": 70,
    "royalty_per_copy_usd": 2.38,
-   "status": "In review",
-   "status_label": "In review · 심사 중",
+   "status": "Publishing",
+   "status_label": "심사 통과 · Publishing",
    "reg_date": "2026-12-06",
-   "title_id": "A3JS5OX70WYMZT",
+   "title_id": "B0HTZTGZLR",
    "sales": 0,
    "kenp": 0,
-   "link": "https://kdp.amazon.com/en_US/title-setup/kindle/A3JS5OX70WYMZT/details"
+   "link": "https://kdp.amazon.com/en_US/bookshelf"
   },
   {
    "vol": 4,
@@ -775,7 +775,7 @@
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "views": null,
    "sales": 0,
-   "note": "12/6 09:21 제출 → 10:00 Publishing(심사 통과) · ASIN B0HTZSQSWL · 아마존 페이지 '현재 구매 불가'(판매 개시 전) · $9.99 · 92p"
+   "note": "12/6 09:21 제출 → 11:00 Publishing 유지 · ASIN B0HTZSQSWL · 아마존 구매 불가 · $9.99 · 92p"
   },
   {
    "name": "Cozy Rooms Vol. 1 (디지털 PDF)",
@@ -836,12 +836,12 @@
    "name": "Cozy Forest Vol. 1 (페이퍼백)",
    "platform": "Amazon KDP",
    "price": "$9.99",
-   "status": "Publishing · 심사 통과",
+   "status": "Live",
    "isbn": "979-8-14-908572-9",
-   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "link": "https://www.amazon.com/dp/B0HTZX1KC7",
    "views": null,
    "sales": 0,
-   "note": "12/6 09:33 제출 → 10:00 Publishing(심사 통과) · ASIN 발급 대기 · $9.99 · 92p"
+   "note": "Live · 12/6 승인(11:00 확인) · 아마존 페이지 개시 · 구매 버튼 개시 대기 · $9.99 · 92p · ASIN B0HTZX1KC7"
   },
   {
    "name": "Cozy Forest Vol. 2 (페이퍼백)",
@@ -1234,12 +1234,12 @@
    {
     "time": "09:00",
     "title": "KDP 주간 한도 리셋",
-    "detail": "Cozy Rooms Vol.3 · 포근한 숲속 Vol.1 페이퍼백 등록 완료 → 10:00 Publishing(심사 통과) · 다음 12/13 Vol.2·3"
+    "detail": "Cozy Rooms Vol.3 · 포근한 숲속 Vol.1 페이퍼백 등록 → 11:00 Publishing · Forest Vol.1 Live · 다음 12/13 Vol.2·3"
    },
    {
     "time": "09:20",
     "title": "동화책 2·3권 KDP 등록",
-    "detail": "Goodnight(2권) 10:00 Publishing(ASIN B0HTKFL6Q8) · Pippin's(3권) In review"
+    "detail": "Goodnight(2권) Publishing(ASIN B0HTKFL6Q8 · 아마존 예약판매) · Pippin's(3권) Publishing(ASIN B0HTZTGZLR)"
    },
    {
     "time": "09:30",
@@ -1254,10 +1254,15 @@
    {
     "time": "—",
     "title": "Cozy Rooms Vol. 1 페이퍼백",
-    "detail": "Live · 아마존 판매 개시(12/5 승인 · ASIN B0HTZLC1Y1) · Vol.2 심사 중(12/1 제출·5일 경과) · Vol.3·Forest Vol.1 Publishing(10:00)"
+    "detail": "Live · 아마존 판매 개시(12/5 승인 · ASIN B0HTZLC1Y1) · Vol.2 심사 중(12/1 제출·5일 경과) · Vol.3 Publishing · Forest Vol.1 Live(12/6 · ASIN B0HTZX1KC7)"
    }
   ],
   "calendar": [
+   {
+    "date": "2026-12-06 (일) 11:00 확인",
+    "items": "Cozy Forest & Animal Friends Vol.1 페이퍼백 KDP Live · 아마존 페이지 개시 (ASIN B0HTZX1KC7 · $9.99 · 92p) · 구매 버튼 개시 대기",
+    "done": true
+   },
    {
     "date": "2026-12-06 (일) 09:30",
     "items": "Dino Valley Adventure 1~3권(135장) + 번들·무료샘플 Gumroad 5종 공개 · Pinterest 5핀(새 보드) · 총 35핀",
@@ -1323,7 +1328,7 @@
  "settlement": {
   "exchange_rate": 1450,
   "rate_label": "1 USD = 1,450원",
-  "as_of": "2026-12-06 10:00 KST",
+  "as_of": "2026-12-06 11:00 KST",
   "source": "전자책-출간-판매정산표.xlsx · 연도별_월별_정산현황 / 플랫폼별_정산규칙",
   "status_rule": "정산 대기 = 판매 후 지급일 전이거나 최소 지급액 미달 · 입금 예정 = 지급일이 31일 안으로 다가옴 · 입금 완료 = 실제 입금 확인",
   "summary": {
