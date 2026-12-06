@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-06 09:48 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/6 09:48 KST)",
-  "updated_at": "2026-12-06T09:48:00+09:00",
+  "as_of": "2026-12-06 09:45 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/6 09:45 KST)",
+  "updated_at": "2026-12-06T09:45:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -18,8 +18,8 @@
   "pinterest_clicks_24h": 0,
   "storybooks_total": 20,
   "storybooks_live": 2,
-  "storybooks_in_review": 0,
-  "storybooks_waiting": 18,
+  "storybooks_in_review": 2,
+  "storybooks_waiting": 16,
   "coloring_titles": 38,
   "coloring_live": 26,
   "coloring_in_review": 3,
@@ -390,13 +390,13 @@
    "price_usd": 3.99,
    "royalty_pct": 70,
    "royalty_per_copy_usd": 2.35,
-   "status": "등록 대기",
-   "status_label": "등록 대기",
+   "status": "In review",
+   "status_label": "In review · 심사 중",
    "reg_date": "2026-12-06",
-   "title_id": "",
+   "title_id": "A39UFX36IM9KI2",
    "sales": 0,
    "kenp": 0,
-   "link": "https://kdp.amazon.com/en_US/bookshelf"
+   "link": "https://kdp.amazon.com/en_US/title-setup/kindle/A39UFX36IM9KI2/details"
   },
   {
    "vol": 3,
@@ -405,14 +405,14 @@
    "format": "Kindle eBook · 16p",
    "price_usd": 3.99,
    "royalty_pct": 70,
-   "royalty_per_copy_usd": 2.35,
-   "status": "등록 대기",
-   "status_label": "등록 대기",
+   "royalty_per_copy_usd": 2.38,
+   "status": "In review",
+   "status_label": "In review · 심사 중",
    "reg_date": "2026-12-06",
-   "title_id": "",
+   "title_id": "A3JS5OX70WYMZT",
    "sales": 0,
    "kenp": 0,
-   "link": "https://kdp.amazon.com/en_US/bookshelf"
+   "link": "https://kdp.amazon.com/en_US/title-setup/kindle/A3JS5OX70WYMZT/details"
   },
   {
    "vol": 4,
@@ -1192,7 +1192,7 @@
  "settlement": {
   "exchange_rate": 1450,
   "rate_label": "1 USD = 1,450원",
-  "as_of": "2026-12-06 09:48 KST",
+  "as_of": "2026-12-06 09:45 KST",
   "source": "전자책-출간-판매정산표.xlsx · 연도별_월별_정산현황 / 플랫폼별_정산규칙",
   "status_rule": "정산 대기 = 판매 후 지급일 전이거나 최소 지급액 미달 · 입금 예정 = 지급일이 31일 안으로 다가옴 · 입금 완료 = 실제 입금 확인",
   "summary": {
