@@ -490,7 +490,7 @@ function viewYoutube(d){
   html += '<div><b>재생목록</b><span>' + esc(pls) + '</span></div>';
   html += '<div><b>수익화</b><span>' + esc(mon.state || '미수익화') + ' · 구독자 ' + n0(ys.subs) + '/' + n0(ys.need) + '명 · 시청 ' + n0(m.watch_hours) + '/' + n0(mon.watch_hours_required) + '시간</span></div>';
   html += '</div>';
-  html += '<div class="bar" style="margin-top:11px"><i style="width:' + ys.pct + '%;background:#2F6FED"></i></div>';
+  if (ys.pct > 0) html += '<div class="bar" style="margin-top:11px"><i style="width:' + ys.pct + '%;background:#2F6FED"></i></div>';
   html += '</div>';
 
   html += '<div class="sect">동화책별 영상 · 예약 현황<em>예약 ' + ys.counts.sched + ' · 제작 중 ' + ys.counts.prod + ' · 제작 대기 ' + ys.counts.wait + '</em></div><div class="card">';
