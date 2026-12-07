@@ -146,6 +146,19 @@ main{padding:14px 14px 10px}
 .rulelist div:last-child{border-bottom:0;padding-bottom:0}
 .rulelist div:first-child{padding-top:0}
 .rulelist b{flex:none;color:var(--ink);font-weight:800;font-size:10.5px;width:58px;padding-top:1px}
+/* 유튜브 */
+.b-prod{background:#EEF4FF;color:var(--blue)}
+.b-hold{background:var(--graybg);color:#4A5A6A}
+.yt-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
+.yt-head b{font-size:13.5px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.yt-head span,.yt-head a{font-size:10.5px;color:var(--muted);font-weight:700;text-decoration:none;white-space:nowrap;flex:none}
+.yt-head a{color:var(--blue)}
+.yt-sum .chips{margin:0 0 2px}
+.yt-sum .vline b{color:var(--ink)}
+.yt-row{display:flex;align-items:center;gap:7px;margin-top:6px;font-size:10.5px;color:var(--muted);flex-wrap:wrap}
+.yt-k{font-size:9.5px;font-weight:800;color:#4A5A6A;background:var(--graybg);border-radius:6px;padding:2px 5px;min-width:40px;text-align:center;flex:none}
+.yt-when{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}
+.yt-note{color:var(--muted)}
 nav{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:430px;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-top:1px solid rgba(16,24,40,.07);display:flex;padding-bottom:env(safe-area-inset-bottom)}
 nav button{flex:1 1 0;min-width:0;border:0;background:none;padding:9px 0 8px;color:#8A96A3;font-size:9.5px;font-weight:700;font-family:inherit;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative;letter-spacing:-.2px;white-space:nowrap}
 nav button.on{color:var(--navy)}
@@ -180,6 +193,7 @@ nav button .n{font-size:9px;color:var(--muted);font-weight:700}
   <button data-tab="coloring"><span class="ic">◐</span><span>컬러링북</span></button>
   <button data-tab="settle"><span class="ic">₩</span><span>정산</span></button>
   <button data-tab="plan"><span class="ic">◷</span><span>일정</span></button>
+  <button data-tab="youtube"><span class="ic">▶</span><span>유튜브</span></button>
 </nav>
 <script>
 var D = null, TAB = 'summary';
@@ -393,6 +407,124 @@ function booksCard(d){
   return html;
 }
 
+/* ── 유튜브 (data.youtube 단일 소스 · 요약 탭과 유튜브 탭이 같은 ytStats/ytSummaryCard 를 씁니다) ── */
+function n0(v){ v = Number(v); return (isFinite(v) ? v : 0).toLocaleString('ko-KR'); }
+var YT_BADGE = {live:'b-live', sched:'b-review', prod:'b-prod', wait:'b-wait', hold:'b-hold'};
+function ytKind(s){
+  s = String(s || '');
+  if (/공개|게시|업로드 ?완료|live/i.test(s)) return 'live';
+  if (/예약|scheduled/i.test(s)) return 'sched';
+  if (/제작 ?중|producing/i.test(s)) return 'prod';
+  if (/보류|중단|hold/i.test(s)) return 'hold';
+  return 'wait';
+}
+function ytBadge(s){
+  var k = ytKind(s);
+  return '<span class="badge ' + (YT_BADGE[k] || 'b-wait') + '"><i class="dot"></i>' + esc(s || '—') + '</span>';
+}
+function ytDate(p){
+  var m = String((p && p.date) || '').match(/(\d{4})-(\d{2})-(\d{2})(?:[^\d]*(\d{1,2}):(\d{2}))?/);
+  if (!m) return (p && p.planned) ? '예정' : '';
+  var s = Number(m[2]) + '/' + Number(m[3]);
+  if (m[4]) s += ' ' + (m[4].length < 2 ? '0' + m[4] : m[4]) + ':' + m[5];
+  return s + ((p && p.planned) ? ' 예정' : '');
+}
+function ytStats(d){
+  var y = d.youtube || {};
+  var ch = y.channel || {};
+  var m = y.metrics || {};
+  var mon = ch.monetization || {};
+  var counts = {live:0, sched:0, prod:0, wait:0, hold:0};
+  var next = null;
+  (y.videos || []).forEach(function(v){
+    [['full','풀영상'], ['shorts','쇼츠']].forEach(function(pair){
+      var p = v[pair[0]];
+      if (!p || !p.status) return;
+      var k = ytKind(p.status);
+      counts[k]++;
+      if (k === 'sched' && p.date && (!next || String(p.date) < String(next.date))) {
+        next = {vol: v.vol, title: v.title, part: pair[1], date: p.date, planned: p.planned};
+      }
+    });
+  });
+  var subs = Number(m.subscribers) || 0;
+  var need = Number(mon.subscribers_required) || 1000;
+  return {ch: ch, m: m, mon: mon, videos: y.videos || [], brands: y.brands || {}, counts: counts, next: next,
+    subs: subs, need: need, pct: Math.max(0, Math.min(100, (subs / (need || 1)) * 100)), asOf: y.as_of || ''};
+}
+/* 요약 탭 카드 · 유튜브 탭 KPI 모두 ytStats(d) 하나만 읽습니다 (숫자 중복 없음) */
+function ytSummaryCard(d){
+  var ys = ytStats(d);
+  var chips = [
+    ['구독자', n0(ys.subs) + '명'],
+    ['조회수', n0(ys.m.views_total) + '회'],
+    ['노출수', n0(ys.m.impressions_total) + '회'],
+    ['수익', usd(ys.m.revenue_usd)]
+  ];
+  var html = '<div class="card yt-sum">';
+  html += '<div class="yt-head"><b>' + esc(ys.ch.name || 'YouTube') + '</b><span>' + esc(ys.ch.handle || '') + '</span></div>';
+  html += '<div class="chips">';
+  chips.forEach(function(c){ html += '<div class="chip"><b>' + c[1] + '</b><span>' + esc(c[0]) + '</span></div>'; });
+  html += '</div>';
+  html += '<div class="vline">예약 <b>' + ys.counts.sched + '편</b> · 제작 중 <b>' + ys.counts.prod + '편</b> · 제작 대기 <b>' + ys.counts.wait + '편</b></div>';
+  if (ys.next) html += '<div class="vline">다음 공개 <b>' + esc(ytDate(ys.next)) + '</b> · Vol.' + esc(ys.next.vol) + ' ' + esc(ys.next.part) + '</div>';
+  if (ys.ch.url) html += '<a class="link" href="' + esc(ys.ch.url) + '">채널 열기 ›</a>';
+  return html;
+}
+function viewYoutube(d){
+  var ys = ytStats(d);
+  var m = ys.m, ch = ys.ch, mon = ys.mon, b = ys.brands;
+  var html = '';
+  html += '<div class="sect">채널 지표<em>' + esc(ys.asOf) + '</em></div><div class="kpis">';
+  html += '<div class="kpi"><div class="l">구독자 수</div><div class="v">' + n0(ys.subs) + '명</div><div class="s">수익화 기준 ' + n0(ys.need) + '명</div></div>';
+  html += '<div class="kpi"><div class="l">누적 조회수</div><div class="v">' + n0(m.views_total) + '회</div><div class="s">최근 28일 ' + n0(m.views_28d) + '회</div></div>';
+  html += '<div class="kpi"><div class="l">누적 노출수</div><div class="v">' + n0(m.impressions_total) + '회</div><div class="s">최근 28일 ' + n0(m.impressions_28d) + '회</div></div>';
+  html += '<div class="kpi"><div class="l">유튜브 수익</div><div class="v">' + usd(m.revenue_usd) + '</div><div class="s">' + krw(m.revenue_krw) + '</div></div>';
+  html += '</div>';
+
+  html += '<div class="sect">채널</div><div class="card">';
+  html += '<div class="yt-head"><b>' + esc(ch.name || 'YouTube') + '</b><a href="' + esc(ch.url || '') + '">' + esc(ch.handle || '채널') + ' ›</a></div>';
+  var pls = (ch.playlists || []).map(function(p){ return p.name; }).join(' · ');
+  html += '<div class="rulelist">';
+  html += '<div><b>업로드</b><span>' + esc(ch.upload_cycle || '') + '</span></div>';
+  html += '<div><b>재생목록</b><span>' + esc(pls) + '</span></div>';
+  html += '<div><b>수익화</b><span>' + esc(mon.state || '미수익화') + ' · 구독자 ' + n0(ys.subs) + '/' + n0(ys.need) + '명 · 시청 ' + n0(m.watch_hours) + '/' + n0(mon.watch_hours_required) + '시간</span></div>';
+  html += '</div>';
+  html += '<div class="bar" style="margin-top:11px"><i style="width:' + ys.pct + '%;background:#2F6FED"></i></div>';
+  html += '</div>';
+
+  html += '<div class="sect">동화책별 영상 · 예약 현황<em>예약 ' + ys.counts.sched + ' · 제작 중 ' + ys.counts.prod + ' · 제작 대기 ' + ys.counts.wait + '</em></div><div class="card">';
+  var rows = '';
+  (ys.videos || []).forEach(function(v){
+    rows += '<div class="row"><div class="vol">Vol.' + esc(v.vol) + '</div><div class="body">';
+    rows += '<div class="title">' + esc(v.title) + '</div>';
+    if (v.book_status) rows += '<div class="concept">' + esc(v.book_status) + '</div>';
+    [['full','풀영상'], ['shorts','쇼츠']].forEach(function(pair){
+      var p = v[pair[0]];
+      if (!p || !p.status) return;
+      rows += '<div class="yt-row"><span class="yt-k">' + pair[1] + '</span>' + ytBadge(p.status);
+      if (p.date) rows += '<span class="yt-when">' + esc(ytDate(p)) + '</span>';
+      if (p.note) rows += '<span class="yt-note">' + esc(p.note) + '</span>';
+      rows += '</div>';
+    });
+    rows += '</div></div>';
+  });
+  if (!rows) rows = '<div class="calempty">아직 등록된 영상이 없어요</div>';
+  html += rows + '</div>';
+
+  if (b && b.count) {
+    var pad = function(n){ n = String(n); return n.length < 2 ? '0' + n : n; };
+    html += '<div class="sect">브랜드 채널 준비</div><div class="card">';
+    html += '<div class="hero-h"><b>' + esc(b.prefix || 'EX BRAND') + ' 01~' + pad(b.count) + '</b><span>' + esc(b.state || '') + '</span></div>';
+    if (b.handle_note) html += '<div class="vline" style="margin-top:0">' + esc(b.handle_note) + '</div>';
+    if (b.next) html += '<div class="vline">' + esc(b.next) + '</div>';
+    html += '</div>';
+  }
+
+  if (d.youtube && d.youtube.note) html += '<div class="sect">데이터 기준</div><div class="card"><div class="vline" style="margin-top:0">' + esc(d.youtube.note) + '</div></div>';
+  return html;
+}
+
 function viewSummary(d){
   var s = d.summary || {};
   var sales = (s.kdp_units || 0) + (s.gumroad_paid_sales || 0);
@@ -421,6 +553,11 @@ function viewSummary(d){
   if (cs.kdp.length || cs.gm.length) {
     html += '<div class="sect">컬러링북 · ' + cs.kVols + '권<em>Amazon KDP ' + cs.kdp.length + ' · Gumroad ' + cs.gm.length + '개</em></div>';
     html += coloringCard(d);
+  }
+
+  if (d.youtube) {
+    html += '<div class="sect">유튜브<em>' + esc(ytStats(d).ch.handle || '') + '</em></div>';
+    html += ytSummaryCard(d);
   }
 
   if (s.next_kdp_date) {
@@ -665,6 +802,7 @@ function render(){
   else if (TAB === 'books') html = viewBooks(D);
   else if (TAB === 'coloring') html = viewColoring(D);
   else if (TAB === 'settle') html = viewSettle(D);
+  else if (TAB === 'youtube') html = viewYoutube(D);
   else html = viewPlan(D);
   document.getElementById('view').innerHTML = html;
   var navs = document.querySelectorAll('nav button');

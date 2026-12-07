@@ -1809,5 +1809,104 @@
    "Gumroad — 판매 후 7일 보류, 매주 수요일 지급. $100(₩40,000) 미만이면 다음 주기로 이월.",
    "Etsy — Payoneer 정산(매주 월요일)이지만 계정 미개설로 아직 정산 없음."
   ]
+ },
+ "youtube": {
+  "as_of": "2026-12-07 15:00 KST",
+  "channel": {
+   "name": "J STUDIO Stories",
+   "handle": "@JStudioStories",
+   "url": "https://www.youtube.com/@JStudioStories",
+   "created": "2026-12-07",
+   "upload_cycle": "주 1회 · 금 09:30 풀영상 / 토 09:30 쇼츠",
+   "playlists": [
+    {
+     "name": "Cozy Bedtime Stories",
+     "desc": "풀영상 전체 모음 · 밤 연속 재생"
+    },
+    {
+     "name": "Story Previews",
+     "desc": "세로 쇼츠 예고편 모음"
+    }
+   ],
+   "monetization": {
+    "state": "미수익화",
+    "subscribers_required": 1000,
+    "watch_hours_required": 4000,
+    "shorts_views_required": 10000000
+   }
+  },
+  "metrics": {
+   "subscribers": 0,
+   "views_total": 0,
+   "impressions_total": 0,
+   "views_28d": 0,
+   "impressions_28d": 0,
+   "watch_hours": 0,
+   "revenue_usd": 0.0,
+   "revenue_krw": 0,
+   "note": "YouTube Studio 채널 분석 기준 · 영상 공개 전이라 조회·노출 0"
+  },
+  "videos": [
+   {
+    "vol": 1,
+    "title": "Pip and the Cozy Forest Blanket",
+    "book_status": "KDP Live",
+    "full": {
+     "status": "예약",
+     "date": "2026-12-11 09:30",
+     "note": "영어·한국어 자막"
+    },
+    "shorts": {
+     "status": "예약",
+     "date": "2026-12-12 09:30",
+     "note": "풀영상 관련 동영상 연결"
+    }
+   },
+   {
+    "vol": 2,
+    "title": "Goodnight, Little Cozy Room",
+    "book_status": "KDP Live · 제작 중",
+    "full": {
+     "status": "제작 중",
+     "date": "2026-12-18 09:30",
+     "planned": true
+    },
+    "shorts": {
+     "status": "제작 중",
+     "date": "2026-12-19 09:30",
+     "planned": true
+    }
+   },
+   {
+    "vol": 3,
+    "title": "Pippin’s Snowy Morning Bakery",
+    "book_status": "KDP Live · 제작 대기",
+    "full": {
+     "status": "제작 대기"
+    },
+    "shorts": {
+     "status": "제작 대기"
+    }
+   },
+   {
+    "vol": 4,
+    "title": "Milo & Coco’s Cozy Day",
+    "book_status": "KDP Live · 제작 대기",
+    "full": {
+     "status": "제작 대기"
+    },
+    "shorts": {
+     "status": "제작 대기"
+    }
+   }
+  ],
+  "brands": {
+   "prefix": "EX BRAND",
+   "count": 10,
+   "state": "10개 개설 완료",
+   "handle_note": "@EXBRAND01-v5l · @EXBRAND02 ~ @EXBRAND10",
+   "next": "쿠팡 커넥트 준비 중 · 파트너스 활동 채널로 사용"
+  },
+  "note": "YouTube Studio 기준 · 2026-12-07 15:00 KST · 정기 점검이 data.json의 youtube만 갱신하면 요약 탭과 유튜브 탭에 함께 반영됩니다."
  }
 }
