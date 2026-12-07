@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-07 12:00 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/7 12:00 KST)",
-  "updated_at": "2026-12-07T12:00:00+09:00",
+  "as_of": "2026-12-07 13:00 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/7 13:00 KST)",
+  "updated_at": "2026-12-07T13:00:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -32,7 +32,7 @@
   "units": 0,
   "kenp_pages": 0,
   "royalty_usd": 0.0,
-  "reports_note": "KDP Reports: 판매 0 · KENP 0 (2026-12-07 12:00 기준 · 페이퍼백 포함) · 12/6 최종(Yesterday)도 주문 0·KENP 0 · 이번 달 판매 없음",
+  "reports_note": "KDP Reports: 판매 0 · KENP 0 (2026-12-07 13:00 기준 · 페이퍼백 포함) · 12/6 최종(Yesterday)도 주문 0·KENP 0 · 이번 달 판매 없음",
   "coloring": [
    {
     "name": "Cozy Rooms Vol. 1 (페이퍼백)",
@@ -476,7 +476,7 @@
     "note": "내지 94p·표지 PDF 완성 · 2027-01-31·02-07 대기열"
    }
   ],
-  "note": "유료 판매 0 · 무료 샘플 $0 다운로드 2회 · 상품 35개 전부 게시(Cozy Stationery 5종 12/7 공개) · 12:00 조회 51(11:00 50 → +1, Direct 48 / Pinterest 1 / github.io 1 / kejinny 1 · 미국 48·한국 3) · Analytics 창은 아직 11/6~12/6 UTC라 이 +1은 12/7이 아니라 12/6 구간 지연 집계분"
+  "note": "유료 판매 0 · 무료 샘플 $0 다운로드 2회 · 상품 35개 전부 게시(Cozy Stationery 5종 12/7 공개) · 13:00 조회 51(12:00과 동일, Direct 48 / Pinterest 1 / github.io 1 / kejinny 1) · Analytics 창은 아직 11/6~12/6 UTC(자정 3시간 경과 후에도 그대로)"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -486,7 +486,7 @@
   "engagement_24h": 2,
   "outbound_clicks_24h": 0,
   "saves_24h": 0,
-  "note": "핀 43개(Cozy Rooms 10 · Cozy Forest 6 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · Cozy Stationery & Bookshop 5 · 동화책 아마존 핀 2) · 24h 노출 64(창 12/6~12/7 · 11:00 71에서 지난 24시간 창이 굴러가며 감소) · 참여 2 · 아웃바운드 0 · 저장 0 · 7일 473(창 11/30~12/7, 동일) · 30일 473(창 11/7~12/7, 동일) · 24h 최다: Vol.2 아마존·Forest 아마존 6 · Vol.1 아마존·Vol.3 아마존 5 · Dino 번들·Jungle·Seasons·FREE Dino·Vol.3 PDF·Vol.2 PDF·번들·FREE Rooms 4 · Cozy Stationery 새 보드 5핀은 아직 노출 0"
+  "note": "핀 43개(Cozy Rooms 10 · Cozy Forest 6 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · Cozy Stationery & Bookshop 5 · 동화책 아마존 핀 2) · 24h 노출 64(창 12/6~12/7 · 12:00과 같은 값·같은 구성) · 참여 2 · 아웃바운드 0 · 저장 0 · 7일 473(창 11/30~12/7, 동일) · 30일 473(창 11/7~12/7, 동일) · 24h 최다: Vol.2 아마존·Forest 아마존 6 · Vol.1 아마존·Vol.3 아마존 5 · Dino 번들·Jungle·Seasons·FREE Dino·Vol.3 PDF·Vol.2 PDF·Rooms 번들·FREE Rooms 4 · Cozy Stationery 새 보드 5핀은 게시 2시간 20분째 노출·저장·클릭 0"
  },
  "storybooks": [
   {
@@ -1369,6 +1369,11 @@
  "schedule": {
   "today": [
    {
+    "time": "13:00",
+    "title": "13시 점검 — 판매 변동 없음(Gumroad 조회 51 · 핀 24h 64)",
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 51(12:00과 동일)·상품 35개 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473 · 30일 473 · 아웃바운드 0"
+   },
+   {
     "time": "12:00",
     "title": "12시 점검 — 판매 변동 없음(Gumroad 조회 51 · 핀 24h 64)",
     "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 51(11:00 50 → +1)·상품 35개 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473 · 30일 473 · 아웃바운드 0"
@@ -1500,6 +1505,11 @@
    }
   ],
   "calendar": [
+   {
+    "date": "2026-12-07 (월) 13:00 확인",
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 51(12:00과 동일) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)",
+    "done": true
+   },
    {
     "date": "2026-12-07 (월) 12:00 확인",
     "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 51(11:00 50) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)",
@@ -1676,7 +1686,7 @@
  "settlement": {
   "exchange_rate": 1450,
   "rate_label": "1 USD = 1,450원",
-  "as_of": "2026-12-07 12:00 KST",
+  "as_of": "2026-12-07 13:00 KST",
   "source": "전자책-출간-판매정산표.xlsx · 연도별_월별_정산현황 / 플랫폼별_정산규칙",
   "status_rule": "정산 대기 = 판매 후 지급일 전이거나 최소 지급액 미달 · 입금 예정 = 지급일이 31일 안으로 다가옴 · 입금 완료 = 실제 입금 확인",
   "summary": {
