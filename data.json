@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-07 09:00 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/7 09:00 KST)",
-  "updated_at": "2026-12-07T09:00:00+09:00",
+  "as_of": "2026-12-07 10:00 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/7 10:00 KST)",
+  "updated_at": "2026-12-07T10:00:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -14,7 +14,7 @@
   "gumroad_paid_sales": 0,
   "gumroad_free_downloads": 2,
   "gumroad_revenue_usd": 0.0,
-  "pinterest_impressions_24h": 125,
+  "pinterest_impressions_24h": 78,
   "pinterest_clicks_24h": 0,
   "storybooks_total": 20,
   "storybooks_live": 4,
@@ -32,7 +32,7 @@
   "units": 0,
   "kenp_pages": 0,
   "royalty_usd": 0.0,
-  "reports_note": "KDP Reports: 판매 0 · KENP 0 (2026-12-07 09:00 기준 · 페이퍼백 포함) · 12/6 최종(Yesterday)도 주문 0·KENP 0 · 이번 달 판매 없음",
+  "reports_note": "KDP Reports: 판매 0 · KENP 0 (2026-12-07 10:00 기준 · 페이퍼백 포함) · 12/6 최종(Yesterday)도 주문 0·KENP 0 · 이번 달 판매 없음",
   "coloring": [
    {
     "name": "Cozy Rooms Vol. 1 (페이퍼백)",
@@ -410,17 +410,17 @@
     "note": "$0+ · 7p 샘플 PDF · 12/6 공개"
    }
   ],
-  "note": "유료 판매 0 · 무료 샘플 $0 다운로드 2회 · 상품 30개 전부 게시 · 09:00 조회 48(08:00과 동일, Direct 45 / Pinterest 1 / github.io 1 / kejinny 1) · Analytics 창은 아직 11/6~12/6 UTC (UTC 자정이 지났지만 11/7~12/7로 아직 넘어가지 않음)"
+  "note": "유료 판매 0 · 무료 샘플 $0 다운로드 2회 · 상품 30개 전부 게시 · 10:00 조회 48(09:00과 동일, Direct 45 / Pinterest 1 / github.io 1 / kejinny 1) · Analytics 창은 아직 11/6~12/6 UTC"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure",
   "pins": 38,
-  "impressions_24h": 125,
+  "impressions_24h": 78,
   "engagement_24h": 2,
   "outbound_clicks_24h": 0,
   "saves_24h": 0,
-  "note": "핀 38개(Cozy Rooms 10 · Cozy Forest 6 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · 동화책 아마존 핀 2) · 24h 노출 125(창 12/6~12/7 — UTC 자정 지나 창이 하루 굴러갔지만 값은 08:00과 동일, 구성은 Vol.2 PDF 8→5 · Vol.3 PDF 8→5로 교체) · 참여 2 · 아웃바운드 0 · 저장 0 · 7일 473(창 11/30~12/7, 08:00의 11/29~12/6에서 창 이동·값 동일) · 30일 473(창 11/7~12/7, 08:00의 11/6~12/6에서 창 이동·값 동일) · 24h 최다: Dino Jungle 9 · Rooms Vol.1 아마존 9 · Dino 번들 8 · Dino Seasons 8 · Vol.2 아마존 6 · FREE Dino 6 · Forest 아마존 6 · Dino Friends 6 · Vol.3 PDF 5 · Vol.2 PDF 5 · Vol.3 아마존 5 · 번들 5 · FREE Rooms 5"
+  "note": "핀 38개(Cozy Rooms 10 · Cozy Forest 6 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · 동화책 아마존 핀 2) · 24h 노출 78(창 12/6~12/7 — 09:00의 125는 창 이동 직후 이전 창 값이 지연 표시된 것이고, 10:00 새 조회에서 78로 확정) · 참여 2 · 아웃바운드 0 · 저장 0 · 7일 473(창 11/30~12/7, 동일) · 30일 473(창 11/7~12/7, 동일) · 24h 최다: Vol.1 아마존 7 · Vol.2 아마존 6 · Dino 번들 6 · Dino Jungle 6 · Dino Seasons 6 · FREE Dino 6 · Forest 아마존 6 · Vol.3 아마존 5 · Vol.3 PDF 4 · Vol.2 PDF 4 · 번들 4 · FREE Rooms 4"
  },
  "storybooks": [
   {
@@ -1237,6 +1237,11 @@
  "schedule": {
   "today": [
    {
+    "time": "10:00",
+    "title": "10시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 24h 78로 확정)",
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 78(창 12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7) · 아웃바운드 0"
+   },
+   {
     "time": "09:00",
     "title": "09시 점검 — 판매 변동 없음(8권 Live 유지 · Pinterest 기간 창 이동)",
     "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 125(창 12/6~12/7, 값 동일) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7) · 아웃바운드 0"
@@ -1348,6 +1353,11 @@
    }
   ],
   "calendar": [
+   {
+    "date": "2026-12-07 (월) 10:00 확인",
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 78(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)",
+    "done": true
+   },
    {
     "date": "2026-12-07 (월) 09:00 확인",
     "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 125(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)",
@@ -1509,7 +1519,7 @@
  "settlement": {
   "exchange_rate": 1450,
   "rate_label": "1 USD = 1,450원",
-  "as_of": "2026-12-07 09:00 KST",
+  "as_of": "2026-12-07 10:00 KST",
   "source": "전자책-출간-판매정산표.xlsx · 연도별_월별_정산현황 / 플랫폼별_정산규칙",
   "status_rule": "정산 대기 = 판매 후 지급일 전이거나 최소 지급액 미달 · 입금 예정 = 지급일이 31일 안으로 다가옴 · 입금 완료 = 실제 입금 확인",
   "summary": {
