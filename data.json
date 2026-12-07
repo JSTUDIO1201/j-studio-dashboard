@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "J STUDIO 업무 대시보드",
-  "as_of": "2026-12-07 10:00 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/7 10:00 KST)",
-  "updated_at": "2026-12-07T10:00:00+09:00",
+  "as_of": "2026-12-07 11:00 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + KDP 등록 결과 (12/7 11:00 KST)",
+  "updated_at": "2026-12-07T11:00:00+09:00",
   "exchange_rate_krw": 1450
  },
  "summary": {
@@ -20,10 +20,10 @@
   "storybooks_live": 4,
   "storybooks_in_review": 0,
   "storybooks_waiting": 16,
-  "coloring_titles": 44,
-  "coloring_live": 34,
+  "coloring_titles": 50,
+  "coloring_live": 39,
   "coloring_in_review": 0,
-  "coloring_waiting": 10,
+  "coloring_waiting": 11,
   "next_kdp_date": "2026-12-13 (일) 09:00 KST",
   "next_kdp_items": "포근한 숲속 Vol. 2·3 (12/13) · Cats&Dogs Vol. 1·2 (12/20) · Cats&Dogs Vol.3·빵집 Vol.1 (12/27) · 빵집 Vol.2·3 (2027-01-03) · 아기 동물·탈것 Vol.1·2 (01-10) · Vol.3 (01-17)",
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)"
@@ -408,19 +408,85 @@
     "views": 0,
     "sales": 0,
     "note": "$0+ · 7p 샘플 PDF · 12/6 공개"
+   },
+   {
+    "name": "The Cozy Stationery Shop Vol. 1",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-stationery-vol1",
+    "views": 0,
+    "sales": 0,
+    "note": "48p PDF 17.8MB · 8~13세 문구점 45장 · 판권 2p · 12/7 공개"
+   },
+   {
+    "name": "The Cozy Bookshop Vol. 2",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-bookshop-vol2",
+    "views": 0,
+    "sales": 0,
+    "note": "48p PDF 17.6MB · 서점 45장 · 12/7 공개"
+   },
+   {
+    "name": "Cozy Winter Desk Vol. 3",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-winter-desk-vol3",
+    "views": 0,
+    "sales": 0,
+    "note": "48p PDF 17.1MB · 겨울 저널 45장 · 12/7 공개"
+   },
+   {
+    "name": "Cozy Stationery & Bookshop 1~3권 합본 번들",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-stationery-bundle",
+    "views": 0,
+    "sales": 0,
+    "note": "138p PDF(135장) · 개별 대비 33% 할인 · 12/7 공개"
+   },
+   {
+    "name": "Cozy Stationery & Bookshop 무료 샘플 5장",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-stationery-free-sample",
+    "views": 0,
+    "sales": 0,
+    "note": "$0+ · 7p 샘플 PDF · 12/7 공개"
+   },
+   {
+    "name": "Cozy Stationery & Bookshop Vol. 1~3 (KDP 페이퍼백)",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "status": "KDP 등록 대기",
+    "isbn": "발급 예정",
+    "link": "",
+    "views": 0,
+    "sales": 0,
+    "note": "내지 94p·표지 PDF 완성 · 2027-01-31·02-07 대기열"
    }
   ],
   "note": "유료 판매 0 · 무료 샘플 $0 다운로드 2회 · 상품 30개 전부 게시 · 10:00 조회 48(09:00과 동일, Direct 45 / Pinterest 1 / github.io 1 / kejinny 1) · Analytics 창은 아직 11/6~12/6 UTC"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
-  "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure",
-  "pins": 38,
+  "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop",
+  "pins": 43,
   "impressions_24h": 78,
   "engagement_24h": 2,
   "outbound_clicks_24h": 0,
   "saves_24h": 0,
-  "note": "핀 38개(Cozy Rooms 10 · Cozy Forest 6 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · 동화책 아마존 핀 2) · 24h 노출 78(창 12/6~12/7 — 09:00의 125는 창 이동 직후 이전 창 값이 지연 표시된 것이고, 10:00 새 조회에서 78로 확정) · 참여 2 · 아웃바운드 0 · 저장 0 · 7일 473(창 11/30~12/7, 동일) · 30일 473(창 11/7~12/7, 동일) · 24h 최다: Vol.1 아마존 7 · Vol.2 아마존 6 · Dino 번들 6 · Dino Jungle 6 · Dino Seasons 6 · FREE Dino 6 · Forest 아마존 6 · Vol.3 아마존 5 · Vol.3 PDF 4 · Vol.2 PDF 4 · 번들 4 · FREE Rooms 4"
+  "note": "핀 43개(Cozy Rooms 10 · Cozy Forest 6 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · Cozy Stationery & Bookshop 5 · 동화책 아마존 핀 2) · 12/7 11:05 Cozy Stationery 새 보드 5핀 게시"
  },
  "storybooks": [
   {
@@ -1232,10 +1298,81 @@
    "views": 0,
    "sales": 0,
    "note": "내지 94p·표지 PDF 완성 · 2027-01-17·01-24 대기열"
+  },
+  {
+   "name": "The Cozy Stationery Shop Vol. 1",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-stationery-vol1",
+   "views": 0,
+   "sales": 0,
+   "note": "48p PDF 17.8MB · 8~13세 문구점 45장 · 판권 2p · 12/7 공개"
+  },
+  {
+   "name": "The Cozy Bookshop Vol. 2",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-bookshop-vol2",
+   "views": 0,
+   "sales": 0,
+   "note": "48p PDF 17.6MB · 서점 45장 · 12/7 공개"
+  },
+  {
+   "name": "Cozy Winter Desk Vol. 3",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-winter-desk-vol3",
+   "views": 0,
+   "sales": 0,
+   "note": "48p PDF 17.1MB · 겨울 저널 45장 · 12/7 공개"
+  },
+  {
+   "name": "Cozy Stationery & Bookshop 1~3권 합본 번들",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-stationery-bundle",
+   "views": 0,
+   "sales": 0,
+   "note": "138p PDF(135장) · 개별 대비 33% 할인 · 12/7 공개"
+  },
+  {
+   "name": "Cozy Stationery & Bookshop 무료 샘플 5장",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-stationery-free-sample",
+   "views": 0,
+   "sales": 0,
+   "note": "$0+ · 7p 샘플 PDF · 12/7 공개"
+  },
+  {
+   "name": "Cozy Stationery & Bookshop Vol. 1~3 (KDP 페이퍼백)",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "status": "KDP 등록 대기",
+   "isbn": "발급 예정",
+   "link": "",
+   "views": 0,
+   "sales": 0,
+   "note": "내지 94p·표지 PDF 완성 · 2027-01-31·02-07 대기열"
   }
  ],
  "schedule": {
   "today": [
+   {
+    "time": "11:00",
+    "title": "컬러링북 새 시리즈 Cozy Stationery & Bookshop 1~3권 제작·출간 (8~13세)",
+    "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드 · KDP 대기열 2027-01-31·02-07 추가"
+   },
    {
     "time": "10:00",
     "title": "10시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 24h 78로 확정)",
@@ -1519,7 +1656,7 @@
  "settlement": {
   "exchange_rate": 1450,
   "rate_label": "1 USD = 1,450원",
-  "as_of": "2026-12-07 10:00 KST",
+  "as_of": "2026-12-07 11:00 KST",
   "source": "전자책-출간-판매정산표.xlsx · 연도별_월별_정산현황 / 플랫폼별_정산규칙",
   "status_rule": "정산 대기 = 판매 후 지급일 전이거나 최소 지급액 미달 · 입금 예정 = 지급일이 31일 안으로 다가옴 · 입금 완료 = 실제 입금 확인",
   "summary": {
