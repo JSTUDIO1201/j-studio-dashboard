@@ -841,5 +841,78 @@ document.getElementById('view').addEventListener('click', function(ev){
 document.getElementById('refresh').addEventListener('click', load);
 load();
 </script>
-</body>
+<script>
+  /* J STUDIO 대시보드 — 데이터 연결 (2026-12-08)
+  data.json(파일) 대신 실시간 저장소를 먼저 읽고, 바뀌면 새로고침 없이 다시 그린다.
+  실시간 저장소를 못 읽으면 예전처럼 ./data.json 을 쓴다. */
+  (function () {
+    var CLOUD = 'https://loa-sync-default-rtdb.asia-southeast1.firebasedatabase.app/jstudio.json';
+    function cloudFetch() {
+      return fetch(CLOUD + '?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (o) { if (!o || !o.meta) throw new Error('empty'); return o; });
+    }
+    function fileFetch() {
+      return fetch('./data.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    }
+    var btn = document.getElementById('refresh');
+    function newLoad() {
+      if (btn) btn.className = 'loading';
+      cloudFetch()
+      .catch(fileFetch)
+      .then(function (res) {
+        if (btn) btn.className = '';
+        window.D = res;
+        if (window.D) window.D.meta = window.D.meta || {};
+        window.render();
+      })
+      .catch(function (err) {
+        if (btn) btn.className = '';
+        window.D = { error: String(err) };
+        window.render();
+      });
+    }
+    // 새로고침 버튼을 새 load 에 연결한다
+    window.load = newLoad;
+    if (btn && btn.parentNode) {
+      var fresh = btn.cloneNode(true);
+      btn.parentNode.replaceChild(fresh, btn);
+      btn = fresh;
+      fresh.addEventListener('click', newLoad);
+    }
+    newLoad();
+    // 저장소가 바뀌면 바로 다시 그린다
+    if (typeof EventSource !== 'undefined') {
+      var es = null, retry = null;
+      function open() {
+        if (es) return;
+        try { es = new EventSource(CLOUD); } catch (e) { return; }
+        es.addEventListener('put', function (ev) {
+          try {
+            var o = JSON.parse(ev.data);
+            if (!o || !o.data || !o.data.meta) return;
+            window.D = o.data;
+            window.D.meta = window.D.meta || {};
+            window.render();
+          } catch (e) {}
+        });
+        es.onerror = function () {
+          try { es.close(); } catch (e) {}
+          es = null;
+          clearTimeout(retry);
+          retry = setTimeout(open, 5000);
+        };
+      }
+      open();
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) return;
+        open();
+        newLoad();
+      });
+    }
+  })();
+</script>
+  
+</script></body>
 </html>
