@@ -1091,7 +1091,7 @@ function viewCoupang(d){
   html += '</div>';
   html += '<div style="font-size:10.5px;color:#95A2B0;line-height:1.5;margin:0 4px 2px">파트너스 ID <b style="color:var(--ink)">' + esc(cp.partner_id || '') + '</b> · ' + esc(cp.status || '') + ' · 채널별 집계 ' + (cp.channel_breakdown ? '있음' : '없음(전체 합계만)') + '</div>';
 
-  html += '<div class="sect">' + esc(ch.name) + (ch.handle ? ' · ' + esc(ch.handle) : '') + '<em>' + (ch.metrics ? '이 채널 실적' : '전체 합계') + '</em></div>';
+  html += '<div class="sect">' + esc(ch.name) + (ch.handle ? ' · ' + esc(ch.handle) : '') + '<em>' + (ch.key === 'all' ? '전체 합계' : '이 채널 실적') + '</em></div>';
   html += '<div class="kpis">';
   html += '<div class="kpi"><div class="l">클릭</div><div class="v">' + n0(base.clicks) + '회</div><div class="s">파트너스 링크 클릭</div></div>';
   html += '<div class="kpi"><div class="l">구매</div><div class="v">' + n0(base.orders) + '건</div><div class="s">구매 확정 건수</div></div>';
