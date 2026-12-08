@@ -526,7 +526,7 @@ function ytMiniRows(ys){
   ys.cs.forEach(function(s){
     html += '<div class="yt-mini"><span class="em">' + esc(s.ch.emoji || '▶') + '</span>' +
       '<span class="nm">' + esc(s.ch.name) + '</span>' +
-      '<span class="vw">' + n0(s.m.views_total) + '</span><span class="sb">조회</span>' +
+      '<span class="vw">' + n0(Number(s.m.views_total) > 0 ? s.m.views_total : (s.m.views_48h || 0)) + '</span><span class="sb">' + (Number(s.m.views_total) > 0 ? '조회' : '48시간') + '</span>' +
       '<span class="vw">' + s.counts.live + '</span><span class="sb">공개</span></div>';
   });
   html += '</div>';
@@ -714,7 +714,15 @@ function ytChannelBody(s){
   var html = '';
   html += '<div class="kpis">';
   html += '<div class="kpi"><div class="l">구독자</div><div class="v">' + n0(s.subs) + '명</div><div class="s">수익화 기준 ' + n0(s.need) + '명</div></div>';
-  html += '<div class="kpi"><div class="l">누적 조회</div><div class="v">' + n0(m.views_total) + '회</div><div class="s">최근 28일 ' + n0(m.views_28d) + '회</div></div>';
+  var has48 = (m.views_48h != null && isFinite(Number(m.views_48h)));
+  var zeroTotal = !(Number(m.views_total) > 0);
+  if (has48 && zeroTotal) {
+    /* 채널 집계가 아직 0 인 신규 채널 — 실제로 움직이는 48시간 값을 앞세운다 */
+    html += '<div class="kpi"><div class="l">48시간 조회</div><div class="v">' + n0(m.views_48h) + '회</div><div class="s">채널 누적 집계 아직 0 · 28일 0회</div></div>';
+  } else {
+    html += '<div class="kpi"><div class="l">누적 조회</div><div class="v">' + n0(m.views_total) + '회</div><div class="s">최근 28일 ' + n0(m.views_28d) + '회</div></div>';
+    if (has48) html += '<div class="kpi"><div class="l">48시간 조회</div><div class="v">' + n0(m.views_48h) + '회</div><div class="s">최근 2일</div></div>';
+  }
   html += '<div class="kpi"><div class="l">노출</div><div class="v">' + n0(m.impressions_total) + '회</div><div class="s">최근 28일 ' + n0(m.impressions_28d) + '회</div></div>';
   html += '<div class="kpi"><div class="l">수익</div><div class="v">' + usd(m.revenue_usd) + '</div><div class="s">' + krw(m.revenue_krw) + ' · ' + esc(mon.state || '미수익화') + '</div></div>';
   html += '</div>';
