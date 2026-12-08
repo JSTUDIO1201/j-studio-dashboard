@@ -159,6 +159,33 @@ main{padding:14px 14px 10px}
 .yt-k{font-size:9.5px;font-weight:800;color:#4A5A6A;background:var(--graybg);border-radius:6px;padding:2px 5px;min-width:40px;text-align:center;flex:none}
 .yt-when{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}
 .yt-note{color:var(--muted)}
+.yt-views{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.vline b{color:var(--ink);font-weight:700}
+/* 유튜브 3채널 하위 탭 */
+.link[data-goto]{cursor:pointer}
+.yt-tabs{display:flex;gap:7px;overflow-x:auto;padding:1px 1px 3px;margin:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.yt-tabs::-webkit-scrollbar{display:none}
+.yt-tab{flex:none;display:inline-flex;align-items:center;gap:5px;padding:9px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);font-family:inherit;font-size:11.5px;font-weight:800;letter-spacing:-.2px;cursor:pointer;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.yt-tab .em{font-size:13px;line-height:1}
+.yt-tab.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.yt-agg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11px;color:var(--muted);align-items:baseline}
+.yt-agg b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.yt-minis{margin:9px 0 3px;border-top:1px solid var(--line)}
+.yt-mini{display:flex;align-items:center;gap:7px;padding:7px 0;border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.yt-mini:last-child{border-bottom:0}
+.yt-mini .em{font-size:13px;flex:none}
+.yt-mini .nm{flex:1;min-width:0;color:var(--ink);font-weight:700;font-size:11.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.yt-mini .vw{font-weight:800;color:var(--ink)}
+.yt-mini .sb{font-size:9.5px;font-weight:700}
+.yt-vid{padding:11px 0;border-bottom:1px solid var(--line)}
+.yt-vid:first-child{padding-top:0}
+.yt-vid:last-child{border-bottom:0;padding-bottom:0}
+.yt-vid .vtop{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.yt-vid .vt{font-size:12.5px;font-weight:700;line-height:1.35;min-width:0}
+.yt-vid .vsub{font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.45}
+.yt-vid .vstat{font-size:11px;color:var(--muted);margin-top:6px;font-variant-numeric:tabular-nums}
+.yt-vid .vstat b{color:var(--ink);font-weight:800;font-size:12.5px}
+.yt-vid .vlink{display:inline-block;margin-top:5px;font-size:10.5px;color:var(--blue);font-weight:700;text-decoration:none}
 nav{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:430px;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-top:1px solid rgba(16,24,40,.07);display:flex;padding-bottom:env(safe-area-inset-bottom)}
 nav button{flex:1 1 0;min-width:0;border:0;background:none;padding:9px 0 8px;color:#8A96A3;font-size:9.5px;font-weight:700;font-family:inherit;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative;letter-spacing:-.2px;white-space:nowrap}
 nav button.on{color:var(--navy)}
@@ -407,7 +434,7 @@ function booksCard(d){
   return html;
 }
 
-/* ── 유튜브 (data.youtube 단일 소스 · 요약 탭과 유튜브 탭이 같은 ytStats/ytSummaryCard 를 씁니다) ── */
+/* ── 유튜브 (data.youtube 단일 소스 · 요약 탭 카드와 유튜브 탭 3개 하위 탭이 같은 ytStats 를 씁니다) ── */
 function n0(v){ v = Number(v); return (isFinite(v) ? v : 0).toLocaleString('ko-KR'); }
 var YT_BADGE = {live:'b-live', sched:'b-review', prod:'b-prod', wait:'b-wait', hold:'b-hold'};
 function ytKind(s){
@@ -429,73 +456,120 @@ function ytDate(p){
   if (m[4]) s += ' ' + (m[4].length < 2 ? '0' + m[4] : m[4]) + ':' + m[5];
   return s + ((p && p.planned) ? ' 예정' : '');
 }
-function ytStats(d){
-  var y = d.youtube || {};
-  var ch = y.channel || {};
-  var m = y.metrics || {};
-  var mon = ch.monetization || {};
-  var counts = {live:0, sched:0, prod:0, wait:0, hold:0};
-  var next = null;
-  (y.videos || []).forEach(function(v){
+/* 채널 안의 모든 영상 조각을 한 줄로 편다 (동화책형 videos + 쇼츠형 shorts) */
+function ytParts(ch){
+  var out = [];
+  (ch.videos || []).forEach(function(v){
     [['full','풀영상'], ['shorts','쇼츠']].forEach(function(pair){
       var p = v[pair[0]];
       if (!p || !p.status) return;
-      var k = ytKind(p.status);
-      counts[k]++;
-      if (k === 'sched' && p.date && (!next || String(p.date) < String(next.date))) {
-        next = {vol: v.vol, title: v.title, part: pair[1], date: p.date, planned: p.planned};
-      }
+      out.push({vol: v.vol, title: v.title, label: pair[1], p: p});
     });
+  });
+  (ch.shorts || []).forEach(function(sh){
+    if (!sh || !sh.status) return;
+    out.push({title: sh.title, label: '쇼츠', p: sh, short: sh});
+  });
+  return out;
+}
+function ytChannelStats(ch){
+  var m = ch.metrics || {};
+  var mon = m.monetization || {};
+  var counts = {live:0, sched:0, prod:0, wait:0, hold:0};
+  var next = null, rowViews = 0;
+  ytParts(ch).forEach(function(it){
+    var k = ytKind(it.p.status);
+    counts[k]++;
+    if (it.p.views != null && isFinite(Number(it.p.views))) rowViews += Number(it.p.views);
+    if (k === 'sched' && it.p.date && (!next || String(it.p.date) < String(next.date))) {
+      next = {vol: it.vol, title: it.title, part: it.label, date: it.p.date, planned: it.p.planned};
+    }
   });
   var subs = Number(m.subscribers) || 0;
   var need = Number(mon.subscribers_required) || 1000;
-  return {ch: ch, m: m, mon: mon, videos: y.videos || [], brands: y.brands || {}, counts: counts, next: next,
-    subs: subs, need: need, pct: Math.max(0, Math.min(100, (subs / (need || 1)) * 100)), asOf: y.as_of || ''};
+  return {ch: ch, m: m, mon: mon, counts: counts, next: next, rowViews: rowViews,
+    subs: subs, need: need, pct: Math.max(0, Math.min(100, (subs / (need || 1)) * 100))};
 }
-/* 요약 탭 카드 · 유튜브 탭 KPI 모두 ytStats(d) 하나만 읽습니다 (숫자 중복 없음) */
+/* 요약 탭 · 유튜브 탭 합산 · 하위 탭이 모두 이 한 함수만 읽습니다 */
+function ytStats(d){
+  var y = d.youtube || {};
+  var list = (y.channels && y.channels.length) ? y.channels : [];
+  var cs = list.map(ytChannelStats);
+  var agg = {subscribers:0, views_total:0, views_28d:0, impressions_total:0, impressions_28d:0,
+             watch_hours:0, revenue_usd:0, revenue_krw:0,
+             counts:{live:0, sched:0, prod:0, wait:0, hold:0}};
+  cs.forEach(function(s){
+    agg.subscribers += s.subs;
+    agg.views_total += Number(s.m.views_total) || 0;
+    agg.views_28d += Number(s.m.views_28d) || 0;
+    agg.impressions_total += Number(s.m.impressions_total) || 0;
+    agg.impressions_28d += Number(s.m.impressions_28d) || 0;
+    agg.watch_hours += Number(s.m.watch_hours) || 0;
+    agg.revenue_usd += Number(s.m.revenue_usd) || 0;
+    agg.revenue_krw += Number(s.m.revenue_krw) || 0;
+    Object.keys(agg.counts).forEach(function(k){ agg.counts[k] += s.counts[k]; });
+  });
+  return {y: y, list: list, cs: cs, agg: agg, brands: y.brands || {}, asOf: y.as_of || '',
+    note: y.note || '', need: cs[0] ? cs[0].need : 1000};
+}
+function ytMiniRows(ys){
+  var html = '<div class="yt-minis">';
+  ys.cs.forEach(function(s){
+    html += '<div class="yt-mini"><span class="em">' + esc(s.ch.emoji || '▶') + '</span>' +
+      '<span class="nm">' + esc(s.ch.name) + '</span>' +
+      '<span class="vw">' + n0(s.m.views_total) + '</span><span class="sb">조회</span>' +
+      '<span class="vw">' + s.counts.live + '</span><span class="sb">공개</span></div>';
+  });
+  html += '</div>';
+  return html;
+}
+/* 요약 탭 카드 — 3개 채널 합산 + 채널별 미니 요약 */
 function ytSummaryCard(d){
   var ys = ytStats(d);
+  var a = ys.agg;
   var chips = [
-    ['구독자', n0(ys.subs) + '명'],
-    ['조회수', n0(ys.m.views_total) + '회'],
-    ['노출수', n0(ys.m.impressions_total) + '회'],
-    ['수익', usd(ys.m.revenue_usd)]
+    ['구독자', n0(a.subscribers) + '명'],
+    ['누적 조회', n0(a.views_total) + '회'],
+    ['노출', n0(a.impressions_total) + '회'],
+    ['수익', usd(a.revenue_usd)]
   ];
   var html = '<div class="card yt-sum">';
-  html += '<div class="yt-head"><b>' + esc(ys.ch.name || 'YouTube') + '</b><span>' + esc(ys.ch.handle || '') + '</span></div>';
+  html += '<div class="yt-head"><b>' + ys.cs.length + '개 채널 합산</b><span>' + esc(ys.asOf) + '</span></div>';
   html += '<div class="chips">';
   chips.forEach(function(c){ html += '<div class="chip"><b>' + c[1] + '</b><span>' + esc(c[0]) + '</span></div>'; });
   html += '</div>';
-  html += '<div class="vline">예약 <b>' + ys.counts.sched + '편</b> · 제작 중 <b>' + ys.counts.prod + '편</b> · 제작 대기 <b>' + ys.counts.wait + '편</b></div>';
-  if (ys.next) html += '<div class="vline">다음 공개 <b>' + esc(ytDate(ys.next)) + '</b> · Vol.' + esc(ys.next.vol) + ' ' + esc(ys.next.part) + '</div>';
-  if (ys.ch.url) html += '<a class="link" href="' + esc(ys.ch.url) + '">채널 열기 ›</a>';
+  html += ytMiniRows(ys);
+  html += '<div class="vline">공개 <b>' + a.counts.live + '편</b> · 예약 <b>' + a.counts.sched + '편</b> · 업로드 대기 <b>' + a.counts.wait + '편</b></div>';
+  html += '<span class="link" role="button" data-goto="youtube">채널별로 보기 ›</span>';
+  html += '</div>';
   return html;
 }
-function viewYoutube(d){
-  var ys = ytStats(d);
-  var m = ys.m, ch = ys.ch, mon = ys.mon, b = ys.brands;
-  var html = '';
-  html += '<div class="sect">채널 지표<em>' + esc(ys.asOf) + '</em></div><div class="kpis">';
-  html += '<div class="kpi"><div class="l">구독자 수</div><div class="v">' + n0(ys.subs) + '명</div><div class="s">수익화 기준 ' + n0(ys.need) + '명</div></div>';
-  html += '<div class="kpi"><div class="l">누적 조회수</div><div class="v">' + n0(m.views_total) + '회</div><div class="s">최근 28일 ' + n0(m.views_28d) + '회</div></div>';
-  html += '<div class="kpi"><div class="l">누적 노출수</div><div class="v">' + n0(m.impressions_total) + '회</div><div class="s">최근 28일 ' + n0(m.impressions_28d) + '회</div></div>';
-  html += '<div class="kpi"><div class="l">유튜브 수익</div><div class="v">' + usd(m.revenue_usd) + '</div><div class="s">' + krw(m.revenue_krw) + '</div></div>';
+var YT_SEL = 0;
+function ytTabsBar(ys){
+  var html = '<div class="yt-tabs">';
+  ys.cs.forEach(function(s, i){
+    html += '<button type="button" class="yt-tab' + (i === YT_SEL ? ' on' : '') + '" data-yt="' + i + '">' +
+      '<span class="em">' + esc(s.ch.emoji || '▶') + '</span>' + esc(s.ch.name) + '</button>';
+  });
   html += '</div>';
-
-  html += '<div class="sect">채널</div><div class="card">';
-  html += '<div class="yt-head"><b>' + esc(ch.name || 'YouTube') + '</b><a href="' + esc(ch.url || '') + '">' + esc(ch.handle || '채널') + ' ›</a></div>';
-  var pls = (ch.playlists || []).map(function(p){ return p.name; }).join(' · ');
+  return html;
+}
+function ytAuthCard(s){
+  var a = s.ch.auth || {};
+  var html = '<div class="card">';
   html += '<div class="rulelist">';
-  html += '<div><b>업로드</b><span>' + esc(ch.upload_cycle || '') + '</span></div>';
-  html += '<div><b>재생목록</b><span>' + esc(pls) + '</span></div>';
-  html += '<div><b>수익화</b><span>' + esc(mon.state || '미수익화') + ' · 구독자 ' + n0(ys.subs) + '/' + n0(ys.need) + '명 · 시청 ' + n0(m.watch_hours) + '/' + n0(mon.watch_hours_required) + '시간</span></div>';
+  (a.steps || []).forEach(function(st){
+    html += '<div><b>' + esc(st.name) + '</b><span>' + ytBadge(st.state) + '</span></div>';
+  });
+  if (!(a.steps || []).length) html += '<div><b>상태</b><span>' + esc(a.label || '—') + '</span></div>';
   html += '</div>';
-  if (ys.pct > 0) html += '<div class="bar" style="margin-top:11px"><i style="width:' + ys.pct + '%;background:#2F6FED"></i></div>';
+  if (a.note) html += '<div class="vline">' + esc(a.note) + '</div>';
   html += '</div>';
-
-  html += '<div class="sect">동화책별 영상 · 예약 현황<em>예약 ' + ys.counts.sched + ' · 제작 중 ' + ys.counts.prod + ' · 제작 대기 ' + ys.counts.wait + '</em></div><div class="card">';
+  return html;
+}
+function ytVidRows(ch){
   var rows = '';
-  (ys.videos || []).forEach(function(v){
+  (ch.videos || []).forEach(function(v){
     rows += '<div class="row"><div class="vol">Vol.' + esc(v.vol) + '</div><div class="body">';
     rows += '<div class="title">' + esc(v.title) + '</div>';
     if (v.book_status) rows += '<div class="concept">' + esc(v.book_status) + '</div>';
@@ -504,24 +578,88 @@ function viewYoutube(d){
       if (!p || !p.status) return;
       rows += '<div class="yt-row"><span class="yt-k">' + pair[1] + '</span>' + ytBadge(p.status);
       if (p.date) rows += '<span class="yt-when">' + esc(ytDate(p)) + '</span>';
+      if (p.views != null) rows += '<span class="yt-views">조회 ' + n0(p.views) + '</span>';
       if (p.note) rows += '<span class="yt-note">' + esc(p.note) + '</span>';
       rows += '</div>';
     });
     rows += '</div></div>';
   });
-  if (!rows) rows = '<div class="calempty">아직 등록된 영상이 없어요</div>';
-  html += rows + '</div>';
+  return rows || '<div class="calempty">아직 등록된 영상이 없어요</div>';
+}
+function ytShortRows(shorts){
+  var html = '';
+  (shorts || []).forEach(function(s){
+    html += '<div class="yt-vid"><div class="vtop"><div class="vt">' + esc(s.title) + '</div>' + ytBadge(s.status) + '</div>';
+    if (s.subject) html += '<div class="vsub">' + esc(s.subject) + '</div>';
+    var stat = [];
+    if (s.views != null) stat.push('<b>' + n0(s.views) + '</b>회 조회');
+    if (s.avg_view_pct != null) stat.push('평균 조회율 ' + s.avg_view_pct + '%');
+    if (s.likes != null) stat.push('좋아요 ' + n0(s.likes));
+    if (s.date) stat.push(ytDate(s));
+    if (stat.length) html += '<div class="vstat">' + stat.join(' · ') + '</div>';
+    if (s.note) html += '<div class="vsub">' + esc(s.note) + '</div>';
+    if (s.url) html += '<a class="vlink" href="' + esc(s.url) + '">youtube.com/shorts/' + esc(s.video_id) + ' ›</a>';
+    html += '</div>';
+  });
+  return html || '<div class="calempty">아직 공개된 쇼츠가 없어요</div>';
+}
+function ytChannelBody(s){
+  var m = s.m, mon = s.mon, ch = s.ch;
+  var html = '';
+  html += '<div class="kpis">';
+  html += '<div class="kpi"><div class="l">구독자</div><div class="v">' + n0(s.subs) + '명</div><div class="s">수익화 기준 ' + n0(s.need) + '명</div></div>';
+  html += '<div class="kpi"><div class="l">누적 조회</div><div class="v">' + n0(m.views_total) + '회</div><div class="s">최근 28일 ' + n0(m.views_28d) + '회</div></div>';
+  html += '<div class="kpi"><div class="l">노출</div><div class="v">' + n0(m.impressions_total) + '회</div><div class="s">최근 28일 ' + n0(m.impressions_28d) + '회</div></div>';
+  html += '<div class="kpi"><div class="l">수익</div><div class="v">' + usd(m.revenue_usd) + '</div><div class="s">' + krw(m.revenue_krw) + ' · ' + esc(mon.state || '미수익화') + '</div></div>';
+  html += '</div>';
 
+  html += '<div class="sect">채널</div><div class="card">';
+  html += '<div class="yt-head"><b>' + esc(ch.emoji || '') + ' ' + esc(ch.name) + '</b><a href="' + esc(ch.url) + '">' + esc(ch.handle) + ' ›</a></div>';
+  html += '<div class="rulelist">';
+  html += '<div><b>업로드</b><span>' + esc(ch.upload_cycle || '') + '</span></div>';
+  if (ch.playlists && ch.playlists.length) html += '<div><b>재생목록</b><span>' + esc(ch.playlists.map(function(p){ return p.name; }).join(' · ')) + '</span></div>';
+  html += '<div><b>영상</b><span>공개 ' + s.counts.live + ' · 예약 ' + s.counts.sched + ' · 업로드 대기 ' + s.counts.wait + '</span></div>';
+  html += '</div>';
+  html += '</div>';
+
+  html += '<div class="sect">인증 상태<em>' + esc((ch.auth || {}).label || '') + '</em></div>';
+  html += ytAuthCard(s);
+
+  if (ch.videos) {
+    html += '<div class="sect">동화책별 영상 · 예약 현황<em>예약 ' + s.counts.sched + ' · 업로드 대기 ' + s.counts.wait + '</em></div><div class="card">' + ytVidRows(ch) + '</div>';
+  }
+  if (ch.shorts) {
+    html += '<div class="sect">쇼츠 실적<em>조회 ' + n0(s.rowViews) + '회</em></div><div class="card">' + ytShortRows(ch.shorts) + '</div>';
+  }
+  if (m.note) html += '<div class="vline">' + esc(m.note) + '</div>';
+  return html;
+}
+function viewYoutube(d){
+  var ys = ytStats(d);
+  if (!ys.cs.length) return '<div class="sect">유튜브</div><div class="card"><div class="vline" style="margin-top:0">채널 데이터가 아직 없어요.</div></div>';
+  if (YT_SEL < 0 || YT_SEL >= ys.cs.length) YT_SEL = 0;
+  var a = ys.agg;
+  var html = '';
+  html += '<div class="sect">' + ys.cs.length + '개 채널 합산<em>' + esc(ys.asOf) + '</em></div>';
+  html += '<div class="card"><div class="yt-agg">' +
+    '<span>구독자 <b>' + n0(a.subscribers) + '</b>명</span>' +
+    '<span>조회 <b>' + n0(a.views_total) + '</b>회</span>' +
+    '<span>노출 <b>' + n0(a.impressions_total) + '</b>회</span>' +
+    '<span>수익 <b>' + usd(a.revenue_usd) + '</b></span>' +
+    '</div><div class="vline" style="margin-top:6px">공개 <b>' + a.counts.live + '편</b> · 예약 <b>' + a.counts.sched + '편</b> · 업로드 대기 <b>' + a.counts.wait + '편</b></div></div>';
+  html += ytTabsBar(ys);
+  html += ytChannelBody(ys.cs[YT_SEL]);
+
+  var b = ys.brands;
   if (b && b.count) {
     var pad = function(n){ n = String(n); return n.length < 2 ? '0' + n : n; };
-    html += '<div class="sect">브랜드 채널 준비</div><div class="card">';
+    html += '<div class="sect">브랜드 채널</div><div class="card">';
     html += '<div class="hero-h"><b>' + esc(b.prefix || 'EX BRAND') + ' 01~' + pad(b.count) + '</b><span>' + esc(b.state || '') + '</span></div>';
     if (b.handle_note) html += '<div class="vline" style="margin-top:0">' + esc(b.handle_note) + '</div>';
     if (b.next) html += '<div class="vline">' + esc(b.next) + '</div>';
     html += '</div>';
   }
-
-  if (d.youtube && d.youtube.note) html += '<div class="sect">데이터 기준</div><div class="card"><div class="vline" style="margin-top:0">' + esc(d.youtube.note) + '</div></div>';
+  if (ys.note) html += '<div class="sect">데이터 기준</div><div class="card"><div class="vline" style="margin-top:0">' + esc(ys.note) + '</div></div>';
   return html;
 }
 
@@ -556,7 +694,8 @@ function viewSummary(d){
   }
 
   if (d.youtube) {
-    html += '<div class="sect">유튜브<em>' + esc(ytStats(d).ch.handle || '') + '</em></div>';
+    var yts = ytStats(d);
+    html += '<div class="sect">유튜브<em>' + yts.cs.length + '개 채널 · ' + esc(yts.asOf) + '</em></div>';
     html += ytSummaryCard(d);
   }
 
@@ -828,8 +967,21 @@ document.querySelectorAll('nav button').forEach(function(b){
 document.getElementById('view').addEventListener('click', function(ev){
   var view = document.getElementById('view');
   var node = ev.target;
-  while (node && node !== view && !(node.getAttribute && node.getAttribute('data-cal-toggle'))) node = node.parentNode;
+  while (node && node !== view && !(node.getAttribute && (node.getAttribute('data-cal-toggle') || node.getAttribute('data-yt') || node.getAttribute('data-goto')))) node = node.parentNode;
   if (!node || node === view) return;
+  if (node.getAttribute('data-yt') != null) {
+    YT_SEL = Number(node.getAttribute('data-yt')) || 0;
+    render();
+    var bar = document.querySelector('.yt-tabs');
+    if (bar && bar.scrollIntoView) { try { bar.scrollIntoView({block: 'start'}); } catch (e) { window.scrollTo(0, 0); } }
+    return;
+  }
+  if (node.getAttribute('data-goto')) {
+    TAB = node.getAttribute('data-goto');
+    render();
+    window.scrollTo(0, 0);
+    return;
+  }
   var k = node.getAttribute('data-cal-toggle');
   if (k === 'up') CAL_UI.up = !CAL_UI.up;
   else if (k === 'done') CAL_UI.done = !CAL_UI.done;

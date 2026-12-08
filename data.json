@@ -1998,106 +1998,311 @@
   ]
  },
  "youtube": {
-  "as_of": "2026-12-07 20:00 KST",
-  "channel": {
-   "name": "J STUDIO Stories",
-   "handle": "@JStudioStories",
-   "url": "https://www.youtube.com/@JStudioStories",
-   "created": "2026-12-07",
-   "upload_cycle": "주 1회 · 금 09:30 풀영상 / 토 09:30 쇼츠",
-   "playlists": [
-    {
-     "name": "Cozy Bedtime Stories",
-     "desc": "풀영상 전체 모음 · 밤 연속 재생"
-    },
-    {
-     "name": "Story Previews",
-     "desc": "세로 쇼츠 예고편 모음"
-    }
-   ],
-   "monetization": {
-    "state": "미수익화",
-    "subscribers_required": 1000,
-    "watch_hours_required": 4000,
-    "shorts_views_required": 10000000
-   }
-  },
-  "metrics": {
-   "subscribers": 0,
-   "views_total": 0,
-   "impressions_total": 0,
-   "views_28d": 0,
-   "impressions_28d": 0,
-   "watch_hours": 0,
-   "revenue_usd": 0.0,
-   "revenue_krw": 0,
-   "note": "YouTube Studio 채널 분석 기준 · 영상 공개 전이라 조회·노출 0 (구독자 0 · 28일 조회 0 · 시청시간 0.0 · 수익 $0 · 미수익화 기준일 12/2)"
-  },
-  "videos": [
+  "as_of": "2026-12-08 11:50 KST",
+  "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측",
+  "channels": [
    {
-    "vol": 1,
-    "title": "Pip and the Cozy Forest Blanket",
-    "book_status": "KDP Live",
-    "full": {
-     "status": "예약",
-     "date": "2026-12-11 09:30",
-     "note": "영어·한국어 자막"
+    "key": "stories",
+    "kind": "story",
+    "emoji": "📚",
+    "name": "J STUDIO Stories",
+    "handle": "@JStudioStories",
+    "url": "https://www.youtube.com/@JStudioStories",
+    "channel_id": "UCD8cOj8ycX8Zgq2jxq75-Yw",
+    "tagline": "동화책 낭독 · 풀영상과 세로 쇼츠",
+    "upload_cycle": "주 1회 · 금 09:30 풀영상 / 토 09:30 쇼츠",
+    "auth": {
+     "label": "3단계 고급 기능 완료",
+     "state": "done",
+     "steps": [
+      {
+       "name": "1단계 표준",
+       "state": "사용 설정됨",
+       "ok": true
+      },
+      {
+       "name": "2단계 중급",
+       "state": "사용 설정됨",
+       "ok": true
+      },
+      {
+       "name": "3단계 고급",
+       "state": "사용 설정됨",
+       "ok": true
+      }
+     ],
+     "note": "12/7 16:03 넣은 영상 인증이 12/8 승인됐어요. 설명란의 아마존·유튜브 링크가 이제 클릭 링크로 열립니다."
     },
-    "shorts": {
-     "status": "예약",
-     "date": "2026-12-12 09:30",
-     "note": "풀영상 관련 동영상 연결"
-    }
+    "metrics": {
+     "subscribers": 0,
+     "views_total": 3,
+     "views_28d": 0,
+     "impressions_total": 0,
+     "impressions_28d": 0,
+     "watch_hours": 0.0,
+     "revenue_usd": 0.0,
+     "revenue_krw": 0,
+     "monetization": {
+      "state": "미수익화",
+      "subscribers_required": 1000,
+      "watch_hours_required": 4000,
+      "shorts_views_required": 10000000
+     },
+     "note": "공개 영상 0편 · 조회 3회는 예약 영상 미리보기 조회(3권 풀 1·쇼츠 2)예요. 28일·노출 통계는 아직 집계 전(0)입니다."
+    },
+    "playlists": [
+     {
+      "name": "Cozy Bedtime Stories",
+      "desc": "풀영상 전체 모음 · 밤 연속 재생"
+     },
+     {
+      "name": "Story Previews",
+      "desc": "세로 쇼츠 예고편 모음"
+     }
+    ],
+    "videos": [
+     {
+      "vol": 1,
+      "title": "Pip and the Cozy Forest Blanket",
+      "book_status": "KDP Live",
+      "full": {
+       "status": "예약",
+       "date": "2026-12-11 09:30",
+       "views": 0,
+       "note": "영어·한국어 자막 · 4:10"
+      },
+      "shorts": {
+       "status": "예약",
+       "date": "2026-12-12 09:30",
+       "views": 0,
+       "note": "풀영상 관련 동영상 연결"
+      }
+     },
+     {
+      "vol": 2,
+      "title": "Goodnight, Little Cozy Room",
+      "book_status": "KDP Live",
+      "full": {
+       "status": "예약",
+       "date": "2026-12-18 09:30",
+       "views": 0,
+       "note": "영어·한국어 자막 · 썸네일 적용 · 4:01"
+      },
+      "shorts": {
+       "status": "예약",
+       "date": "2026-12-19 09:30",
+       "views": 0,
+       "note": "풀영상 관련 동영상 연결"
+      }
+     },
+     {
+      "vol": 3,
+      "title": "Pippin’s Snowy Morning Bakery",
+      "book_status": "KDP Live",
+      "full": {
+       "status": "예약",
+       "date": "2026-12-25 09:30",
+       "views": 1,
+       "note": "영어·한국어 자막 · 썸네일 적용 · 4:37"
+      },
+      "shorts": {
+       "status": "예약",
+       "date": "2026-12-26 09:30",
+       "views": 2,
+       "note": "풀영상 관련 동영상 연결"
+      }
+     },
+     {
+      "vol": 4,
+      "title": "Milo & Coco’s Cozy Day",
+      "book_status": "KDP Live · 4권 세트 완성",
+      "full": {
+       "status": "업로드 대기",
+       "date": "2026-12-08 20:30",
+       "planned": true,
+       "views": 0,
+       "note": "어제 일일 업로드 한도로 막혀 20:30 재시도 예약"
+      },
+      "shorts": {
+       "status": "업로드 대기",
+       "date": "2026-12-08 20:30",
+       "planned": true,
+       "views": 0,
+       "note": "같은 회차에 쇼츠도 함께 재시도"
+      }
+     }
+    ]
    },
    {
-    "vol": 2,
-    "title": "Goodnight, Little Cozy Room",
-    "book_status": "KDP Live",
-    "full": {
-     "status": "예약",
-     "date": "2026-12-18 09:30",
-     "note": "영어·한국어 자막 · 썸네일 적용"
+    "key": "rocket",
+    "kind": "shorts",
+    "emoji": "🚀",
+    "name": "오늘의 로켓특가",
+    "handle": "@오늘의로켓특가",
+    "url": "https://www.youtube.com/@오늘의로켓특가",
+    "channel_id": "UCiDBcdWabxEyrCQizjo58hQ",
+    "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
+    "upload_cycle": "매일 07:20 · 당일 로켓특가 5종 쇼츠",
+    "auth": {
+     "label": "3단계 고급 기능 완료",
+     "state": "done",
+     "steps": [
+      {
+       "name": "1단계 표준",
+       "state": "사용 설정됨",
+       "ok": true
+      },
+      {
+       "name": "2단계 중급",
+       "state": "사용 설정됨",
+       "ok": true
+      },
+      {
+       "name": "3단계 고급",
+       "state": "사용 설정됨",
+       "ok": true
+      }
+     ],
+     "note": "전화 인증(010-2951-2937)으로 2단계가 열렸고 3단계까지 승인됐어요. 설명란·고정댓글 링크가 클릭 링크로 열립니다."
     },
-    "shorts": {
-     "status": "예약",
-     "date": "2026-12-19 09:30",
-     "note": "풀영상 관련 동영상 연결"
-    }
+    "metrics": {
+     "subscribers": 0,
+     "views_total": 258,
+     "views_28d": 0,
+     "impressions_total": 0,
+     "impressions_28d": 0,
+     "watch_hours": 0.0,
+     "revenue_usd": 0.0,
+     "revenue_krw": 0,
+     "monetization": {
+      "state": "미수익화",
+      "subscribers_required": 1000,
+      "watch_hours_required": 4000,
+      "shorts_views_required": 10000000
+     },
+     "note": "공개 쇼츠 2편 조회 합계 258회(11:37 기준) · 28일·노출 통계는 아직 집계 전(0)입니다."
+    },
+    "shorts": [
+     {
+      "title": "12/8 생활용품 로켓특가 5종",
+      "subject": "가그린 · 키친타월 · 리큐 · 핫팩 · 옷걸이",
+      "video_id": "OeLsVUthEC8",
+      "url": "https://youtube.com/shorts/OeLsVUthEC8",
+      "status": "공개",
+      "date": "2026-12-08 07:55",
+      "views": 11,
+      "avg_view_pct": 28.3,
+      "likes": 0,
+      "note": "공개 3시간 40분 · 평균 조회율 28.3% · 댓글 1"
+     },
+     {
+      "title": "12/7 주방특가 5종",
+      "subject": "만 원대 조리도구 ~ 61% 할인 프라이팬",
+      "video_id": "WAC4kCMW6mg",
+      "url": "https://youtube.com/shorts/WAC4kCMW6mg",
+      "status": "공개",
+      "date": "2026-12-07 19:00",
+      "views": 247,
+      "avg_view_pct": 41.1,
+      "likes": null,
+      "note": "231회(41.1%)에서 247회로 증가 · 평균 조회율은 231회 시점 값"
+     },
+     {
+      "title": "12/7 가전특가 5종",
+      "subject": "가전 특가 5종",
+      "video_id": "",
+      "url": "",
+      "status": "예약",
+      "date": "2026-12-08 19:30",
+      "views": null,
+      "note": "어제 일일 업로드 한도로 막혀 오늘 19:30 업로드 재시도 예약"
+     }
+    ]
    },
    {
-    "vol": 3,
-    "title": "Pippin’s Snowy Morning Bakery",
-    "book_status": "KDP Live",
-    "full": {
-     "status": "예약",
-     "date": "2026-12-25 09:30",
-     "note": "영어·한국어 자막 · 썸네일 적용"
+    "key": "kitchen",
+    "kind": "shorts",
+    "emoji": "🍳",
+    "name": "주방살림 픽",
+    "handle": "@주방살림픽",
+    "url": "https://www.youtube.com/@주방살림픽",
+    "channel_id": "UC-WTS7uPqr3Rt74XSDssXyQ",
+    "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
+    "upload_cycle": "매일 18:30 · 주방 꿀템 4~5종 쇼츠",
+    "auth": {
+     "label": "전화 인증 보류",
+     "state": "hold",
+     "steps": [
+      {
+       "name": "1단계 표준",
+       "state": "사용 설정됨",
+       "ok": true
+      },
+      {
+       "name": "2단계 중급",
+       "state": "요건 충족 · 인증 필요",
+       "ok": false
+      },
+      {
+       "name": "3단계 고급",
+       "state": "요건 충족 · 인증 필요",
+       "ok": false
+      }
+     ],
+     "note": "전화번호 1개당 연 2계정 한도를 J STUDIO Stories·오늘의 로켓특가가 이미 써서 인증이 막혔어요. 다른 번호가 있으면 열 수 있습니다."
     },
-    "shorts": {
-     "status": "예약",
-     "date": "2026-12-26 09:30",
-     "note": "풀영상 관련 동영상 연결"
-    }
-   },
-   {
-    "vol": 4,
-    "title": "Milo & Coco’s Cozy Day",
-    "book_status": "KDP Live · 제작 대기",
-    "full": {
-     "status": "제작 대기"
+    "metrics": {
+     "subscribers": 0,
+     "views_total": 1097,
+     "views_28d": 0,
+     "impressions_total": 0,
+     "impressions_28d": 0,
+     "watch_hours": 0.0,
+     "revenue_usd": 0.0,
+     "revenue_krw": 0,
+     "monetization": {
+      "state": "미수익화",
+      "subscribers_required": 1000,
+      "watch_hours_required": 4000,
+      "shorts_views_required": 10000000
+     },
+     "note": "공개 쇼츠 2편 조회 합계 1,097회(11:43 기준) · 28일·노출 통계는 아직 집계 전(0)입니다."
     },
-    "shorts": {
-     "status": "제작 대기"
-    }
+    "shorts": [
+     {
+      "title": "밀폐용기 추천 5종",
+      "subject": "유리 · 트라이탄 · 스텐 · 김치통 · 냉동밥",
+      "video_id": "WvKZWFHnxOo",
+      "url": "https://youtube.com/shorts/WvKZWFHnxOo",
+      "status": "공개",
+      "date": "2026-12-07 19:00",
+      "views": 976,
+      "avg_view_pct": 44.3,
+      "likes": 1,
+      "note": "공개 16시간 39분 · 평균 조회율 44.3% · 좋아요 1 · 세 채널 중 최고"
+     },
+     {
+      "title": "직장인 도시락통 4종",
+      "subject": "용량 · 보온력 · 전자레인지 비교",
+      "video_id": "BSvRqaP0PGw",
+      "url": "https://youtube.com/shorts/BSvRqaP0PGw",
+      "status": "공개",
+      "date": "2026-12-07 18:00",
+      "views": 121,
+      "avg_view_pct": null,
+      "likes": null,
+      "note": "공개 첫날 48회 → 121회로 증가"
+     }
+    ]
    }
   ],
   "brands": {
    "prefix": "EX BRAND",
    "count": 10,
    "state": "10개 개설 완료",
-   "handle_note": "@EXBRAND01-v5l · @EXBRAND02 ~ @EXBRAND10",
-   "next": "쿠팡 커넥트 준비 중 · 파트너스 활동 채널로 사용"
+   "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
+   "next": "쿠팡 파트너스(AF4925773) 활동 채널 · 위 3개 채널이 먼저 운영 중"
   },
-  "note": "YouTube Studio 기준 · 2026-12-07 20:00 KST · 1권 12/11·12/12 / 2권 12/18·12/19 / 3권 12/25·12/26 예약(총 6편) · 고급 기능(3단계) 영상 인증 검토 중 유지(보통 24시간, 설정→채널→기능 사용 자격 요건) · 정기 점검이 data.json의 youtube만 갱신하면 요약 탭과 유튜브 탭에 함께 반영됩니다."
+  "note": "YouTube Studio 실측 · 2026-12-08 11:50 KST · 3개 채널 = 📚 J STUDIO Stories(예약 6편 + 4권 20:30 재시도) · 🚀 오늘의 로켓특가(공개 2편 · 가전특가 19:30 재시도) · 🍳 주방살림 픽(공개 2편). 정기 점검이 이 `youtube` 블록만 갱신하면 요약 탭 카드와 유튜브 탭이 함께 바뀝니다."
  }
 }
