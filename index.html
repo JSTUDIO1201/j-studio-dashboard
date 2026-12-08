@@ -972,8 +972,7 @@ document.getElementById('view').addEventListener('click', function(ev){
   if (node.getAttribute('data-yt') != null) {
     YT_SEL = Number(node.getAttribute('data-yt')) || 0;
     render();
-    var bar = document.querySelector('.yt-tabs');
-    if (bar && bar.scrollIntoView) { try { bar.scrollIntoView({block: 'start'}); } catch (e) { window.scrollTo(0, 0); } }
+    window.scrollTo(0, 0);
     return;
   }
   if (node.getAttribute('data-goto')) {
