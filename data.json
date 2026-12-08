@@ -1124,11 +1124,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-08 16:25 KST",
-  "data_basis": "전자책-출간-판매정산표.xlsx + Gumroad/Pinterest 게시 결과 (12/8 10:40 KST)",
+  "as_of": "2026-12-08 17:05 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + Gumroad/Pinterest 게시 결과 (12/8 16:25 KST) + 쿠팡 파트너스 리포트 조회 (12/8 17:05 KST)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-08T16:22:48+09:00"
+  "updated_at": "2026-12-08T17:05:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2137,8 +2137,7 @@
       "title": "Milo & Coco’s Cozy Day",
       "vol": 4
      }
-    ],
-    "shorts": []
+    ]
    },
    {
     "auth": {
@@ -2267,14 +2266,15 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/8 19:08~19:10 확인, '내 채널 주방살림 픽' 대조) · 구독자 0 · 지난 28일 조회 0 · 시청 0.0h · 누적 조회·48시간 조회·노출수·수익 창출 상태는 이번 확인에서 화면이 비어 미확인(기존 값 유지)",
+     "note": "2026-12-08 16:52 YouTube Studio 화면 실측(채널 전환으로 진입): 전체 기간 조회수 1.3K · 시청 11.1시간 · 48시간 조회 1,183 · 28일 조회 0 · 구독자 0. 영상별 목록은 공개 쇼츠 2편(976+121=1,097)만 잡혀 있어 채널 전체(1,300)와 차이가 있다(목록에 없는 조회분).",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
      "views_28d": 0,
-     "views_total": 0,
-     "watch_hours": 0.0,
-     "views_48h": 1147
+     "views_total": 1300,
+     "watch_hours": 11.1,
+     "views_48h": 1183,
+     "views_partial": true
     },
     "name": "주방살림 픽",
     "residence": "대한민국",
@@ -2305,11 +2305,107 @@
     "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
     "upload_cycle": "매일 18:30 · 주방 꿀템 4~5종 쇼츠",
     "url": "https://www.youtube.com/@주방살림픽",
-    "note": "누적 조회는 28일 값보다 작을 수 없어 28일 값으로 맞춤(전체 기간 화면 미표시)."
+    "note": "2026-12-08 16:52 YouTube Studio 화면 실측(채널 전환으로 진입): 전체 기간 조회수 1.3K · 시청 11.1시간 · 48시간 조회 1,183 · 28일 조회 0 · 구독자 0. 28일 카드와 그래프는 아직 집계 전이라 비어 있다."
    }
   ],
   "note": "YouTube Studio 실측 · 2026-12-08 15:30 KST · 두 채널 모두 전환 메뉴로 진입 확인. 채널 단위 조회수 카드가 전체 기간·28일 모두 0으로 표시되고 그래프도 비어 있음(축 1·2·3). 개별 영상 조회와 48시간 조회수는 정상(로켓 308 · 살림픽 1,147). 신규 채널 집계 미생성 상태로 보임.",
   "residence_note": "수익 창출 거주 국가를 세 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST)",
   "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
+ },
+ "coupang_partners": {
+  "partner_id": "AF4925773",
+  "as_of": "2026-12-08 17:05 KST",
+  "source": "partners.coupang.com > 리포트 > 실적 리포트(기간별) · 수익 리포트 · 정산 리포트 · 지급 리포트",
+  "status": "채널 운영 중 · 아직 실적 없음",
+  "currency": "KRW",
+  "current_month": {
+   "label": "12월",
+   "range": "2026-12-01~2026-12-08",
+   "clicks": 0,
+   "orders": 0,
+   "gmv_krw": 0,
+   "commission_krw": 0,
+   "conversion_pct": 0.0
+  },
+  "periods": [
+   {
+    "label": "12월 (이번 달)",
+    "range": "2026-12-01~2026-12-08",
+    "clicks": 0,
+    "orders": 0,
+    "gmv_krw": 0,
+    "commission_krw": 0,
+    "conversion_pct": 0.0
+   },
+   {
+    "label": "최근 30일",
+    "range": "2026-11-08~2026-12-07",
+    "clicks": 0,
+    "orders": 0,
+    "gmv_krw": 0,
+    "commission_krw": 0,
+    "conversion_pct": 0.0
+   },
+   {
+    "label": "11월",
+    "range": "2026-11-01~2026-11-30",
+    "clicks": 0,
+    "orders": 0,
+    "gmv_krw": 0,
+    "commission_krw": 0,
+    "conversion_pct": 0.0
+   }
+  ],
+  "daily": [],
+  "channel_breakdown": false,
+  "channels": [
+   {
+    "key": "all",
+    "emoji": "📊",
+    "name": "전체",
+    "sub": "두 채널 합계",
+    "metrics": {
+     "clicks": 0,
+     "orders": 0,
+     "gmv_krw": 0,
+     "commission_krw": 0,
+     "conversion_pct": 0.0
+    },
+    "note": "쿠팡 파트너스 리포트의 전체 합계입니다. 12월·최근 30일 모두 클릭 0 · 구매 0."
+   },
+   {
+    "key": "rocket",
+    "emoji": "🚀",
+    "name": "오늘의 로켓특가",
+    "handle": "@오늘의로켓특가",
+    "channel_id": "UCiDBcdWabxEyrCQizjo58hQ",
+    "metrics": null,
+    "note": "채널별 구분 집계(subId)가 없어 따로 나온 수치가 없습니다. 전체 합계가 0이라 이 채널도 0입니다."
+   },
+   {
+    "key": "kitchen",
+    "emoji": "🍳",
+    "name": "주방살림 픽",
+    "handle": "@주방살림픽",
+    "channel_id": "UC-WTS7uPqr3Rt74XSDssXyQ",
+    "metrics": null,
+    "note": "채널별 구분 집계(subId)가 없어 따로 나온 수치가 없습니다. 전체 합계가 0이라 이 채널도 0입니다."
+   }
+  ],
+  "plan": {
+   "fee_pct": 3.0,
+   "final_approval": "누적 판매금액 15만 원 이상이면 최종 승인 심사",
+   "settlement_confirm": "익월 25일 최종 정산금액 확정 (주문취소로 변동 가능)",
+   "payout_date": "매월 15일 지급 (최종 승인 + 전월 수익 1만 원 이상 조건)",
+   "min_payout_krw": 10000,
+   "month_cap_krw": 30000000,
+   "basis": "쿠팡 파트너스 가입·정산 안내 기준 (2026-12-07 확인)"
+  },
+  "report_notes": {
+   "earning": "수익 요약: 12월 수익 ₩0 · 11월 수익 ₩0 · 남은 수익한도 ₩30,000,000 (최근 업데이트 2026.12.08)",
+   "settlement": "정산 리포트: '실적 발생일 기준 익월 25일에 업데이트 됩니다' · 데이터 없음",
+   "payout": "지급 리포트: 데이터 없음 (지급일자·지급예정금액 행 없음)"
+  },
+  "note": "채널별(subId) 구분 집계가 없어 두 채널 수치를 나눠 보여줄 수 없습니다. 지금은 전체 합계만 0입니다."
  }
 }

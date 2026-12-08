@@ -225,12 +225,14 @@ nav button .n{font-size:9px;color:var(--muted);font-weight:700}
   <button data-tab="summary" class="on"><span class="ic">▦</span><span>요약</span></button>
   <button data-tab="books"><span class="ic">▤</span><span>동화책</span></button>
   <button data-tab="coloring"><span class="ic">◐</span><span>컬러링북</span></button>
-  <button data-tab="settle"><span class="ic">₩</span><span>정산</span></button>
   <button data-tab="plan"><span class="ic">◷</span><span>일정</span></button>
   <button data-tab="youtube"><span class="ic">▶</span><span>유튜브</span></button>
+  <button data-tab="settle"><span class="ic">₩</span><span>정산</span></button>
 </nav>
 <script>
 var TAB = 'summary';
+var SETTLE_SUB = 'ebook';  /* 정산 하위 탭: 'ebook'(전자책·유튜브) | 'coupang' */
+var CP_CH = 0;             /* 정산 > 쿠팡 파트너스 채널 버튼 위치 */
 var D = null; /* window.D 를 그대로 가리킨다(아래에서 연결) */
 var CAL_UI = { up: false, done: false };
 var YT_EXP = {};  /* 유튜브 영상 펼치기 상태: '채널키:part' -> true */
@@ -961,6 +963,15 @@ function settleBadge(status){
   else if (/입금 예정/.test(s)) cls = 'b-review';
   return '<span class="badge ' + cls + '"><i class="dot"></i>' + esc(s) + '</span>';
 }
+/* 수익 정산 카드의 쿠팡 파트너스 줄 (요약·정산 두 탭 공통) */
+function cpLine(d){
+  var cp = (d && d.coupang_partners) || null;
+  if (!cp || !cp.current_month) return '';
+  var cm = cp.current_month;
+  return '쿠팡 파트너스 <b>' + krw(cm.commission_krw) + '</b> · ' + esc(cm.label) +
+    ' 클릭 ' + n0(cm.clicks) + ' · 구매 ' + n0(cm.orders) + '건 · ' +
+    (cp.channel_breakdown ? '채널별 집계' : '채널별 집계 없음(전체 합계)');
+}
 function settleSummaryCard(d){
   var st = d.settlement || {};
   var s = st.summary || {};
@@ -983,12 +994,25 @@ function settleSummaryCard(d){
   if (s.next_payout_display) {
     html += '<div class="mfoot">다음 입금 <b>' + esc(s.next_payout_display) + '</b> · ' + esc(s.next_payout_platform || '') + (s.next_payout_label ? ' (' + esc(s.next_payout_label) + ')' : '') + '</div>';
   }
+  if (cpLine(d)) html += '<div class="mfoot" style="border-top:0;padding-top:6px;margin-top:0">' + cpLine(d) + '</div>';
   if (s.note) html += '<div class="mfoot" style="border-top:0;padding-top:6px;margin-top:0">' + esc(s.note) + '</div>';
   html += '<div class="mrate">' + esc(rate) + ' 기준 · ' + esc(st.as_of || '') + '</div>';
   html += '</div>';
   return html;
 }
+function settleSubTabs(){
+  var sub = (SETTLE_SUB === 'coupang') ? 'coupang' : 'ebook';
+  return '<div class="yt-tabs" style="margin:2px 0 12px">' +
+    '<button type="button" class="yt-tab' + (sub === 'ebook' ? ' on' : '') + '" data-settle="ebook"><span class="em">📚</span>전자책·유튜브</button>' +
+    '<button type="button" class="yt-tab' + (sub === 'coupang' ? ' on' : '') + '" data-settle="coupang"><span class="em">🛒</span>쿠팡 파트너스</button>' +
+    '</div>';
+}
 function viewSettle(d){
+  return settleSubTabs() + ((SETTLE_SUB === 'coupang') ? viewCoupang(d) : viewEbookSettle(d));
+}
+
+/* ── 정산 > 전자책·유튜브 (기존 정산 화면) ── */
+function viewEbookSettle(d){
   var st = d.settlement || {};
   var html = '';
 
@@ -1042,6 +1066,82 @@ function viewSettle(d){
   return html;
 }
 
+/* ── 정산 > 쿠팡 파트너스 ── */
+function cpChannels(cp){
+  var list = (cp && cp.channels) || [];
+  if (list.length) return list;
+  return [{ key:'all', emoji:'📊', name:'전체', metrics: (cp && cp.current_month) || {} }];
+}
+function viewCoupang(d){
+  var cp = d.coupang_partners;
+  if (!cp) {
+    return '<div class="sect">쿠팡 파트너스</div><div class="card"><div class="state"><b>쿠팡 파트너스 데이터가 아직 없어요</b>다음 정기 점검에서 채워집니다.</div></div>';
+  }
+  var chs = cpChannels(cp);
+  var idx = Math.min(Math.max(Number(CP_CH) || 0, 0), chs.length - 1);
+  var ch = chs[idx];
+  var cm = cp.current_month || {};
+  var base = ch.metrics || cm;
+  var html = '';
+
+  html += '<div class="yt-tabs" style="margin:2px 0 8px">';
+  chs.forEach(function(c, i){
+    html += '<button type="button" class="yt-tab' + (i === idx ? ' on' : '') + '" data-cp="' + i + '"><span class="em">' + esc(c.emoji || '•') + '</span>' + esc(c.name) + '</button>';
+  });
+  html += '</div>';
+  html += '<div style="font-size:10.5px;color:#95A2B0;line-height:1.5;margin:0 4px 2px">파트너스 ID <b style="color:var(--ink)">' + esc(cp.partner_id || '') + '</b> · ' + esc(cp.status || '') + ' · 채널별 집계 ' + (cp.channel_breakdown ? '있음' : '없음(전체 합계만)') + '</div>';
+
+  html += '<div class="sect">' + esc(ch.name) + (ch.handle ? ' · ' + esc(ch.handle) : '') + '<em>' + (ch.metrics ? '이 채널 실적' : '전체 합계') + '</em></div>';
+  html += '<div class="kpis">';
+  html += '<div class="kpi"><div class="l">클릭</div><div class="v">' + n0(base.clicks) + '회</div><div class="s">파트너스 링크 클릭</div></div>';
+  html += '<div class="kpi"><div class="l">구매</div><div class="v">' + n0(base.orders) + '건</div><div class="s">구매 확정 건수</div></div>';
+  html += '<div class="kpi"><div class="l">전환율</div><div class="v">' + Number(base.conversion_pct || 0).toFixed(2) + '%</div><div class="s">클릭 → 구매</div></div>';
+  html += '<div class="kpi"><div class="l">수익(예상)</div><div class="v">' + krw(base.commission_krw) + '</div><div class="s">구매 금액 ' + krw(base.gmv_krw) + '</div></div>';
+  html += '</div>';
+
+  var chRows = '';
+  if (ch.handle) chRows += '<div><b>채널</b><span>' + esc(ch.handle) + '</span></div>';
+  if (ch.channel_id) chRows += '<div><b>채널 ID</b><span>' + esc(ch.channel_id) + '</span></div>';
+  if (cm.range) chRows += '<div><b>집계 기간</b><span>' + esc(cm.range) + '</span></div>';
+  chRows += '<div><b>채널 추적</b><span>' + (cp.channel_breakdown ? '채널별(subId) 분리 집계 중' : 'subId 미분리 — 채널별로 나누어지지 않음') + '</span></div>';
+  html += '<div class="sect">' + (ch.key === 'all' ? '합계' : '이 채널') + ' 정보</div><div class="card"><div class="rulelist">' + chRows + '</div>' +
+    (ch.note ? '<div style="font-size:10px;color:#95A2B0;margin-top:8px;line-height:1.5">' + esc(ch.note) + '</div>' : '') + '</div>';
+
+  if ((cp.periods || []).length) {
+    html += '<div class="sect">기간별 실적<em>실적 리포트 합계</em></div><div class="card">';
+    cp.periods.forEach(function(p){
+      html += '<div class="mrow"><div class="mtop"><div class="mm">' + esc(p.label) + '</div>';
+      html += '<div class="ma">' + krw(p.commission_krw) + '<span>구매 ' + n0(p.orders) + '건</span></div></div>';
+      html += '<div class="mdet">' + esc(p.range) + ' · 클릭 ' + n0(p.clicks) + ' · 구매 금액 ' + krw(p.gmv_krw) + ' · 전환율 ' + Number(p.conversion_pct || 0).toFixed(2) + '%</div></div>';
+    });
+    html += '</div>';
+  }
+
+  var plan = cp.plan || {};
+  var pr = '';
+  if (plan.fee_pct != null) pr += '<div><b>수수료</b><span>결제 금액의 ' + Number(plan.fee_pct) + '%</span></div>';
+  if (plan.final_approval) pr += '<div><b>최종 승인</b><span>' + esc(plan.final_approval) + '</span></div>';
+  if (plan.settlement_confirm) pr += '<div><b>정산 확정</b><span>' + esc(plan.settlement_confirm) + '</span></div>';
+  if (plan.payout_date) pr += '<div><b>지급일</b><span>' + esc(plan.payout_date) + '</span></div>';
+  if (plan.min_payout_krw != null) pr += '<div><b>최소 지급</b><span>' + krw(plan.min_payout_krw) + ' 이상</span></div>';
+  if (plan.month_cap_krw != null) pr += '<div><b>월 한도</b><span>수익금 한도 ' + krw(plan.month_cap_krw) + '</span></div>';
+  if (pr) {
+    html += '<div class="sect">정산·지급 조건<em>지급 내역 아직 없음</em></div><div class="card"><div class="rulelist">' + pr + '</div>' +
+      (plan.basis ? '<div style="font-size:10px;color:#95A2B0;margin-top:8px">' + esc(plan.basis) + '</div>' : '') + '</div>';
+  }
+
+  var rn = cp.report_notes || {};
+  var rl = [];
+  if (rn.earning) rl.push('· ' + rn.earning);
+  if (rn.settlement) rl.push('· ' + rn.settlement);
+  if (rn.payout) rl.push('· ' + rn.payout);
+  if (cp.note) rl.push('· ' + cp.note);
+  html += '<div class="sect">데이터 기준<em>' + esc(cp.as_of || '') + '</em></div><div class="card"><div style="font-size:11px;color:#40505F;line-height:1.6">' +
+    rl.map(function(x){ return esc(x); }).join('<br>') + '</div>' +
+    (cp.source ? '<div style="font-size:10px;color:#95A2B0;margin-top:8px">' + esc(cp.source) + '</div>' : '') + '</div>';
+  return html;
+}
+
 function render(){
   if (window.D) D = window.D;
   if (!D) return;
@@ -1083,8 +1183,19 @@ document.querySelectorAll('nav button').forEach(function(b){
 document.getElementById('view').addEventListener('click', function(ev){
   var view = document.getElementById('view');
   var node = ev.target;
-  while (node && node !== view && !(node.getAttribute && (node.getAttribute('data-cal-toggle') || node.getAttribute('data-yt') || node.getAttribute('data-yt-exp') || node.getAttribute('data-goto')))) node = node.parentNode;
+  while (node && node !== view && !(node.getAttribute && (node.getAttribute('data-cal-toggle') || node.getAttribute('data-yt') || node.getAttribute('data-yt-exp') || node.getAttribute('data-goto') || node.getAttribute('data-settle') || node.getAttribute('data-cp')))) node = node.parentNode;
   if (!node || node === view) return;
+  if (node.getAttribute('data-settle')) {
+    SETTLE_SUB = node.getAttribute('data-settle') === 'coupang' ? 'coupang' : 'ebook';
+    render();
+    window.scrollTo(0, 0);
+    return;
+  }
+  if (node.getAttribute('data-cp') != null) {
+    CP_CH = Number(node.getAttribute('data-cp')) || 0;
+    render();
+    return;
+  }
   if (node.getAttribute('data-yt-exp')) {
     var ek = node.getAttribute('data-yt-exp');
     YT_EXP[ek] = !YT_EXP[ek];
