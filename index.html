@@ -103,6 +103,13 @@ main{padding:14px 14px 10px}
 .caltoggle{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:9px;padding:10px 12px;border:1px dashed #DCE4EE;border-radius:12px;background:#F7F9FC;color:var(--muted);font-family:inherit;font-size:11.5px;font-weight:800;letter-spacing:-.1px;cursor:pointer}
 .caltoggle:active{background:#EAF1FF;color:var(--blue)}
 .caltoggle .ar{font-size:8.5px;color:var(--muted)}
+.yt-h-sub{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.3px;margin:12px 0 2px}
+.yt-h-sub:first-child{margin-top:0}
+.yt-h-sub em{font-style:normal;font-weight:600;color:#9AA7B5}
+.rk{display:inline-flex;align-items:center;justify-content:center;min-width:15px;height:15px;padding:0 4px;border-radius:6px;background:#EEF3FA;color:#4A5A6A;font-size:9.5px;font-weight:800;margin-right:4px;vertical-align:1px}
+.rk.top{background:#FFF1DC;color:#B26A00}
+.yt-sumline{font-size:11.5px;color:var(--muted);line-height:1.5}
+.yt-sumline b{color:var(--ink);font-weight:800}
 .state{text-align:center;padding:56px 20px;color:var(--muted);font-size:13px;line-height:1.6}
 .money3{display:grid;grid-template-columns:1fr 1fr 1fr}
 .mcol{padding:0 8px;min-width:0}
@@ -226,6 +233,7 @@ nav button .n{font-size:9px;color:var(--muted);font-weight:700}
 var TAB = 'summary';
 var D = null; /* window.D 를 그대로 가리킨다(아래에서 연결) */
 var CAL_UI = { up: false, done: false };
+var YT_EXP = {};  /* 유튜브 영상 펼치기 상태: '채널키:part' -> true */
 
 function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 function badge(status){
@@ -587,6 +595,103 @@ function ytVidRows(ch){
   });
   return rows || '<div class="calempty">아직 등록된 영상이 없어요</div>';
 }
+/* ── 영상 실적 펼치기 (2026-12-08 은진 님 요청) ──
+   스토리형 채널: 풀영상·쇼츠 각각 펼치면 최신 3개 + 최고 조회 2건
+   쇼츠형 채널:  쇼츠 펼치면 최신 5개 + 최고 조회 3건 */
+function ytEntList(ch, part){
+  var out = [];
+  if (part === 'full') {
+    (ch.videos || []).forEach(function(v){
+      var p = v.full; if (!p || !p.status) return;
+      out.push({title: v.title, sub: v.vol ? ('Vol.' + v.vol) : '', date: p.date, views: p.views,
+                pct: null, likes: null, status: p.status, url: p.url || '', note: p.note || ''});
+    });
+  } else if (ch.videos && ch.videos.length) {
+    (ch.videos || []).forEach(function(v){
+      var p = v.shorts; if (!p || !p.status) return;
+      out.push({title: v.title, sub: v.vol ? ('Vol.' + v.vol) : '', date: p.date, views: p.views,
+                pct: null, likes: null, status: p.status, url: p.url || '', note: p.note || ''});
+    });
+    (ch.shorts || []).forEach(function(sh){
+      if (!sh || !sh.status) return;
+      out.push({title: sh.title, sub: sh.subject || '', date: sh.date, views: sh.views,
+                pct: sh.avg_view_pct, likes: sh.likes, status: sh.status, url: sh.url || '', note: sh.note || ''});
+    });
+  } else {
+    (ch.shorts || []).forEach(function(sh){
+      if (!sh || !sh.status) return;
+      out.push({title: sh.title, sub: sh.subject || '', date: sh.date, views: sh.views,
+                pct: sh.avg_view_pct, likes: sh.likes, status: sh.status, url: sh.url || '', note: sh.note || ''});
+    });
+  }
+  return out;
+}
+function ytByLatest(list, n){
+  return list.slice().sort(function(a, b){
+    var x = calStamp(a.date), y = calStamp(b.date);
+    if (x == null && y == null) return 0;
+    if (x == null) return 1;
+    if (y == null) return -1;
+    return y - x;
+  }).slice(0, n);
+}
+function ytByTop(list, n){
+  return list.filter(function(e){ return e.views != null && isFinite(Number(e.views)); })
+    .sort(function(a, b){ return Number(b.views) - Number(a.views); }).slice(0, n);
+}
+function ytEntRow(e, rank, isTop){
+  var h = '<div class="yt-vid"><div class="vtop"><div class="vt">';
+  if (rank != null) h += '<span class="rk' + (isTop ? ' top' : '') + '">' + (rank + 1) + '</span>';
+  h += esc(e.title) + '</div>' + ytBadge(e.status) + '</div>';
+  if (e.sub) h += '<div class="vsub">' + esc(e.sub) + '</div>';
+  var st = [];
+  if (e.views != null) st.push('<b>' + n0(e.views) + '</b>회 조회');
+  if (e.pct != null) st.push('평균 조회율 ' + e.pct + '%');
+  if (e.likes != null) st.push('좋아요 ' + n0(e.likes));
+  if (e.date) st.push(ytDate(e));
+  if (st.length) h += '<div class="vstat">' + st.join(' · ') + '</div>';
+  if (e.note) h += '<div class="vsub">' + esc(e.note) + '</div>';
+  if (e.url) h += '<a class="vlink" href="' + esc(e.url) + '">영상 열기 ›</a>';
+  h += '</div>';
+  return h;
+}
+function ytExpandBlock(ch, part, label, latestN, topN){
+  var list = ytEntList(ch, part);
+  if (!list.length) return '';
+  var key = String(ch.key || ch.name) + ':' + part;
+  var open = !!YT_EXP[key];
+  var latest = ytByLatest(list, latestN);
+  var top = ytByTop(list, topN);
+  var liveN = list.filter(function(e){ return ytKind(e.status) === 'live'; }).length;
+  var html = '<div class="sect">' + esc(label) + ' 실적<em>전체 ' + list.length + '편 · 공개 ' + liveN + '편</em></div>';
+  html += '<div class="card">';
+  if (!open) {
+    var best = (top.length && top[0].views != null) ? top[0] : null;
+    var liveList = list.filter(function(e){ return ytKind(e.status) === 'live'; });
+    var newestLive = ytByLatest(liveList, 1)[0] || null;
+    html += '<div class="yt-sumline">';
+    if (newestLive) {
+      html += '최근 공개 ' + esc(ytDate(newestLive) || '—');
+      if (newestLive.views != null) html += ' · <b>' + n0(newestLive.views) + '회</b>';
+    } else {
+      html += '아직 공개된 편이 없어요 · 가장 빠른 예약 ' + esc(ytDate(latest[0]) || '—');
+    }
+    if (best) html += ' · 최고 <b>' + n0(best.views) + '회</b>';
+    html += '<br>펼치면 <b>최신 ' + latest.length + '편</b> 기록과 <b>최고 조회 ' + top.length + '건</b>을 보여 드려요.</div>';
+  } else {
+    html += '<div class="yt-h-sub">최신 ' + latest.length + '개</div>';
+    latest.forEach(function(e){ html += ytEntRow(e, null, false); });
+    if (top.length) {
+      html += '<div class="yt-h-sub">최고 조회 ' + top.length + '건 <em>· 조회수 순</em></div>';
+      top.forEach(function(e, i){ html += ytEntRow(e, i, true); });
+    }
+  }
+  html += '<button type="button" class="caltoggle" data-yt-exp="' + esc(key) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+    (open ? (label + ' 실적 접기') : ('+ ' + label + ' 실적 펼치기')) +
+    '<span class="ar">' + (open ? '▲' : '▼') + '</span></button>';
+  html += '</div>';
+  return html;
+}
 function ytShortRows(shorts){
   var html = '';
   (shorts || []).forEach(function(s){
@@ -626,11 +731,12 @@ function ytChannelBody(s){
   html += '<div class="sect">인증 상태<em>' + esc((ch.auth || {}).label || '') + '</em></div>';
   html += ytAuthCard(s);
 
-  if (ch.videos) {
+  if (ch.videos && ch.videos.length) {
     html += '<div class="sect">동화책별 영상 · 예약 현황<em>예약 ' + s.counts.sched + ' · 업로드 대기 ' + s.counts.wait + '</em></div><div class="card">' + ytVidRows(ch) + '</div>';
-  }
-  if (ch.shorts) {
-    html += '<div class="sect">쇼츠 실적<em>조회 ' + n0(s.rowViews) + '회</em></div><div class="card">' + ytShortRows(ch.shorts) + '</div>';
+    html += ytExpandBlock(ch, 'full', '풀영상', 3, 2);
+    html += ytExpandBlock(ch, 'shorts', '쇼츠', 3, 2);
+  } else {
+    html += ytExpandBlock(ch, 'shorts', '쇼츠', 5, 3);
   }
   if (m.note) html += '<div class="vline">' + esc(m.note) + '</div>';
   return html;
@@ -969,8 +1075,16 @@ document.querySelectorAll('nav button').forEach(function(b){
 document.getElementById('view').addEventListener('click', function(ev){
   var view = document.getElementById('view');
   var node = ev.target;
-  while (node && node !== view && !(node.getAttribute && (node.getAttribute('data-cal-toggle') || node.getAttribute('data-yt') || node.getAttribute('data-goto')))) node = node.parentNode;
+  while (node && node !== view && !(node.getAttribute && (node.getAttribute('data-cal-toggle') || node.getAttribute('data-yt') || node.getAttribute('data-yt-exp') || node.getAttribute('data-goto')))) node = node.parentNode;
   if (!node || node === view) return;
+  if (node.getAttribute('data-yt-exp')) {
+    var ek = node.getAttribute('data-yt-exp');
+    YT_EXP[ek] = !YT_EXP[ek];
+    render();
+    var eb = document.querySelector('[data-yt-exp="' + ek + '"]');
+    if (eb && eb.scrollIntoView) { try { eb.scrollIntoView({block:'nearest'}); } catch(e) {} }
+    return;
+  }
   if (node.getAttribute('data-yt') != null) {
     YT_SEL = Number(node.getAttribute('data-yt')) || 0;
     render();
