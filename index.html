@@ -541,7 +541,7 @@ function ytSummaryCard(d){
   var chips = [
     ['구독자', n0(a.subscribers) + '명'],
     ['누적 조회', n0(a.views_total) + '회'],
-    ['노출', n0(a.impressions_total) + '회'],
+    ['노출', n0(a.impressions_total > 0 ? a.impressions_total : a.impressions_28d) + '회'],
     ['수익', usd(a.revenue_usd)]
   ];
   var html = '<div class="card yt-sum">';
@@ -725,7 +725,9 @@ function ytChannelBody(s){
     html += '<div class="kpi"><div class="l">누적 조회</div><div class="v">' + n0(m.views_total) + '회</div><div class="s">최근 28일 ' + n0(m.views_28d) + '회</div></div>';
     if (has48) html += '<div class="kpi"><div class="l">48시간 조회</div><div class="v">' + n0(m.views_48h) + '회</div><div class="s">최근 2일</div></div>';
   }
-  html += '<div class="kpi"><div class="l">노출</div><div class="v">' + n0(m.impressions_total) + '회</div><div class="s">최근 28일 ' + n0(m.impressions_28d) + '회</div></div>';
+  var impTotal = Number(m.impressions_total) || 0;
+  var impShow = impTotal > 0 ? impTotal : (Number(m.impressions_28d) || 0);
+  html += '<div class="kpi"><div class="l">노출</div><div class="v">' + n0(impShow) + '회</div><div class="s">' + (impTotal > 0 ? '최근 28일 ' + n0(m.impressions_28d) + '회' : '누적 집계 아직 0 · 최근 28일 기준') + '</div></div>';
   html += '<div class="kpi"><div class="l">수익</div><div class="v">' + usd(m.revenue_usd) + '</div><div class="s">' + krw(m.revenue_krw) + ' · ' + esc(mon.state || '미수익화') + '</div></div>';
   html += '</div>';
 
@@ -761,7 +763,7 @@ function viewYoutube(d){
   html += '<div class="card"><div class="yt-agg">' +
     '<span>구독자 <b>' + n0(a.subscribers) + '</b>명</span>' +
     '<span>조회 <b>' + n0(a.views_total) + '</b>회</span>' +
-    '<span>노출 <b>' + n0(a.impressions_total) + '</b>회</span>' +
+    '<span>노출 <b>' + n0(a.impressions_total > 0 ? a.impressions_total : a.impressions_28d) + '</b>회</span>' +
     '<span>수익 <b>' + usd(a.revenue_usd) + '</b></span>' +
     '</div><div class="vline" style="margin-top:6px">공개 <b>' + a.counts.live + '편</b> · 예약 <b>' + a.counts.sched + '편</b> · 업로드 대기 <b>' + a.counts.wait + '편</b></div></div>';
   html += ytTabsBar(ys);
