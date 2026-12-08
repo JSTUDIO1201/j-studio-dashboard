@@ -2046,7 +2046,8 @@
       "state": "미수익화",
       "subscribers_required": 1000,
       "watch_hours_required": 4000,
-      "shorts_views_required": 10000000
+      "shorts_views_required": 10000000,
+      "residence": "대한민국"
      },
      "note": "공개 영상 0편 · 조회 3회는 예약 영상 미리보기 조회(3권 풀 1·쇼츠 2)예요. 28일·노출 통계는 아직 집계 전(0)입니다."
     },
@@ -2131,7 +2132,8 @@
        "note": "같은 회차에 쇼츠도 함께 재시도"
       }
      }
-    ]
+    ],
+    "residence": "대한민국"
    },
    {
     "key": "rocket",
@@ -2178,7 +2180,8 @@
       "state": "미수익화",
       "subscribers_required": 1000,
       "watch_hours_required": 4000,
-      "shorts_views_required": 10000000
+      "shorts_views_required": 10000000,
+      "residence": "대한민국"
      },
      "note": "공개 쇼츠 2편 조회 합계 258회(11:37 기준) · 28일·노출 통계는 아직 집계 전(0)입니다."
     },
@@ -2217,7 +2220,8 @@
       "views": null,
       "note": "어제 일일 업로드 한도로 막혀 오늘 19:30 업로드 재시도 예약"
      }
-    ]
+    ],
+    "residence": "대한민국"
    },
    {
     "key": "kitchen",
@@ -2264,7 +2268,8 @@
       "state": "미수익화",
       "subscribers_required": 1000,
       "watch_hours_required": 4000,
-      "shorts_views_required": 10000000
+      "shorts_views_required": 10000000,
+      "residence": "대한민국"
      },
      "note": "공개 쇼츠 2편 조회 합계 1,097회(11:43 기준) · 28일·노출 통계는 아직 집계 전(0)입니다."
     },
@@ -2293,7 +2298,8 @@
       "likes": null,
       "note": "공개 첫날 48회 → 121회로 증가"
      }
-    ]
+    ],
+    "residence": "대한민국"
    }
   ],
   "brands": {
@@ -2303,6 +2309,7 @@
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
    "next": "쿠팡 파트너스(AF4925773) 활동 채널 · 위 3개 채널이 먼저 운영 중"
   },
-  "note": "YouTube Studio 실측 · 2026-12-08 11:50 KST · 3개 채널 = 📚 J STUDIO Stories(예약 6편 + 4권 20:30 재시도) · 🚀 오늘의 로켓특가(공개 2편 · 가전특가 19:30 재시도) · 🍳 주방살림 픽(공개 2편). 정기 점검이 이 `youtube` 블록만 갱신하면 요약 탭 카드와 유튜브 탭이 함께 바뀝니다."
+  "note": "YouTube Studio 실측 · 2026-12-08 11:50 KST · 3개 채널 = 📚 J STUDIO Stories(예약 6편 + 4권 20:30 재시도) · 🚀 오늘의 로켓특가(공개 2편 · 가전특가 19:30 재시도) · 🍳 주방살림 픽(공개 2편). 정기 점검이 이 `youtube` 블록만 갱신하면 요약 탭 카드와 유튜브 탭이 함께 바뀝니다.",
+  "residence_note": "수익 창출 거주 국가를 세 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST)"
  }
 }
