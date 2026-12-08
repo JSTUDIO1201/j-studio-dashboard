@@ -223,7 +223,8 @@ nav button .n{font-size:9px;color:var(--muted);font-weight:700}
   <button data-tab="youtube"><span class="ic">▶</span><span>유튜브</span></button>
 </nav>
 <script>
-var D = null, TAB = 'summary';
+var TAB = 'summary';
+var D = null; /* window.D 를 그대로 가리킨다(아래에서 연결) */
 var CAL_UI = { up: false, done: false };
 
 function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
@@ -928,6 +929,7 @@ function viewSettle(d){
 }
 
 function render(){
+  if (window.D) D = window.D;
   if (!D) return;
   if (D.error) {
     document.getElementById('asof').textContent = '데이터 연결 오류';
@@ -1064,6 +1066,5 @@ load();
     }
   })();
 </script>
-  
-</script></body>
+</body>
 </html>
