@@ -467,13 +467,29 @@ function ytDate(p){
   if (m[4]) s += ' ' + (m[4].length < 2 ? '0' + m[4] : m[4]) + ':' + m[5];
   return s + ((p && p.planned) ? ' 예정' : '');
 }
+/* 같은 쇼츠가 videos[].shorts 와 shorts[] 양쪽에 실릴 때 한 번만 세기 (미니앱 ytShortDays/ytDupShort 와 동일 규칙) */
+function ytShortDays(ch){
+  var days = {};
+  (ch.shorts || []).forEach(function(sh){
+    if (!sh || !sh.status) return;
+    var d = String(sh.date || '').slice(0, 10);
+    if (d) days[d] = true;
+  });
+  return days;
+}
+function ytDupShort(p, days){
+  var d = String((p && p.date) || '').slice(0, 10);
+  return !!(d && days && days[d]);
+}
 /* 채널 안의 모든 영상 조각을 한 줄로 편다 (동화책형 videos + 쇼츠형 shorts) */
 function ytParts(ch){
   var out = [];
+  var shortDays = ytShortDays(ch);
   (ch.videos || []).forEach(function(v){
     [['full','풀영상'], ['shorts','쇼츠']].forEach(function(pair){
       var p = v[pair[0]];
       if (!p || !p.status) return;
+      if (pair[0] === 'shorts' && ytDupShort(p, shortDays)) return;
       out.push({vol: v.vol, title: v.title, label: pair[1], p: p});
     });
   });
@@ -609,8 +625,10 @@ function ytEntList(ch, part){
                 pct: null, likes: null, status: p.status, url: p.url || '', note: p.note || ''});
     });
   } else if (ch.videos && ch.videos.length) {
+    var shortDays = ytShortDays(ch);
     (ch.videos || []).forEach(function(v){
       var p = v.shorts; if (!p || !p.status) return;
+      if (ytDupShort(p, shortDays)) return;
       out.push({title: v.title, sub: v.vol ? ('Vol.' + v.vol) : '', date: p.date, views: p.views,
                 pct: null, likes: null, status: p.status, url: p.url || '', note: p.note || ''});
     });
