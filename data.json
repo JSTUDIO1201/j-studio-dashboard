@@ -607,6 +607,72 @@
    "sales": 0,
    "status": "KDP 등록 대기",
    "views": 0
+  },
+  {
+   "name": "Ocean Friends Vol. 1",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-vol1",
+   "views": 0,
+   "sales": 0,
+   "note": "48p PDF 9.6MB · 4~7세 산호초 친구 45장 · 판권 2p · 12/9 공개"
+  },
+  {
+   "name": "Deep Blue Adventure Vol. 2",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-vol2",
+   "views": 0,
+   "sales": 0,
+   "note": "48p PDF 9.5MB · 심해 45장(잠수함·난파선·켈프숲) · 12/9 공개"
+  },
+  {
+   "name": "Seaside Days Vol. 3",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-vol3",
+   "views": 0,
+   "sales": 0,
+   "note": "48p PDF 9.6MB · 해변 45장(모래성·등대·노을) · 12/9 공개"
+  },
+  {
+   "name": "Cozy Ocean Friends 1~3권 합본 번들",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-bundle",
+   "views": 0,
+   "sales": 0,
+   "note": "138p PDF 14.5MB(135장) · 개별 대비 33% 할인 · 12/9 공개"
+  },
+  {
+   "name": "Cozy Ocean Friends 무료 샘플 5장",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "status": "Live",
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-free-sample",
+   "views": 0,
+   "sales": 0,
+   "note": "$0+ · 7p 샘플 PDF · 12/9 공개"
+  },
+  {
+   "name": "Cozy Ocean Friends Vol. 1~3 (KDP 페이퍼백)",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "status": "KDP 등록 대기",
+   "isbn": "발급 예정",
+   "link": "",
+   "views": 0,
+   "sales": 0,
+   "note": "내지 94p(29.6~31.9MB)·표지 PDF 완성 · 2027-02-21(Vol.1·2)·02-28(Vol.3) 대기열"
   }
  ],
  "coupang_partners": {
@@ -704,7 +770,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad 대시보드·Analytics·상품 목록(12/9 10:24 KST 읽기) · Total earnings $0 · Balance $0 · Analytics(11.8~12.8) views 62 · Sales 1건은 $0 무료 상품(FREE Cozy Rooms Sample Pack) → 유료 0 · 상품 44개(Published 43·Unpublished 1: Cozy Ocean Friends Complete Bundle) · Best selling: FREE 샘플 3 / Ocean Friends Vol.3 0 / Vol.2 0",
+  "note": "유료 판매 0 · 무료 샘플 $0 다운로드 2회 · 상품 45개 전부 Published(신규 Cozy Ocean Friends 5개, 12/9 10:50) · 조회수는 다음 정기 점검에서 집계",
   "paid_sales": 0,
   "products": [
    {
@@ -1168,6 +1234,72 @@
     "sales": 0,
     "status": "KDP 등록 대기",
     "views": 0
+   },
+   {
+    "name": "Ocean Friends Vol. 1",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-vol1",
+    "views": 0,
+    "sales": 0,
+    "note": "48p PDF 9.6MB · 4~7세 산호초 친구 45장 · 판권 2p · 12/9 공개"
+   },
+   {
+    "name": "Deep Blue Adventure Vol. 2",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-vol2",
+    "views": 0,
+    "sales": 0,
+    "note": "48p PDF 9.5MB · 심해 45장(잠수함·난파선·켈프숲) · 12/9 공개"
+   },
+   {
+    "name": "Seaside Days Vol. 3",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-vol3",
+    "views": 0,
+    "sales": 0,
+    "note": "48p PDF 9.6MB · 해변 45장(모래성·등대·노을) · 12/9 공개"
+   },
+   {
+    "name": "Cozy Ocean Friends 1~3권 합본 번들",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-bundle",
+    "views": 0,
+    "sales": 0,
+    "note": "138p PDF 14.5MB(135장) · 개별 대비 33% 할인 · 12/9 공개"
+   },
+   {
+    "name": "Cozy Ocean Friends 무료 샘플 5장",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "status": "Live",
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-ocean-friends-free-sample",
+    "views": 0,
+    "sales": 0,
+    "note": "$0+ · 7p 샘플 PDF · 12/9 공개"
+   },
+   {
+    "name": "Cozy Ocean Friends Vol. 1~3 (KDP 페이퍼백)",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "status": "KDP 등록 대기",
+    "isbn": "발급 예정",
+    "link": "",
+    "views": 0,
+    "sales": 0,
+    "note": "내지 94p(29.6~31.9MB)·표지 PDF 완성 · 2027-02-21(Vol.1·2)·02-28(Vol.3) 대기열"
    }
   ],
   "products_count": 44,
@@ -1217,21 +1349,21 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-09 10:28 KST",
-  "data_basis": "KDP Reports·Gumroad·Pinterest·YouTube Studio 화면 실측(12/9 10:05~10:28 KST). 화면에 없는 항목은 클라우드 기존값 유지",
+  "as_of": "2026-12-09 10:50 KST",
+  "data_basis": "전자책-출간-판매정산표.xlsx + Gumroad/Pinterest 게시 결과 (12/9 10:50 KST)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-09T10:28:08+09:00"
+  "updated_at": "2026-12-09T10:50:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
-  "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends",
+  "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends",
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 8,
-  "note": "Pinterest 분석 개요(12/9 10:27 KST 읽기) · 지난 24시간(12.8~12.9) 노출 8·참여 0·아웃바운드 클릭 0·저장 0 · 지난 30일(11.8~12.8) 노출 532·참여 9·독자 1·아웃바운드 0·저장 0 · 총 핀 수는 프로필 로딩 실패로 표시 없음(기존값 유지)",
+  "note": "핀 53개(Cozy Rooms 10 · Cozy Forest 6 · Cozy Cats & Dogs 5 · Cozy Bakery 5 · 아기 동물·탈것 5 · Dino Valley 5 · Cozy Stationery & Bookshop 5 · Fruit & Veggie Friends 5 · Cozy Ocean Friends 5 · 동화책 아마존 핀 2) · 12/9 10:45 Cozy Ocean Friends 새 보드 5핀 게시 · 24h·7일 노출은 다음 정기 점검에서 집계",
   "outbound_clicks_24h": 0,
-  "pins": 48,
+  "pins": 53,
   "saves_24h": 0
  },
  "schedule": {
@@ -1449,6 +1581,11 @@
    }
   ],
   "today": [
+   {
+    "time": "09:30",
+    "title": "컬러링북 새 시리즈 Cozy Ocean Friends 1~3권 제작·출간 (4~7세)",
+    "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드(Vol.1~3·번들·샘플) · 정산표 8행 추가 · KDP 대기열 2027-02-21·02-28 추가"
+   },
    {
     "detail": "KDP 0건·0p·로열티 잠금 · Gumroad views 62·유료 0·무료 2·상품 44(게시 43) · Pinterest 24h 노출 8·클릭 0 · YouTube 구독자 0, 28일 조회 Stories 3·로켓 317·주방살림 1,229",
     "time": "10:28",
@@ -2082,9 +2219,9 @@
  ],
  "summary": {
   "coloring_in_review": 0,
-  "coloring_live": 44,
-  "coloring_titles": 56,
-  "coloring_waiting": 12,
+  "coloring_live": 49,
+  "coloring_titles": 62,
+  "coloring_waiting": 13,
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
@@ -2094,7 +2231,7 @@
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-13 (일) 09:00 KST",
-  "next_kdp_items": "포근한 숲속 Vol. 2·3 (12/13) · Cats&Dogs Vol. 1·2 (12/20) · Cats&Dogs Vol.3·빵집 Vol.1 (12/27) · 빵집 Vol.2·3 (2027-01-03) · 아기 동물·탈것 Vol.1·2 (01-10) · Vol.3 (01-17) · Fruit & Veggie Friends Vol.1 (2027-02-07) · Vol.2·3 (02-14)",
+  "next_kdp_items": "포근한 숲속 Vol. 2·3 (12/13) · Cats&Dogs Vol. 1·2 (12/20) · Cats&Dogs Vol.3·빵집 Vol.1 (12/27) · 빵집 Vol.2·3 (2027-01-03) · 아기 동물·탈것 Vol.1·2 (01-10) · Vol.3 (01-17) · Fruit & Veggie Friends Vol.1 (2027-02-07) · Vol.2·3 (02-14) · Cozy Ocean Friends Vol.1·2 (2027-02-21) · Vol.3 (02-28)",
   "pinterest_clicks_24h": 0,
   "pinterest_impressions_24h": 8,
   "storybooks_in_review": 0,
