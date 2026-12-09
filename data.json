@@ -770,7 +770,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(12/9 18:01 KST 읽기, 2026.11.9~12.9) · Views 67 · Sales 1건은 $0 무료 상품 → 유료 0 · Downloads 2 · Total $0 / Balance $0",
+  "note": "Gumroad Analytics(12/9 20:01 KST 읽기, 2026.11.9~12.9 UTC) · Views 67 · Sales 1건은 $0 무료 샘플 → 유료 0 · Downloads 2 · Total $0 / Balance $0 · 상품 45개 전부 Published",
   "paid_sales": 0,
   "products": [
    {
@@ -1343,17 +1343,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/9 18:00 KST 읽기) · 기간 This month / 차트 Last 30 days · Orders 0 · KENP 0 · 'You have no sales to report.' · 예상 로열티 금액은 'Choose your settings' 잠금으로 미표시 → 기존값 유지",
+  "reports_note": "KDP Reports(12/9 20:00 KST 읽기) · This month 탭 · Orders 0 · KENP 0 Pages · 'You have no sales to report.' · 예상 로열티는 'Choose your settings' 잠금으로 미표시 → 기존값 유지 · Bookshelf 1페이지 타이틀 8개 모두 Live",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 20권 · $3.99 · 로열티 70% · KDP Select(KU) · 1~4권 Live(ASIN B0HTKLF26T·B0HTKFL6Q8·B0HTZTGZLR·B0HTKDLFQ2) · 2·3권은 12/6 정식 판매 중(Buy now 1-Click) · 판매 0 · 다음 12/13(일) 5·6권",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-09 18:28 KST",
-  "data_basis": "KDP Reports·Gumroad·Pinterest 화면 실측(12/9 17:00~17:04 KST). YouTube Studio 4채널은 '채널 전환'으로 열어 '내 채널' 이름 대조(제이 : 로그 18:52~18:56 추가 실측)",
+  "as_of": "2026-12-09 20:15 KST",
+  "data_basis": "KDP Reports·Gumroad·Pinterest 화면 실측(12/9 20:00~20:03 KST). YouTube Studio 3채널은 '채널 전환'으로 '내 채널' 이름 대조 후 읽었으나 19:23 실측과 수치가 크게 어긋나 이번 회차 값은 반영하지 않음",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-09T18:28:16+09:00"
+  "updated_at": "2026-12-09T20:13:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -1361,7 +1361,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 17,
-  "note": "Pinterest 분석 개요(12/9 18:05 KST 읽기) · 지난 24시간(2026.12.8~12.9) 노출 17·참여 0·아웃바운드 클릭 0·저장 0(24시간 범위에서는 독자 지표 '-' 표시) · 지난 30일(2026.11.8~12.8) 노출 532·참여 9·독자 1 · 총 핀 수는 프로필 헤더 미렌더로 표시 없음 → 기존 53 유지",
+  "note": "Pinterest 분석 개요(12/9 20:02 KST 읽기) · 지난 24시간(12.8~12.9) 노출 17·참여 0·아웃바운드 클릭 0·저장 0 · 7일·30일 노출 549·참여 9·독자 1 · 총 핀 수 프로필 헤더 미표시 → 기존값 유지",
   "outbound_clicks_24h": 0,
   "pins": 53,
   "saves_24h": 0
@@ -1582,29 +1582,34 @@
   ],
   "today": [
    {
+    "time": "19:23",
+    "title": "19시 점검 — 로켓·주방 조회 소폭 증가",
+    "detail": "KDP units 0·KENP 0·로열티 미표시 · Gumroad views 67·유료 0·무료 2·$0 · Pinterest 24h 노출 17·클릭 0·저장 0 · YT Stories 구독0/28일 3 · 로켓 구독0/28일 660 · 주방 구독0/28일 1,323(시청 2.1h·신규 쇼츠 1편)"
+   },
+   {
+    "detail": "KDP 주문 0·KENP 0 / Gumroad 조회 67·유료 0·다운로드 2 / Pinterest 24h 노출 17·클릭 0·저장 0 / YouTube 3채널 구독자 0·숫자 변화 없음",
     "time": "18:28",
-    "title": "18시 점검 — 네 사이트 숫자 확인",
-    "detail": "KDP 주문 0·KENP 0 / Gumroad 조회 67·유료 0·다운로드 2 / Pinterest 24h 노출 17·클릭 0·저장 0 / YouTube 3채널 구독자 0·숫자 변화 없음"
+    "title": "18시 점검 — 네 사이트 숫자 확인"
    },
    {
+    "detail": "KDP 0 units·0 KENP·$0 · Gumroad views 67·유료 0·상품 45 · Pinterest 24h 노출 16·클릭 0·저장 0",
     "time": "17:16",
-    "title": "17시 점검 — KDP·Gumroad·Pinterest 확인",
-    "detail": "KDP 0 units·0 KENP·$0 · Gumroad views 67·유료 0·상품 45 · Pinterest 24h 노출 16·클릭 0·저장 0"
+    "title": "17시 점검 — KDP·Gumroad·Pinterest 확인"
    },
    {
+    "detail": "KDP units 0·KENP 0·로열티 미표시 / Gumroad 30일 views 67·유료 0·무료 2·상품 45 / Pinterest 24h 노출 16·참여 0·클릭 0·저장 0(30일 532) / YouTube Stories 구독 0·누적 3·28일 3·0.1h, 로켓·주방살림 '데이터 불충분'으로 기존값 유지",
     "time": "16:12",
-    "title": "16시 점검 — KDP·Gumroad·Pinterest 읽음, YouTube Stories만 실측",
-    "detail": "KDP units 0·KENP 0·로열티 미표시 / Gumroad 30일 views 67·유료 0·무료 2·상품 45 / Pinterest 24h 노출 16·참여 0·클릭 0·저장 0(30일 532) / YouTube Stories 구독 0·누적 3·28일 3·0.1h, 로켓·주방살림 '데이터 불충분'으로 기존값 유지"
+    "title": "16시 점검 — KDP·Gumroad·Pinterest 읽음, YouTube Stories만 실측"
    },
    {
+    "detail": "KDP units 0·KENP 0 / Gumroad 30일 views 67·유료 0·무료 2·상품 45 / Pinterest 24h 노출 10(직전 18)·클릭 0·저장 0 / YouTube 3채널 지표 '데이터 불충분'·축약 → 기존값 유지",
     "time": "15:10",
-    "title": "15시 점검 — KDP·Gumroad·Pinterest 읽음, YouTube 축약값이라 유지",
-    "detail": "KDP units 0·KENP 0 / Gumroad 30일 views 67·유료 0·무료 2·상품 45 / Pinterest 24h 노출 10(직전 18)·클릭 0·저장 0 / YouTube 3채널 지표 '데이터 불충분'·축약 → 기존값 유지"
+    "title": "15시 점검 — KDP·Gumroad·Pinterest 읽음, YouTube 축약값이라 유지"
    },
    {
+    "detail": "KDP Orders 0·KENP 0·로열티 표시 없음 · Gumroad 30일 views 67·유료 0·무료 2·상품 45 전부 게시 · Pinterest 24h 노출 18·클릭 0·저장 0(30일 542) · YouTube 주방살림 28일 1,188·1.9h·누적 1,305, 로켓 28일 317·0.4h·누적 653 (Stories 28일은 권한 오류로 기존 유지)",
     "time": "14:30",
-    "title": "14시 점검 — KDP·Gumroad·Pinterest 실측, YouTube 3채널 재확인 반영",
-    "detail": "KDP Orders 0·KENP 0·로열티 표시 없음 · Gumroad 30일 views 67·유료 0·무료 2·상품 45 전부 게시 · Pinterest 24h 노출 18·클릭 0·저장 0(30일 542) · YouTube 주방살림 28일 1,188·1.9h·누적 1,305, 로켓 28일 317·0.4h·누적 653 (Stories 28일은 권한 오류로 기존 유지)"
+    "title": "14시 점검 — KDP·Gumroad·Pinterest 실측, YouTube 3채널 재확인 반영"
    },
    {
     "detail": "KDP 주문 0·KENP 0·로열티 표시 없음 · Gumroad 30일 조회 67·유료 판매 0·무료 다운로드 2·상품 45개 전부 게시 · Pinterest 24h 노출 18·클릭 0·저장 0 · YouTube 주방살림 값 불일치로 미반영",
@@ -1775,16 +1780,11 @@
     "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드 · KDP 대기열 2027-01-31·02-07 추가",
     "time": "11:00",
     "title": "컬러링북 새 시리즈 Cozy Stationery & Bookshop 1~3권 제작·출간 (8~13세)"
-   },
-   {
-    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 78(창 12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7) · 아웃바운드 0",
-    "time": "10:00",
-    "title": "10시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 24h 78로 확정)"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-09 18:28 KST",
+  "as_of": "2026-12-09 20:15 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2235,7 +2235,7 @@
   "storybooks_waiting": 16
  },
  "youtube": {
-  "as_of": "2026-12-09 18:56 KST",
+  "as_of": "2026-12-09 20:15 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -2245,23 +2245,10 @@
   },
   "channels": [
    {
-    "key": "jlog",
-    "kind": "vlog",
-    "name": "제이 : 로그",
-    "handle": "@Jey_log",
-    "url": "https://www.youtube.com/@Jey_log",
-    "channel_id": "UCTdKe0k-8J0ZCiOJtKKyJzQ",
-    "emoji": "🎬",
-    "tagline": "제이의 브이로그 · 일상 기록",
-    "upload_cycle": "미정 · 아직 올린 영상 없음",
-    "residence": "대한민국",
-    "playlists": [],
-    "videos": [],
-    "shorts": [],
     "auth": {
      "label": "1·2·3단계 사용 설정됨",
-     "state": "done",
      "note": "12/9 18:56 KST 설정 > 채널 > 기능 사용 자격 요건에서 1. 표준 · 2. 중급 · 3. 고급 모두 '사용 설정됨' 확인(계정 인증이 이미 끝나 있어 함께 열려 있음).",
+     "state": "done",
      "steps": [
       {
        "name": "1단계 표준",
@@ -2280,25 +2267,35 @@
       }
      ]
     },
+    "channel_id": "UCTdKe0k-8J0ZCiOJtKKyJzQ",
+    "emoji": "🎬",
+    "handle": "@Jey_log",
+    "key": "jlog",
+    "kind": "vlog",
     "metrics": {
+     "impressions_28d": 0,
+     "impressions_total": 0,
+     "monetization": {
+      "residence": "대한민국",
+      "shorts_views_required": 10000000,
+      "state": "미수익화",
+      "subscribers_required": 1000,
+      "watch_hours_required": 4000
+     },
+     "note": "제이 : 로그(12/9 18:52~18:56 KST, '채널 전환'에서 제이 : 로그 선택해 실측) · 콘텐츠 0편 · 총 구독자 1명(28일 신규 0) · 28일 조회 0회 · 시청 0.0h · 48시간 조회 0회 · 썸네일 노출은 '데이터 불충분'(측정 전)이라 0으로 둠 · 수익 표시 없음",
+     "revenue_krw": 0,
+     "revenue_usd": 0.0,
      "subscribers": 1,
-     "views_total": 0,
      "views_28d": 0,
      "views_48h": 0,
-     "impressions_total": 0,
-     "impressions_28d": 0,
-     "watch_hours": 0.0,
-     "revenue_usd": 0.0,
-     "revenue_krw": 0,
-     "monetization": {
-      "state": "미수익화",
-      "residence": "대한민국",
-      "subscribers_required": 1000,
-      "watch_hours_required": 4000,
-      "shorts_views_required": 10000000
-     },
-     "note": "제이 : 로그(12/9 18:52~18:56 KST, '채널 전환'에서 제이 : 로그 선택해 실측) · 콘텐츠 0편 · 총 구독자 1명(28일 신규 0) · 28일 조회 0회 · 시청 0.0h · 48시간 조회 0회 · 썸네일 노출은 '데이터 불충분'(측정 전)이라 0으로 둠 · 수익 표시 없음"
-    }
+     "views_total": 0,
+     "watch_hours": 0.0
+    },
+    "name": "제이 : 로그",
+    "residence": "대한민국",
+    "tagline": "제이의 브이로그 · 일상 기록",
+    "upload_cycle": "미정 · 아직 올린 영상 없음",
+    "url": "https://www.youtube.com/@Jey_log"
    },
    {
     "auth": {
@@ -2338,7 +2335,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/9 16:04~16:10 KST, '내 채널 J STUDIO Stories' 대조) · 구독자 0 · 전체 기간(2025.9.3~2026.12.7) 조회 3 · 28일(11.10~12.7) 조회 3·시청 0.1h·썸네일 노출 6(클릭률 16.7%) · 예상 수익은 화면에 표시 없음(데이터 불충분) → 기존값 유지 · 수익 창출 '다음 목표 / 수익 창출 시작하기'(구독자 0명)",
+     "note": "J STUDIO Stories(12/9 19:15 KST, '내 채널 J STUDIO Stories' 대조) · 구독자 0 · 28일 조회 3·시청 0.1h·썸네일 노출 6 · 전체 기간 별도 표시 없음 → 기존값 유지 · 예상 수익 표시 없음 → 기존값 유지 · 수익 창출 '다음 목표 / 수익 창출 시작하기'",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -2503,14 +2500,14 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(15:06~15:08 KST, '내 채널 오늘의 로켓특가' 대조) · 28일 기간 2026.11.10~12.7 확인 · 구독자 0 · 28일 조회 317·시청 0.4h(기존값과 동일) · 누적 조회·노출·수익 카드 '데이터 불충분' → 기존값 유지 · 미수익화",
+     "note": "오늘의 로켓특가(12/9 19:18 KST, '내 채널 오늘의 로켓특가' 대조) · 구독자 0 · 전체 기간 660 · 28일 조회 660·시청 0.7h · 28일 노출 카드 표시 없음 → 기존값 유지 · 예상 수익 표시 없음 → 기존값 유지 · 수익 창출 미신청",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
-     "views_28d": 317,
+     "views_28d": 660,
      "views_48h": 308,
-     "views_total": 653,
-     "watch_hours": 0.4
+     "views_total": 660,
+     "watch_hours": 0.7
     },
     "name": "오늘의 로켓특가",
     "note": "누적 조회는 28일 값보다 작을 수 없어 28일 값으로 맞춤(전체 기간 화면 미표시).",
@@ -2518,31 +2515,31 @@
     "shorts": [
      {
       "date": "2026-12-09",
-      "note": "12/9 14:24~14:29 KST 콘텐츠 목록 · 조회수 70",
+      "note": "12/9 19:18 KST 콘텐츠 목록 · 조회수 70 · 평균 조회율 데이터 불충분",
       "status": "공개",
       "subject": "화장지·물티슈·유연제·오트밀·밥용기 최대 52%",
       "title": "12/9 골드박스 실속 5종",
-      "url": "",
-      "video_id": "",
+      "url": "https://youtube.com/shorts/53pLgW6x0MI",
+      "video_id": "53pLgW6x0MI",
       "views": 70
      },
      {
       "avg_view_pct": 67.0,
       "date": "2026-12-08",
       "likes": 1,
-      "note": "12/9 14:24~14:29 KST 콘텐츠 목록 · 조회수 107",
+      "note": "12/9 19:18 KST 콘텐츠 목록 · 조회수 109 · 좋아요 1",
       "status": "공개",
       "subject": "가전 특가 5종",
       "title": "가전특가 5종 한 번에! 로켓특가 총정리",
-      "url": "",
-      "video_id": "",
-      "views": 107
+      "url": "https://youtube.com/shorts/OqYqo7TOjVc",
+      "video_id": "OqYqo7TOjVc",
+      "views": 109
      },
      {
       "avg_view_pct": 22.3,
       "date": "2026-12-08",
-      "likes": 0,
-      "note": "12/9 14:24~14:29 KST 콘텐츠 목록 · 조회수 78",
+      "likes": 1,
+      "note": "12/9 19:18 KST 콘텐츠 목록 · 조회수 78 · 좋아요 1",
       "status": "공개",
       "subject": "가그린 · 키친타월 · 리큐 · 핫팩 · 옷걸이",
       "title": "12/8 생활용품 로켓특가 5종",
@@ -2553,14 +2550,14 @@
      {
       "avg_view_pct": 41.1,
       "date": "2026-12-07",
-      "likes": 0,
-      "note": "12/9 14:24~14:29 KST 콘텐츠 목록 · 조회수 398",
+      "likes": 1,
+      "note": "12/9 19:18 KST 콘텐츠 목록 · 조회수 399 · 좋아요 1",
       "status": "공개",
       "subject": "만 원대 조리도구 ~ 61% 할인 프라이팬",
       "title": "12/7 주방특가 5종",
       "url": "https://youtube.com/shorts/WAC4kCMW6mg",
       "video_id": "WAC4kCMW6mg",
-      "views": 398
+      "views": 399
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -2596,7 +2593,7 @@
     "key": "kitchen",
     "kind": "shorts",
     "metrics": {
-     "impressions_28d": 174,
+     "impressions_28d": 166,
      "impressions_total": 137,
      "monetization": {
       "residence": "대한민국",
@@ -2605,14 +2602,14 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/9 18:59 KST 콘텐츠>Shorts 목록 재확인) · Shorts 2편 총 조회 1,158+159=1,317 · 채널 28일 조회 카드는 1.2천 축약 표기 · 구독자 0 · 시청 1.9h · 48시간 1,183 · 미수익화",
+     "note": "주방살림 픽(12/9 19:23 KST, '내 채널 주방살림 픽' 대조) · 구독자 0 · 전체 기간 1,323 · 28일 조회 1,323(화면 1.3천)·시청 2.1h·썸네일 노출 166 · 48시간 1,205 · 예상 수익 표시 없음 → 기존값 유지 · 수익 창출 자격 미달",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
-     "views_28d": 1317,
+     "views_28d": 1323,
      "views_48h": 1183,
-     "views_total": 1317,
-     "watch_hours": 1.9
+     "views_total": 1323,
+     "watch_hours": 2.1
     },
     "name": "주방살림 픽",
     "note": "2026-12-08 16:52 YouTube Studio 화면 실측(채널 전환으로 진입): 전체 기간 조회수 1.3K · 시청 11.1시간 · 48시간 조회 1,183 · 28일 조회 0 · 구독자 0. 28일 카드와 그래프는 아직 집계 전이라 비어 있다.",
@@ -2622,23 +2619,33 @@
       "avg_view_pct": 42.9,
       "date": "2026-12-07",
       "likes": 2,
-      "note": "12/9 18:59 KST Shorts 목록 · 조회수 1,158 · 평균 조회율 42.9%",
+      "note": "12/9 19:23 KST 콘텐츠 목록 · 조회수 1,164",
       "status": "공개",
       "subject": "유리 · 트라이탄 · 스텐 · 김치통 · 냉동밥",
       "title": "자취·주부 밀폐용기 추천 5종",
       "url": "https://youtube.com/shorts/WvKZWFHnxOo",
       "video_id": "WvKZWFHnxOo",
-      "views": 1158
+      "views": 1164
      },
      {
       "date": "2026-12-07",
-      "note": "12/9 18:59 KST Shorts 목록 · 조회수 159",
+      "note": "12/9 19:23 KST 콘텐츠 목록 · 조회수 159",
       "status": "공개",
       "subject": "용량 · 보온력 · 전자레인지 비교",
       "title": "직장인 도시락통 4종",
       "url": "https://youtube.com/shorts/BSvRqaP0PGw",
       "video_id": "BSvRqaP0PGw",
       "views": 159
+     },
+     {
+      "date": "2026-12-09",
+      "status": "공개",
+      "subject": "설거지·싱크대 살림 꿀템 5종",
+      "title": "설거지·싱크대 살림 꿀템 5종 총정리 | 3.6만원 세팅",
+      "video_id": "",
+      "url": "",
+      "views": 8,
+      "note": "12/9 19:23 KST 콘텐츠 목록 · 조회수 8 · 평균 조회율 표시 없음"
      }
     ],
     "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
@@ -2646,7 +2653,7 @@
     "url": "https://www.youtube.com/@주방살림픽"
    }
   ],
-  "note": "YouTube 4채널(12/9 18:28 점검본 + 제이 : 로그 18:52~18:56 실측) · 제이 : 로그는 개설 직후로 콘텐츠 0편·조회 0회·총 구독자 1명 그대로 표시 · Stories·오늘의 로켓특가·주방살림 픽 값은 18:28 점검본 유지",
+  "note": "YouTube 4채널(12/9 19:23 기준값 유지) · 20:03~20:10 '채널 전환' 재실측에서 Stories 는 19:23 값과 동일(구독 0·누적 3·28일 3·0.1h·노출 6)했으나, 오늘의 로켓특가(구독 36·누적 141·28일 141)와 주방살림 픽(구독 88·누적 1,274·28일 354)이 40분 전 실측(구독 0·누적 660·1,323)과 크게 어긋나 채널 전환 오독으로 보고 이번 회차 수치는 반영하지 않음. 공개 채널 페이지에서도 구독자 수는 비표시.",
   "residence_note": "수익 창출 거주 국가를 네 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST · 제이 : 로그 12/9 확인)",
   "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
  }
