@@ -1350,7 +1350,7 @@
  },
  "meta": {
   "as_of": "2026-12-09 18:28 KST",
-  "data_basis": "KDP Reports·Gumroad·Pinterest 화면 실측(12/9 17:00~17:04 KST). YouTube Studio 3채널은 '채널 전환' 클릭으로 열어 '내 채널' 이름 대조",
+  "data_basis": "KDP Reports·Gumroad·Pinterest 화면 실측(12/9 17:00~17:04 KST). YouTube Studio 4채널은 '채널 전환'으로 열어 '내 채널' 이름 대조(제이 : 로그 18:52~18:56 추가 실측)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
   "updated_at": "2026-12-09T18:28:16+09:00"
@@ -2235,15 +2235,71 @@
   "storybooks_waiting": 16
  },
  "youtube": {
-  "as_of": "2026-12-09 18:28 KST",
+  "as_of": "2026-12-09 18:56 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
-   "next": "쿠팡 파트너스(AF4925773) 활동 채널 · 위 3개 채널이 먼저 운영 중",
+   "next": "쿠팡 파트너스(AF4925773) 활동 채널 · Stories·오늘의 로켓특가·주방살림 픽 3곳이 먼저 운영 중",
    "prefix": "EX BRAND",
    "state": "10개 개설 완료"
   },
   "channels": [
+   {
+    "key": "jlog",
+    "kind": "vlog",
+    "name": "제이 : 로그",
+    "handle": "@Jey_log",
+    "url": "https://www.youtube.com/@Jey_log",
+    "channel_id": "UCTdKe0k-8J0ZCiOJtKKyJzQ",
+    "emoji": "🎬",
+    "tagline": "제이의 브이로그 · 일상 기록",
+    "upload_cycle": "미정 · 아직 올린 영상 없음",
+    "residence": "대한민국",
+    "playlists": [],
+    "videos": [],
+    "shorts": [],
+    "auth": {
+     "label": "1·2·3단계 사용 설정됨",
+     "state": "done",
+     "note": "12/9 18:56 KST 설정 > 채널 > 기능 사용 자격 요건에서 1. 표준 · 2. 중급 · 3. 고급 모두 '사용 설정됨' 확인(계정 인증이 이미 끝나 있어 함께 열려 있음).",
+     "steps": [
+      {
+       "name": "1단계 표준",
+       "ok": true,
+       "state": "사용 설정됨"
+      },
+      {
+       "name": "2단계 중급",
+       "ok": true,
+       "state": "사용 설정됨"
+      },
+      {
+       "name": "3단계 고급",
+       "ok": true,
+       "state": "사용 설정됨"
+      }
+     ]
+    },
+    "metrics": {
+     "subscribers": 1,
+     "views_total": 0,
+     "views_28d": 0,
+     "views_48h": 0,
+     "impressions_total": 0,
+     "impressions_28d": 0,
+     "watch_hours": 0.0,
+     "revenue_usd": 0.0,
+     "revenue_krw": 0,
+     "monetization": {
+      "state": "미수익화",
+      "residence": "대한민국",
+      "subscribers_required": 1000,
+      "watch_hours_required": 4000,
+      "shorts_views_required": 10000000
+     },
+     "note": "제이 : 로그(12/9 18:52~18:56 KST, '채널 전환'에서 제이 : 로그 선택해 실측) · 콘텐츠 0편 · 총 구독자 1명(28일 신규 0) · 28일 조회 0회 · 시청 0.0h · 48시간 조회 0회 · 썸네일 노출은 '데이터 불충분'(측정 전)이라 0으로 둠 · 수익 표시 없음"
+    }
+   },
    {
     "auth": {
      "label": "3단계 고급 기능 완료",
@@ -2549,13 +2605,13 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(15:08~15:10 KST, '내 채널 주방살림 픽' 대조) · 28일 기간 2026.11.10~12.7 확인 · 구독자 0 · 28일 조회 '약 1.2천' 축약 표기(고급 모드에서도 정확 총합 미확정) → 기존 1,229 유지 · 시청시간·노출 카드 '데이터 불충분' → 기존값 유지 · 미수익화",
+     "note": "주방살림 픽(12/9 18:59 KST 콘텐츠>Shorts 목록 재확인) · Shorts 2편 총 조회 1,158+159=1,317 · 채널 28일 조회 카드는 1.2천 축약 표기 · 구독자 0 · 시청 1.9h · 48시간 1,183 · 미수익화",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
-     "views_28d": 1229,
+     "views_28d": 1317,
      "views_48h": 1183,
-     "views_total": 1329,
+     "views_total": 1317,
      "watch_hours": 1.9
     },
     "name": "주방살림 픽",
@@ -2563,20 +2619,20 @@
     "residence": "대한민국",
     "shorts": [
      {
-      "avg_view_pct": 43.2,
+      "avg_view_pct": 42.9,
       "date": "2026-12-07",
       "likes": 2,
-      "note": "12/9 14:24~14:29 KST 콘텐츠 목록 · 조회수 1,146",
+      "note": "12/9 18:59 KST Shorts 목록 · 조회수 1,158 · 평균 조회율 42.9%",
       "status": "공개",
       "subject": "유리 · 트라이탄 · 스텐 · 김치통 · 냉동밥",
       "title": "자취·주부 밀폐용기 추천 5종",
       "url": "https://youtube.com/shorts/WvKZWFHnxOo",
       "video_id": "WvKZWFHnxOo",
-      "views": 1146
+      "views": 1158
      },
      {
       "date": "2026-12-07",
-      "note": "12/9 14:24~14:29 KST 콘텐츠 목록 · 조회수 159",
+      "note": "12/9 18:59 KST Shorts 목록 · 조회수 159",
       "status": "공개",
       "subject": "용량 · 보온력 · 전자레인지 비교",
       "title": "직장인 도시락통 4종",
@@ -2590,8 +2646,8 @@
     "url": "https://www.youtube.com/@주방살림픽"
    }
   ],
-  "note": "YouTube 3채널(12/9 16:04~16:12 KST) · Stories 실측 반영 · 오늘의 로켓특가·주방살림 픽은 채널 전환은 됐으나 인사이트/고급모드 수치 추출 실패('데이터 불충분') → 기존값 유지",
-  "residence_note": "수익 창출 거주 국가를 세 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST)",
+  "note": "YouTube 4채널(12/9 18:28 점검본 + 제이 : 로그 18:52~18:56 실측) · 제이 : 로그는 개설 직후로 콘텐츠 0편·조회 0회·총 구독자 1명 그대로 표시 · Stories·오늘의 로켓특가·주방살림 픽 값은 18:28 점검본 유지",
+  "residence_note": "수익 창출 거주 국가를 네 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST · 제이 : 로그 12/9 확인)",
   "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
  }
 }
