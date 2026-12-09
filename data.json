@@ -1,1 +1,2465 @@
-test
+{
+ "coloring": [
+  {
+   "isbn": "979-8-1477-2429-3",
+   "link": "https://www.amazon.com/dp/B0HTZLC1Y1",
+   "name": "Cozy Rooms Vol. 1 (페이퍼백)",
+   "note": "Live · 12/5 승인 · 아마존 판매 개시 · $9.99 · 92p · ASIN B0HTZLC1Y1 · 12/6 04:15 핀터레스트 아마존 핀 게시(Cozy Rooms 보드, 핀 8개)",
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626185951/",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live"
+  },
+  {
+   "isbn": "979-8-1477-2696-9",
+   "link": "https://www.amazon.com/dp/B0HV1FL9RK",
+   "name": "Cozy Rooms Vol. 2 (페이퍼백)",
+   "note": "Live · 12/6 16시경 승인(11:52 반려 후 책등 글자 제거→12:20 재제출) · 아마존 판매 개시($9.99 · In Stock · 17:04 확인) · ASIN B0HV1FL9RK · 92p · ISBN 979-8-1477-2696-9 · 17:08 핀터레스트 아마존 핀 게시(Cozy Rooms 보드 10핀, 총 38핀)",
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626194337/",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live"
+  },
+  {
+   "isbn": "979-8-14-907707-6",
+   "link": "https://www.amazon.com/dp/B0HTZSQSWL",
+   "name": "Cozy Rooms Vol. 3 (페이퍼백)",
+   "note": "Live(12/6 12:00) · 구매 버튼 개시($9.99 · In Stock · 17:04 확인) · $9.99 · 92p · ASIN B0HTZSQSWL · 17:10 핀터레스트 아마존 핀 게시(Cozy Rooms 보드 10핀, 총 38핀)",
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626194396/",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live"
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-rooms-vol1",
+   "name": "Cozy Rooms Vol. 1 (디지털 PDF)",
+   "note": "게시 완료 · 47p PDF",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 3
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-rooms-vol2",
+   "name": "Cozy Rooms Vol. 2 (디지털 PDF)",
+   "note": "게시 완료 · 47p PDF",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 2
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-rooms-vol3",
+   "name": "Cozy Rooms Vol. 3 (디지털 PDF)",
+   "note": "게시 완료 · 47p PDF",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 2
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-rooms-bundle",
+   "name": "Cozy Rooms 1~3권 합본 번들",
+   "note": "3권 합본 141p · 개별 대비 33% 할인",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 2
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-rooms-free-sample",
+   "name": "Cozy Rooms 무료 샘플 5장",
+   "note": "$0 다운로드 2회 (12/1 16:26 포함)",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "sales": 1,
+   "status": "Live",
+   "views": 3
+  },
+  {
+   "isbn": "979-8-14-908572-9",
+   "link": "https://www.amazon.com/dp/B0HTZX1KC7",
+   "name": "Cozy Forest Vol. 1 (페이퍼백)",
+   "note": "Live · 12/6 승인 · 아마존 판매 개시(17:00 Add to cart·$9.99·In Stock · ASIN B0HTZX1KC7) · 92p · 17:00 Pinterest 아마존 핀 게시(Cozy Forest 보드 6핀, 총 36핀)",
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626194229/",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live"
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "name": "Cozy Forest Vol. 2 (페이퍼백)",
+   "note": "PDF 완성 · 12/6(일) 2순위 등록",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "등록 대기"
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "name": "Cozy Forest Vol. 3 (페이퍼백)",
+   "note": "PDF 완성 · 12/13(일) 등록 예정",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "등록 대기"
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-forest-vol1",
+   "name": "Cozy Forest Vol. 1 (디지털 PDF)",
+   "note": "게시 완료 · 47p PDF · 12/2 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 3
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-forest-vol2",
+   "name": "Cozy Forest Vol. 2 (디지털 PDF)",
+   "note": "게시 완료 · 47p PDF · 12/2 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 2
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-forest-vol3",
+   "name": "Cozy Forest Vol. 3 (디지털 PDF)",
+   "note": "게시 완료 · 47p PDF · 겨울·크리스마스 장면 포함",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 2
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-forest-bundle",
+   "name": "Cozy Forest 1~3권 합본 번들",
+   "note": "135장 3권 묶음 · 개별 대비 33% 할인",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 2
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-forest-free-sample",
+   "name": "Cozy Forest 무료 샘플 5장",
+   "note": "$0+ · 5장 샘플 PDF · 12/2 공개",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "name": "Cozy Cats & Dogs Vol. 1 (페이퍼백)",
+   "note": "PDF 완성 · 12/13(일) 2순위 등록 예정",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "등록 대기"
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "name": "Cozy Cats & Dogs Vol. 2 (페이퍼백)",
+   "note": "PDF 완성 · 12/20(일) 등록 예정",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "등록 대기"
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "name": "Cozy Cats & Dogs Vol. 3 (페이퍼백)",
+   "note": "PDF 완성 · 12/20(일) 등록 예정",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "등록 대기"
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-vol1",
+   "name": "Cozy Cats Vol. 1 (디지털 PDF)",
+   "note": "게시 완료 · 47p PDF · 12/3 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-vol2",
+   "name": "Cozy Dogs Vol. 2 (디지털 PDF)",
+   "note": "게시 완료 · 47p PDF · 12/3 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-vol3",
+   "name": "Cozy Cats & Dogs Vol. 3 (디지털 PDF)",
+   "note": "게시 완료 · 47p PDF · 12/3 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 2
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-bundle",
+   "name": "Cozy Cats & Dogs 1~3권 합본 번들",
+   "note": "135p 3권 묶음 · 개별 대비 33% 할인",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-free-sample",
+   "name": "Cozy Cats & Dogs 무료 샘플 5장",
+   "note": "$0+ · 5장 샘플 PDF · 12/3 공개",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "name": "The Cozy Bakery Vol. 1 (페이퍼백)",
+   "note": "PDF 완성 · 12/27(일) 등록 예정",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "등록 대기"
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "name": "The Sweet Cake Shop Vol. 2 (페이퍼백)",
+   "note": "PDF 완성 · 12/27(일) 등록 예정",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "등록 대기"
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "name": "The Winter Dessert Cafe Vol. 3 (페이퍼백)",
+   "note": "PDF 완성 · 2027-01-03 등록 예정",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "등록 대기"
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-bakery-vol1",
+   "name": "The Cozy Bakery Vol. 1 (디지털 PDF)",
+   "note": "게시 완료 · 48p PDF 10.4MB · 12/4 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-bakery-vol2",
+   "name": "The Sweet Cake Shop Vol. 2 (디지털 PDF)",
+   "note": "게시 완료 · 48p PDF 9.8MB · 12/4 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-bakery-vol3",
+   "name": "The Winter Dessert Cafe Vol. 3 (디지털 PDF)",
+   "note": "게시 완료 · 48p PDF 10.5MB · 12/4 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-bakery-bundle",
+   "name": "빵집·디저트가게 1~3권 합본 번들",
+   "note": "138p PDF 18.8MB(135장) · 개별 대비 33% 할인",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-bakery-free-sample",
+   "name": "빵집·디저트가게 무료 샘플 5장",
+   "note": "$0+ · 7p 샘플 PDF · 12/4 공개",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "sales": 0,
+   "status": "Live",
+   "views": 1
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/baby-animals-rides-vol1",
+   "name": "아기 동물·탈것 Vol. 1 Baby Animals",
+   "note": "48p PDF 6.2MB · 1~3세 굵은 선화 45장 · 판권 2p · 12/5 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/little-rides-vol2",
+   "name": "아기 동물·탈것 Vol. 2 Little Rides",
+   "note": "48p PDF 5.4MB · 탈것 45장 · 12/5 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/animals-on-the-move-vol3",
+   "name": "아기 동물·탈것 Vol. 3 Animals on the Move",
+   "note": "48p PDF 6.8MB · 아기 동물 운전 45장 · 12/5 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/baby-animals-rides-bundle",
+   "name": "아기 동물·탈것 1~3권 합본 번들",
+   "note": "138p PDF 7.8MB(135장) · 개별 대비 33% 할인 · 12/5 공개",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/baby-animals-rides-free-sample",
+   "name": "아기 동물·탈것 무료 샘플 5장",
+   "note": "$0+ · 7p 샘플 PDF · 12/5 공개",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "",
+   "name": "아기 동물·탈것 Vol. 1~3 (KDP 페이퍼백)",
+   "note": "내지 94p·표지 PDF 완성 · 12/27·2027-01-03 대기열",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "KDP 등록 대기",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/dino-valley-vol1",
+   "name": "Dino Valley Friends Vol. 1",
+   "note": "48p PDF 9.5MB · 4~7세 공룡 45장 · 판권 2p · 12/6 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/dino-valley-vol2",
+   "name": "Dino Jungle Trek Vol. 2",
+   "note": "48p PDF 10.3MB · 정글 45장 · 12/6 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/dino-valley-vol3",
+   "name": "Dino Seasons Vol. 3",
+   "note": "48p PDF 9.0MB · 사계절 45장 · 12/6 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/dino-valley-bundle",
+   "name": "Dino Valley Adventure 1~3권 합본 번들",
+   "note": "138p PDF 14.4MB(135장) · 개별 대비 33% 할인 · 12/6 공개",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/dino-valley-free-sample",
+   "name": "Dino Valley Adventure 무료 샘플 5장",
+   "note": "$0+ · 7p 샘플 PDF · 12/6 공개",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "",
+   "name": "Dino Valley Adventure Vol. 1~3 (KDP 페이퍼백)",
+   "note": "내지 94p·표지 PDF 완성 · 2027-01-17·01-24 대기열",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "KDP 등록 대기",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-stationery-vol1",
+   "name": "The Cozy Stationery Shop Vol. 1",
+   "note": "48p PDF 17.8MB · 8~13세 문구점 45장 · 판권 2p · 12/7 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-bookshop-vol2",
+   "name": "The Cozy Bookshop Vol. 2",
+   "note": "48p PDF 17.6MB · 서점 45장 · 12/7 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-winter-desk-vol3",
+   "name": "Cozy Winter Desk Vol. 3",
+   "note": "48p PDF 17.1MB · 겨울 저널 45장 · 12/7 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-stationery-bundle",
+   "name": "Cozy Stationery & Bookshop 1~3권 합본 번들",
+   "note": "138p PDF(135장) · 개별 대비 33% 할인 · 12/7 공개",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-stationery-free-sample",
+   "name": "Cozy Stationery & Bookshop 무료 샘플 5장",
+   "note": "$0+ · 7p 샘플 PDF · 12/7 공개",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "",
+   "name": "Cozy Stationery & Bookshop Vol. 1~3 (KDP 페이퍼백)",
+   "note": "내지 94p·표지 PDF 완성 · 2027-01-31·02-07 대기열",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "KDP 등록 대기",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-vol1",
+   "name": "Fruit Friends Vol. 1",
+   "note": "48p PDF 6.2MB · 1~3세 과일 45장 · 판권 2p · 12/8 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-vol2",
+   "name": "Garden Veggies Vol. 2",
+   "note": "48p PDF 6.7MB · 채소 45장 · 12/8 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-vol3",
+   "name": "Picnic Basket Vol. 3",
+   "note": "48p PDF 6.4MB · 과일·채소 함께 45장 · 12/8 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-bundle",
+   "name": "Fruit & Veggie Friends 1~3권 합본 번들",
+   "note": "138p PDF 7.9MB(135장) · 개별 대비 33% 할인 · 12/8 공개",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-free-sample",
+   "name": "Fruit & Veggie Friends 무료 샘플 5장",
+   "note": "$0+ · 7p 샘플 PDF · 12/8 공개",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "",
+   "name": "Fruit & Veggie Friends Vol. 1~3 (KDP 페이퍼백)",
+   "note": "내지 94p·표지 PDF 완성 · 2027-02-07(Vol.1)·02-14(Vol.2·3) 대기열",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "KDP 등록 대기",
+   "views": 0
+  }
+ ],
+ "coupang_partners": {
+  "as_of": "2026-12-08 17:05 KST",
+  "channel_breakdown": false,
+  "channels": [
+   {
+    "emoji": "📊",
+    "key": "all",
+    "metrics": {
+     "clicks": 0,
+     "commission_krw": 0,
+     "conversion_pct": 0.0,
+     "gmv_krw": 0,
+     "orders": 0
+    },
+    "name": "전체",
+    "note": "쿠팡 파트너스 리포트의 전체 합계입니다. 12월·최근 30일 모두 클릭 0 · 구매 0.",
+    "sub": "두 채널 합계"
+   },
+   {
+    "channel_id": "UCiDBcdWabxEyrCQizjo58hQ",
+    "emoji": "🚀",
+    "handle": "@오늘의로켓특가",
+    "key": "rocket",
+    "name": "오늘의 로켓특가",
+    "note": "채널별 구분 집계(subId)가 없어 따로 나온 수치가 없습니다. 전체 합계가 0이라 이 채널도 0입니다."
+   },
+   {
+    "channel_id": "UC-WTS7uPqr3Rt74XSDssXyQ",
+    "emoji": "🍳",
+    "handle": "@주방살림픽",
+    "key": "kitchen",
+    "name": "주방살림 픽",
+    "note": "채널별 구분 집계(subId)가 없어 따로 나온 수치가 없습니다. 전체 합계가 0이라 이 채널도 0입니다."
+   }
+  ],
+  "currency": "KRW",
+  "current_month": {
+   "clicks": 0,
+   "commission_krw": 0,
+   "conversion_pct": 0.0,
+   "gmv_krw": 0,
+   "label": "12월",
+   "orders": 0,
+   "range": "2026-12-01~2026-12-08"
+  },
+  "note": "채널별(subId) 구분 집계가 없어 두 채널 수치를 나눠 보여줄 수 없습니다. 지금은 전체 합계만 0입니다.",
+  "partner_id": "AF4925773",
+  "periods": [
+   {
+    "clicks": 0,
+    "commission_krw": 0,
+    "conversion_pct": 0.0,
+    "gmv_krw": 0,
+    "label": "12월 (이번 달)",
+    "orders": 0,
+    "range": "2026-12-01~2026-12-08"
+   },
+   {
+    "clicks": 0,
+    "commission_krw": 0,
+    "conversion_pct": 0.0,
+    "gmv_krw": 0,
+    "label": "최근 30일",
+    "orders": 0,
+    "range": "2026-11-08~2026-12-07"
+   },
+   {
+    "clicks": 0,
+    "commission_krw": 0,
+    "conversion_pct": 0.0,
+    "gmv_krw": 0,
+    "label": "11월",
+    "orders": 0,
+    "range": "2026-11-01~2026-11-30"
+   }
+  ],
+  "plan": {
+   "basis": "쿠팡 파트너스 가입·정산 안내 기준 (2026-12-07 확인)",
+   "fee_pct": 3.0,
+   "final_approval": "누적 판매금액 15만 원 이상이면 최종 승인 심사",
+   "min_payout_krw": 10000,
+   "month_cap_krw": 30000000,
+   "payout_date": "매월 15일 지급 (최종 승인 + 전월 수익 1만 원 이상 조건)",
+   "settlement_confirm": "익월 25일 최종 정산금액 확정 (주문취소로 변동 가능)"
+  },
+  "report_notes": {
+   "earning": "수익 요약: 12월 수익 ₩0 · 11월 수익 ₩0 · 남은 수익한도 ₩30,000,000 (최근 업데이트 2026.12.08)",
+   "payout": "지급 리포트: 데이터 없음 (지급일자·지급예정금액 행 없음)",
+   "settlement": "정산 리포트: '실적 발생일 기준 익월 25일에 업데이트 됩니다' · 데이터 없음"
+  },
+  "source": "partners.coupang.com > 리포트 > 실적 리포트(기간별) · 수익 리포트 · 정산 리포트 · 지급 리포트",
+  "status": "채널 운영 중 · 아직 실적 없음"
+ },
+ "gumroad": {
+  "free_downloads": 2,
+  "note": "Gumroad 대시보드·Analytics·상품 목록(12/9 10:24 KST 읽기) · Total earnings $0 · Balance $0 · Analytics(11.8~12.8) views 62 · Sales 1건은 $0 무료 상품(FREE Cozy Rooms Sample Pack) → 유료 0 · 상품 44개(Published 43·Unpublished 1: Cozy Ocean Friends Complete Bundle) · Best selling: FREE 샘플 3 / Ocean Friends Vol.3 0 / Vol.2 0",
+  "paid_sales": 0,
+  "products": [
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-rooms-vol1",
+    "name": "Cozy Rooms Vol. 1 (디지털 PDF)",
+    "note": "게시 완료 · 47p PDF",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 3
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-rooms-vol2",
+    "name": "Cozy Rooms Vol. 2 (디지털 PDF)",
+    "note": "게시 완료 · 47p PDF",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-rooms-vol3",
+    "name": "Cozy Rooms Vol. 3 (디지털 PDF)",
+    "note": "게시 완료 · 47p PDF",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-rooms-bundle",
+    "name": "Cozy Rooms 1~3권 합본 번들",
+    "note": "3권 합본 141p · 개별 대비 33% 할인",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-rooms-free-sample",
+    "name": "Cozy Rooms 무료 샘플 5장",
+    "note": "$0 다운로드 2회 (12/1 16:26 포함)",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "sales": 1,
+    "status": "Live",
+    "views": 3
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-forest-vol1",
+    "name": "Cozy Forest Vol. 1 (디지털 PDF)",
+    "note": "게시 완료 · 47p PDF · 12/2 공개 · 12/4 17:00 방문 3",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 3
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-forest-vol2",
+    "name": "Cozy Forest Vol. 2 (디지털 PDF)",
+    "note": "게시 완료 · 47p PDF · 12/2 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-forest-vol3",
+    "name": "Cozy Forest Vol. 3 (디지털 PDF)",
+    "note": "게시 완료 · 47p PDF · 겨울·크리스마스 장면 포함",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-forest-bundle",
+    "name": "Cozy Forest 1~3권 합본 번들",
+    "note": "135장 3권 묶음 · 개별 대비 33% 할인",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-forest-free-sample",
+    "name": "Cozy Forest 무료 샘플 5장",
+    "note": "$0+ · 5장 샘플 PDF · 12/2 공개",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-vol1",
+    "name": "Cozy Cats Vol. 1 (디지털 PDF)",
+    "note": "게시 완료 · 47p PDF · 12/3 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-vol2",
+    "name": "Cozy Dogs Vol. 2 (디지털 PDF)",
+    "note": "게시 완료 · 47p PDF · 12/3 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-vol3",
+    "name": "Cozy Cats & Dogs Vol. 3 (디지털 PDF)",
+    "note": "게시 완료 · 47p PDF · 12/3 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-bundle",
+    "name": "Cozy Cats & Dogs 1~3권 합본 번들",
+    "note": "135p 3권 묶음 · 개별 대비 33% 할인",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-cats-dogs-free-sample",
+    "name": "Cozy Cats & Dogs 무료 샘플 5장",
+    "note": "$0+ · 5장 샘플 PDF · 12/3 공개",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-bakery-vol1",
+    "name": "The Cozy Bakery Vol. 1 (디지털 PDF)",
+    "note": "게시 완료 · 48p PDF 10.4MB · 12/4 공개 · 12/4 14:00 첫 방문 1",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-bakery-vol2",
+    "name": "The Sweet Cake Shop Vol. 2 (디지털 PDF)",
+    "note": "게시 완료 · 48p PDF 9.8MB · 12/4 공개 · 12/4 14:00 첫 방문 1",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-bakery-vol3",
+    "name": "The Winter Dessert Cafe Vol. 3 (디지털 PDF)",
+    "note": "게시 완료 · 48p PDF 10.5MB · 12/4 공개 · 12/4 14:00 첫 방문 1",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-bakery-bundle",
+    "name": "빵집·디저트가게 1~3권 합본 번들",
+    "note": "138p PDF 18.8MB(135장) · 개별 대비 33% 할인 · 12/4 14:00 첫 방문 1",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-bakery-free-sample",
+    "name": "빵집·디저트가게 무료 샘플 5장",
+    "note": "$0+ · 7p 샘플 PDF · 12/4 공개 · 12/4 14:00 첫 방문 1",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "sales": 0,
+    "status": "Live",
+    "views": 1
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/baby-animals-rides-vol1",
+    "name": "아기 동물·탈것 Vol. 1 Baby Animals",
+    "note": "48p PDF 6.2MB · 1~3세 굵은 선화 45장 · 판권 2p · 12/5 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/little-rides-vol2",
+    "name": "아기 동물·탈것 Vol. 2 Little Rides",
+    "note": "48p PDF 5.4MB · 탈것 45장 · 12/5 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/animals-on-the-move-vol3",
+    "name": "아기 동물·탈것 Vol. 3 Animals on the Move",
+    "note": "48p PDF 6.8MB · 아기 동물 운전 45장 · 12/5 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/baby-animals-rides-bundle",
+    "name": "아기 동물·탈것 1~3권 합본 번들",
+    "note": "138p PDF 7.8MB(135장) · 개별 대비 33% 할인 · 12/5 공개",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/baby-animals-rides-free-sample",
+    "name": "아기 동물·탈것 무료 샘플 5장",
+    "note": "$0+ · 7p 샘플 PDF · 12/5 공개",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "sales": 0,
+    "status": "Live",
+    "views": 2
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/dino-valley-vol1",
+    "name": "Dino Valley Friends Vol. 1",
+    "note": "48p PDF 9.5MB · 4~7세 공룡 45장 · 판권 2p · 12/6 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/dino-valley-vol2",
+    "name": "Dino Jungle Trek Vol. 2",
+    "note": "48p PDF 10.3MB · 정글 45장 · 12/6 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/dino-valley-vol3",
+    "name": "Dino Seasons Vol. 3",
+    "note": "48p PDF 9.0MB · 사계절 45장 · 12/6 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/dino-valley-bundle",
+    "name": "Dino Valley Adventure 1~3권 합본 번들",
+    "note": "138p PDF 14.4MB(135장) · 개별 대비 33% 할인 · 12/6 공개",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/dino-valley-free-sample",
+    "name": "Dino Valley Adventure 무료 샘플 5장",
+    "note": "$0+ · 7p 샘플 PDF · 12/6 공개",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-stationery-vol1",
+    "name": "The Cozy Stationery Shop Vol. 1",
+    "note": "48p PDF 17.8MB · 8~13세 문구점 45장 · 판권 2p · 12/7 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-bookshop-vol2",
+    "name": "The Cozy Bookshop Vol. 2",
+    "note": "48p PDF 17.6MB · 서점 45장 · 12/7 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-winter-desk-vol3",
+    "name": "Cozy Winter Desk Vol. 3",
+    "note": "48p PDF 17.1MB · 겨울 저널 45장 · 12/7 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-stationery-bundle",
+    "name": "Cozy Stationery & Bookshop 1~3권 합본 번들",
+    "note": "138p PDF(135장) · 개별 대비 33% 할인 · 12/7 공개",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-stationery-free-sample",
+    "name": "Cozy Stationery & Bookshop 무료 샘플 5장",
+    "note": "$0+ · 7p 샘플 PDF · 12/7 공개",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "발급 예정",
+    "link": "",
+    "name": "Cozy Stationery & Bookshop Vol. 1~3 (KDP 페이퍼백)",
+    "note": "내지 94p·표지 PDF 완성 · 2027-01-31·02-07 대기열",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "KDP 등록 대기",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-vol1",
+    "name": "Fruit Friends Vol. 1",
+    "note": "48p PDF 6.2MB · 1~3세 과일 45장 · 판권 2p · 12/8 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-vol2",
+    "name": "Garden Veggies Vol. 2",
+    "note": "48p PDF 6.7MB · 채소 45장 · 12/8 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-vol3",
+    "name": "Picnic Basket Vol. 3",
+    "note": "48p PDF 6.4MB · 과일·채소 함께 45장 · 12/8 공개",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-bundle",
+    "name": "Fruit & Veggie Friends 1~3권 합본 번들",
+    "note": "138p PDF 7.9MB(135장) · 개별 대비 33% 할인 · 12/8 공개",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/fruit-veggie-friends-free-sample",
+    "name": "Fruit & Veggie Friends 무료 샘플 5장",
+    "note": "$0+ · 7p 샘플 PDF · 12/8 공개",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
+   },
+   {
+    "isbn": "발급 예정",
+    "link": "",
+    "name": "Fruit & Veggie Friends Vol. 1~3 (KDP 페이퍼백)",
+    "note": "내지 94p·표지 PDF 완성 · 2027-02-07(Vol.1)·02-14(Vol.2·3) 대기열",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "KDP 등록 대기",
+    "views": 0
+   }
+  ],
+  "products_count": 44,
+  "revenue_usd": 0.0,
+  "views": 62
+ },
+ "kdp": {
+  "coloring": [
+   {
+    "isbn": "979-8-1477-2429-3",
+    "link": "https://www.amazon.com/dp/B0HTZLC1Y1",
+    "name": "Cozy Rooms Vol. 1 (페이퍼백)",
+    "note": "Live · 12/5 승인 · 아마존 판매 개시 · $9.99 · 92p · ASIN B0HTZLC1Y1 · 12/6 04:15 핀터레스트 아마존 핀 게시(Cozy Rooms 보드, 핀 8개)",
+    "pinterest_pin": "https://kr.pinterest.com/pin/678917712626185951/",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live"
+   },
+   {
+    "isbn": "979-8-1477-2696-9",
+    "link": "https://www.amazon.com/dp/B0HV1FL9RK",
+    "name": "Cozy Rooms Vol. 2 (페이퍼백)",
+    "note": "Live · 12/6 16시경 승인(11:52 반려 후 책등 글자 제거→12:20 재제출) · 아마존 판매 개시($9.99 · In Stock · 17:04 확인) · ASIN B0HV1FL9RK · 92p · ISBN 979-8-1477-2696-9 · 17:08 핀터레스트 아마존 핀 게시(Cozy Rooms 보드 10핀, 총 38핀)",
+    "pinterest_pin": "https://kr.pinterest.com/pin/678917712626194337/",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live"
+   },
+   {
+    "isbn": "979-8-14-907707-6",
+    "link": "https://www.amazon.com/dp/B0HTZSQSWL",
+    "name": "Cozy Rooms Vol. 3 (페이퍼백)",
+    "note": "Live(12/6 12:00) · 구매 버튼 개시($9.99 · In Stock · 17:04 확인) · $9.99 · 92p · ASIN B0HTZSQSWL · 17:10 핀터레스트 아마존 핀 게시(Cozy Rooms 보드 10핀, 총 38핀)",
+    "pinterest_pin": "https://kr.pinterest.com/pin/678917712626194396/",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live"
+   }
+  ],
+  "kenp_pages": 0,
+  "reports_note": "KDP Reports(kdpreports.amazon.com 대시보드, 12/9 10:22 KST 읽기) · This month/December · Orders 0 · Pages 0 · 로열티는 'To see today's estimated royalties, choose your settings.' 자물쇠로 금액 표시 없음(기존값 유지) · \"You have no sales to report.\"",
+  "royalty_usd": 0.0,
+  "storybooks_note": "Kindle eBook 20권 · $3.99 · 로열티 70% · KDP Select(KU) · 1~4권 Live(ASIN B0HTKLF26T·B0HTKFL6Q8·B0HTZTGZLR·B0HTKDLFQ2) · 2·3권은 12/6 정식 판매 중(Buy now 1-Click) · 판매 0 · 다음 12/13(일) 5·6권",
+  "units": 0
+ },
+ "meta": {
+  "as_of": "2026-12-09 10:28 KST",
+  "data_basis": "KDP Reports·Gumroad·Pinterest·YouTube Studio 화면 실측(12/9 10:05~10:28 KST). 화면에 없는 항목은 클라우드 기존값 유지",
+  "exchange_rate_krw": 1450,
+  "title": "J STUDIO 업무 대시보드",
+  "updated_at": "2026-12-09T10:28:08+09:00"
+ },
+ "pinterest": {
+  "account": "@JSTUDIO1201",
+  "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends",
+  "clicks_24h": 0,
+  "engagement_24h": 0,
+  "impressions_24h": 8,
+  "note": "Pinterest 분석 개요(12/9 10:27 KST 읽기) · 지난 24시간(12.8~12.9) 노출 8·참여 0·아웃바운드 클릭 0·저장 0 · 지난 30일(11.8~12.8) 노출 532·참여 9·독자 1·아웃바운드 0·저장 0 · 총 핀 수는 프로필 로딩 실패로 표시 없음(기존값 유지)",
+  "outbound_clicks_24h": 0,
+  "pins": 48,
+  "saves_24h": 0
+ },
+ "schedule": {
+  "calendar": [
+   {
+    "date": "2026-12-07 (월) 20:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지 · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 56(19:00과 동일) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 42(12/6~12/7) · 7일 508(11/30~12/7) · 30일 508(11/7~12/7) · YouTube 구독자 0·조회 0·수익 $0 · 예약 6편 유지 · 고급 기능(3단계) 영상 인증 검토 중 유지"
+   },
+   {
+    "date": "2026-12-07 (월) 19:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지 · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 56(18:00과 동일) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 35(12/6~12/7) · 7일 501(11/30~12/7) · 30일 501(11/7~12/7) · YouTube 구독자 0·조회 0·수익 $0 · 예약 6편 유지 · 고급 기능(3단계) 영상 인증 검토 중"
+   },
+   {
+    "date": "2026-12-07 (월) 18:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지 · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 56(17:00과 동일) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 28(12/6~12/7) · 7일 494(11/30~12/7) · 30일 494(11/7~12/7) · YouTube 구독자 0·조회 0·수익 $0 · 3권 풀영상 12/25·쇼츠 12/26 예약"
+   },
+   {
+    "date": "2026-12-07 (월) 17:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지 · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 56(16:00과 동일) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 35(12/6~12/7) · 7일 494(11/30~12/7) · 30일 494(11/7~12/7) · YouTube 구독자 0·조회 0·수익 $0 · 2권 풀영상 12/18·쇼츠 12/19 예약"
+   },
+   {
+    "date": "2026-12-07 (월) 16:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지 · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 56(15:00과 동일) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 58(12/6~12/7) · 7일 480(11/30~12/7) · 30일 480(11/7~12/7) · YouTube 구독자 0·조회 0·수익 $0"
+   },
+   {
+    "date": "2026-12-07 (월) 15:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 56(14:00과 동일) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)"
+   },
+   {
+    "date": "2026-12-07 (월) 14:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 56(13:00 51 → +5) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)"
+   },
+   {
+    "date": "2026-12-07 (월) 13:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 51(12:00과 동일) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)"
+   },
+   {
+    "date": "2026-12-07 (월) 12:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 51(11:00 50) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)"
+   },
+   {
+    "date": "2026-12-07 (월) 11:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 50(10:00 48) · 상품 35개 전부 게시 · Pinterest 핀 43 · 24h 노출 71(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)"
+   },
+   {
+    "date": "2026-12-07 (월) 10:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 78(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)"
+   },
+   {
+    "date": "2026-12-07 (월) 09:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 125(12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7)"
+   },
+   {
+    "date": "2026-12-07 (월) 08:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 125(12/5~12/6) · 7일 473(11/29~12/6) · 30일 473(11/6~12/6)"
+   },
+   {
+    "date": "2026-12-07 (월) 07:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 125(12/5~12/6) · 7일 473(11/29~12/6) · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-07 (월) 06:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 125(12/5~12/6) · 7일 473(11/29~12/6) · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-07 (월) 05:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 125(12/5~12/6) · 7일 473(11/29~12/6) · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-07 (월) 04:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 125(12/5~12/6, 창 굴러감) · 7일 473(11/29~12/6) · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-07 (월) 02:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 164(12/5~12/6, 동일) · 7일 473(11/29~12/6) · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-07 (월) 01:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/7 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 164(12/5~12/6) · 7일 473(11/29~12/6) · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-07 (월) 00:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 12/6 마감 주문 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 157(12/5~12/6) · 7일 466(11/29~12/6) · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-06 (일) 23:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 157(동일) · 7일 466 · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-06 (일) 22:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 157(동일) · 7일 466 · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-06 (일) 21:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 157(동일) · 7일 466 · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-06 (일) 20:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 157(동일) · 7일 466 · 30일 295(11/4~12/4)"
+   },
+   {
+    "date": "2026-12-06 (일) 19:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지(신규 심사·승인 없음) · 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 157(+7) · 7일 466 · 30일(11/5~12/5) 348"
+   },
+   {
+    "date": "2026-12-06 (일) 18:00 확인",
+    "done": true,
+    "items": "KDP 8권 전부 Live 유지 · 동화책 2·3권 예약판매 → 정식 판매 개시(Buy now) · 판매 0 · Gumroad 조회 48(변동 없음) · Pinterest 핀 38 · 24h 노출 150(+50) · 7일 459"
+   },
+   {
+    "date": "2026-12-06 (일) 17:00 확인",
+    "done": true,
+    "items": "Forest Vol.1 구매 버튼 개시($9.99·In Stock) → Pinterest 아마존 핀 게시(Cozy Forest 보드 6핀·총 36핀, pin/678917712626194229) · Cozy Rooms Vol.2 Live(ASIN B0HV1FL9RK) · Vol.3 구매 버튼 개시"
+   },
+   {
+    "date": "2026-12-06 (일) 12:25 확인",
+    "done": true,
+    "items": "Cozy Rooms Vol.2 페이퍼백 표지 수정(책등 글자 제거·하단 문구 0.21in) → Previewer 통과 → 재제출 In review ($9.99)"
+   },
+   {
+    "date": "2026-12-06 (일) 12:00 확인",
+    "done": true,
+    "items": "동화책 2·3권 · Cozy Rooms Vol.3 KDP Live · Cozy Rooms Vol.2 심사 반려→Draft(표지 책등 글자 수정 필요)"
+   },
+   {
+    "date": "2026-12-06 (일) 11:00 확인",
+    "done": true,
+    "items": "Cozy Forest & Animal Friends Vol.1 페이퍼백 KDP Live · 아마존 페이지 개시 (ASIN B0HTZX1KC7 · $9.99 · 92p) · 구매 버튼 개시 대기"
+   },
+   {
+    "date": "2026-12-06 (일) 09:30",
+    "done": true,
+    "items": "Dino Valley Adventure 1~3권(135장) + 번들·무료샘플 Gumroad 5종 공개 · Pinterest 5핀(새 보드) · 총 35핀"
+   },
+   {
+    "date": "2026-12-06 (일) 04:00 확인",
+    "done": true,
+    "items": "Cozy Rooms Vol. 1 페이퍼백 KDP Live · 아마존 판매 개시 (ASIN B0HTZLC1Y1 · $9.99)"
+   },
+   {
+    "date": "2026-12-05 (토)",
+    "done": true,
+    "items": "아기 동물·탈것 1~3권 + 번들·무료샘플 Gumroad 5종 공개 · Pinterest 5핀(새 보드) · 총 29핀"
+   },
+   {
+    "date": "2026-12-04 (금)",
+    "done": true,
+    "items": "빵집·디저트가게 1~3권 + 번들·무료샘플 Gumroad 5종 공개 · Pinterest 5핀(새 보드) · 총 24핀"
+   },
+   {
+    "date": "2026-12-01 (화)",
+    "done": true,
+    "items": "동화책 1·4권 KDP 등록 → In review"
+   },
+   {
+    "date": "2026-12-03 (목)",
+    "done": true,
+    "items": "Pinterest 핀 3개 추가 게시(아마존 동화책 2 + Cats&Dogs Vol.3) · 총 19핀"
+   },
+   {
+    "date": "2026-12-03 (목)",
+    "done": true,
+    "items": "동화책 1·4권 KDP Live · 아마존 판매 개시"
+   },
+   {
+    "date": "2026-12-06 (일) 09:05",
+    "done": true,
+    "items": "Cozy Rooms Vol.3 · 포근한 숲속 Vol.1 페이퍼백 KDP 등록 → In review"
+   },
+   {
+    "date": "2026-12-06 (일) 09:20",
+    "done": true,
+    "items": "동화책 2·3권 KDP 등록"
+   },
+   {
+    "date": "2026-12-13 (일)",
+    "items": "동화책 5·6권 등록 · 컬러링북 포근한 숲속 Vol.2·3 등록"
+   },
+   {
+    "date": "2026-12-20 (일)",
+    "items": "동화책 7·8권 등록"
+   },
+   {
+    "date": "2026-12-27 (일)",
+    "items": "동화책 9·10권 등록 (1~10권 완결)"
+   },
+   {
+    "date": "2027-01-31 (일)",
+    "items": "동화책 19·20권 등록 (20권 전체 완료)"
+   }
+  ],
+  "today": [
+   {
+    "detail": "KDP 0건·0p·로열티 잠금 · Gumroad views 62·유료 0·무료 2·상품 44(게시 43) · Pinterest 24h 노출 8·클릭 0 · YouTube 구독자 0, 28일 조회 Stories 3·로켓 317·주방살림 1,229",
+    "time": "10:28",
+    "title": "10시 점검 — 4사이트 실측, 유료 판매 변동 없음"
+   },
+   {
+    "detail": "KDP Orders 0·Pages 0·로열티 표시 없음 · Gumroad $0·유료 0·무료 2·상품 40 전부 Published · Pinterest 24h 노출 13·클릭 0·저장 0·핀 48 · YouTube 구독자 3채널 0, Stories 28일 3/0.1h, 로켓 317/0.4h(골드박스 쇼츠 58 신규), 주방살림 1.2천/1.9h",
+    "time": "09:12",
+    "title": "09시 점검 — 네 사이트 실측, 유료 판매·구독자 변동 없음"
+   },
+   {
+    "detail": "KDP Orders 0·Pages 0·로열티 표시 없음 · Gumroad $0(무료 상품 1건)·유료 0·상품 Published · Pinterest 24h 노출 13·클릭 0·저장 0 · YouTube 구독자 3채널 0, Stories 28일 3/0.1h, 로켓 317/0.4h·노출 5, 주방살림 1,229/5.6h·노출 174",
+    "time": "08:16",
+    "title": "08시 점검 — 네 사이트 실측, 유료 판매·구독자 변동 없음"
+   },
+   {
+    "detail": "KDP 0 units·0 KENP·로열티 표시 없음 · Gumroad views 62·유료 0·무료 2·$0·상품 40 · Pinterest 24h 노출 13·클릭 0·핀 48 · YouTube Stories 28일 67/0.3h, 로켓 317/0.4h, 주방살림 1.2천/1.9h, 구독자 0",
+    "time": "07:23",
+    "title": "07시 점검 — 4사이트 읽기 완료(변동 없음)"
+   },
+   {
+    "detail": "KDP 0 units·0 KENP·$0(페이퍼백 3권 Live) · Gumroad 조회 62·유료 0·무료 2·$0·상품 40 · Pinterest 핀 48·24h 노출 13·클릭 0·저장 0 · YouTube 3채널은 Google 본인 인증 다이얼로그로 채널 전환 중단 → 기존값 유지",
+    "time": "06:13",
+    "title": "06시 점검 — 네 사이트 중 3곳 동일, YouTube는 본인 인증으로 못 읽음"
+   },
+   {
+    "detail": "KDP Orders 0·KENP 0·로열티 표시 없음 · Gumroad Views 62·유료 0·무료 다운로드 2·상품 40 전부 Published · Pinterest 24h 노출 13·클릭 0·저장 0 · YouTube 구독자 3채널 0, 로켓 28일 317·시청 0.4h, 주방살림 시청 1.9h·누적 1.1천, Stories 누적 3",
+    "time": "05:15",
+    "title": "05시 점검 — 네 사이트 실측, 유의미한 변동 없음"
+   },
+   {
+    "detail": "KDP 0/0·$0 · Gumroad 유료 0·무료 2·상품 40 · Pinterest 24h 노출 13·클릭 0·저장 0 · YouTube 구독자 3채널 0·미수익화 (Stories 3회·로켓 28일 317·주방 28일 1.1천)",
+    "time": "04:16",
+    "title": "04시 점검 — 판매·조회 변동 없음"
+   },
+   {
+    "detail": "KDP 0 units·0 KENP·로열티 미표시 · Gumroad 조회 62·유료 0·무료 2·상품 40 게시 · Pinterest 24h 노출 13·클릭 0·저장 0 · YouTube 로켓 누적 526(28일 317)·주방 누적 1,329·Stories 3회, 3채널 모두 구독자 0·미수익화",
+    "time": "03:13",
+    "title": "03시 점검 — 네 사이트 숫자 확인, YouTube 조회수 상승"
+   },
+   {
+    "detail": "KDP 0 units·0 KENP·로열티 미표시 · Gumroad 조회 62·유료 0·무료 2·상품 40 게시 · Pinterest 24h 노출 17·클릭 0·저장 0 · YouTube 3채널 구독자 0·미수익화(Stories 누적 3회, 로켓 누적 표시 불일치로 유지, 주방 시청 1.9h)",
+    "time": "02:10",
+    "title": "02시 점검 — 네 사이트 숫자 확인, 변동 없음"
+   },
+   {
+    "detail": "KDP 0 units·0 KENP·$0(로열티 미표시) · Gumroad 조회 62·유료 0·무료 2·상품 40 · Pinterest 24h 노출 17·클릭 0·저장 0 · YouTube Stories 28일 3회·로켓 '가전특가' 73회·주방살림 숫자 미표시",
+    "time": "01:10",
+    "title": "01시 점검 — 네 사이트 숫자 확인"
+   },
+   {
+    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 유료 0·수익 $0·상품 40 Published · Pinterest 24h 노출 17·클릭 0·저장 0 · YouTube 3채널 구독자 0·미수익화(Stories 공개 0, 로켓 3편, 주방 2편)",
+    "time": "00:13",
+    "title": "00시 점검 — 네 사이트 실측, 숫자 변동 없음"
+   },
+   {
+    "detail": "KDP 0/0 · Gumroad views 62·유료 0·무료 2·상품 40 전부 게시 · Pinterest 24h 노출 17·클릭 0(30일 532) · Stories 28일 표시 없음 · 로켓 28일 317·시청 0.4h · 주방살림 픽 28일은 '1.2천' 표기(1,188 유지)·시청 1.9h",
+    "time": "23:22",
+    "title": "23시 점검 — 유료 판매 0, 변화 없음"
+   },
+   {
+    "detail": "KDP 0/0 · Gumroad views 62·유료 0·무료 2 · Pinterest 24h 노출 17·클릭 0(30일 532) · Stories 28일 3 · 로켓 28일 317·시청 0.4h(가전특가 공개 전환) · 주방살림 28일은 '1.2천' 표기로 확정 못 함",
+    "time": "22:11",
+    "title": "22시 점검 — 유료 판매 0, 로켓 28일 317로 집계"
+   },
+   {
+    "detail": "KDP 0/0 · Gumroad views 62·유료 0·무료 2 · Pinterest 24h 노출 17·클릭 0(21시 조회는 노출 518로 나와 40분 전 17과 어긋나 기존 값 유지) · YouTube 3채널 구독자 0·미수익화",
+    "time": "21:11",
+    "title": "21시 점검 — 유료 판매 0, 변화 없음"
+   },
+   {
+    "detail": "KDP 0/0 · Gumroad views 62·유료 0·무료 2 · Pinterest 24h 노출 17·클릭 0 · Stories 28일 조회 3 · 주방살림 28일 1,188",
+    "time": "20:24",
+    "title": "20시 점검 — 유료 판매 0, 조회만 소폭"
+   },
+   {
+    "detail": "KDP 0/0 · Gumroad views 62·유료 0·무료 2 · Pinterest 24h 노출 17·클릭 2 · YouTube 구독 0·28일 조회 0 (로켓 48h 319·주방 48h 1,195)",
+    "time": "18:09",
+    "title": "18시 점검 — 네 사이트 숫자 갱신"
+   },
+   {
+    "detail": "KDP 주문 0·KENP 0 / Gumroad Views 62·유료 0·무료 2 / Pinterest 24시간 노출 45·클릭 0 / YouTube 로켓 누적 316·12/8 쇼츠 41회, 스토리 누적 3, 살림픽 누적 미확인",
+    "time": "16:22",
+    "title": "16시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 확인"
+   },
+   {
+    "detail": "KDP 주문 0·KENP 0·로열티 표시 안 됨 · Gumroad 이번 회차 읽기 실패(로그인 벽·브라우저 점유) · Pinterest 30일 노출 528·참여 9·클릭 0 · YouTube 주방살림 픽 구독자 109·28일 조회 4,934 / 오늘의 로켓특가 구독자 5·28일 조회 5,483·시청 110h / J STUDIO Stories 구독자 0·28일 조회 0",
+    "time": "15:13",
+    "title": "15시 점검 — 판매 0 유지 · YouTube 구독자 첫 집계"
+   },
+   {
+    "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드(Vol.1~3·번들·샘플) · 정산표 8행 추가 · KDP 대기열 2027-02-07·02-14 추가",
+    "time": "09:30",
+    "title": "컬러링북 새 시리즈 Fruit & Veggie Friends 1~3권 제작·출간 (1~3세)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 56(19:00과 동일)·상품 35개 · Pinterest 핀 43 · 24h 노출 42 · 7일 508 · 30일 508 · Stationery 5핀 누적 5 · YouTube 구독자 0·조회 0·$0 · 예약 6편 유지 · 고급 기능 영상 인증 검토 중 유지",
+    "time": "20:00",
+    "title": "20시 점검 — 판매 변동 없음(Gumroad 56 · 핀 24h 42/7일 508)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 56(18:00과 동일)·상품 35개 · Pinterest 핀 43 · 24h 노출 35 · 7일 501 · 30일 501 · Stationery 5핀 누적 4 · YouTube 구독자 0·조회 0·$0 · 예약 6편 유지 · 고급 기능 영상 인증 검토 중",
+    "time": "19:00",
+    "title": "19시 점검 — 판매 변동 없음(Gumroad 56 · 핀 24h 35/7일 501)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 56(17:00과 동일)·상품 35개 · Pinterest 핀 43 · 24h 노출 28(창 이동) · 7일 494 · 30일 494 · Stationery 5핀 각 3 유지 · YouTube 구독자 0·조회 0·$0 · 3권 12/25·12/26 예약 추가",
+    "time": "18:00",
+    "title": "18시 점검 — 판매 변동 없음(Gumroad 56 · 핀 24h 28/7일 494)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 56(16:00과 동일, Analytics 창 11/7~12/7로 이동·12/7 유입 0)·상품 35개 · Pinterest 핀 43 · 24h 노출 35(창 이동) · 7일 494 · 30일 494 · Stationery 5핀 각 3으로 증가 · YouTube 구독자 0·조회 0·$0 · 2권 12/18·12/19 예약 전환",
+    "time": "17:00",
+    "title": "17시 점검 — 판매 변동 없음(Gumroad 56 · 핀 24h 35/7일 494)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 56(15:00과 동일, 12/7 UTC 유입 0)·상품 35개 · Pinterest 핀 43 · 24h 노출 58(창 이동) · 7일 480 · 30일 480 · Stationery 5핀 첫 노출 각 1 · YouTube 구독자 0·조회 0·$0",
+    "time": "16:00",
+    "title": "16시 점검 — 판매 변동 없음(Gumroad 56 · 핀 24h 58/7일 480)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 56(14:00과 동일, 12/7 UTC 유입 0)·상품 35개 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473 · 30일 473 · 아웃바운드 0",
+    "time": "15:00",
+    "title": "15시 점검 — 판매 변동 없음(Gumroad 조회 56 · 핀 24h 64)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 56(13:00 51 → +5, 12/6 지연 집계)·상품 35개 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473 · 30일 473 · 아웃바운드 0",
+    "time": "14:00",
+    "title": "14시 점검 — 판매 변동 없음(Gumroad 조회 56 · 핀 24h 64)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 51(12:00과 동일)·상품 35개 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473 · 30일 473 · 아웃바운드 0",
+    "time": "13:00",
+    "title": "13시 점검 — 판매 변동 없음(Gumroad 조회 51 · 핀 24h 64)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 51(11:00 50 → +1)·상품 35개 · Pinterest 핀 43 · 24h 노출 64(12/6~12/7) · 7일 473 · 30일 473 · 아웃바운드 0",
+    "time": "12:00",
+    "title": "12시 점검 — 판매 변동 없음(Gumroad 조회 51 · 핀 24h 64)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 50(Stationery 5종 공개 후 +2)·상품 35개 · Pinterest 핀 43(신규 5) · 24h 노출 71(12/6~12/7) · 7일 473 · 30일 473 · 아웃바운드 0",
+    "time": "11:00",
+    "title": "11시 점검 — 판매 변동 없음(Gumroad 조회 48→50 · 핀 43)"
+   },
+   {
+    "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드 · KDP 대기열 2027-01-31·02-07 추가",
+    "time": "11:00",
+    "title": "컬러링북 새 시리즈 Cozy Stationery & Bookshop 1~3권 제작·출간 (8~13세)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 78(창 12/6~12/7) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7) · 아웃바운드 0",
+    "time": "10:00",
+    "title": "10시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 24h 78로 확정)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(동일) · Pinterest 핀 38 · 24h 노출 125(창 12/6~12/7, 값 동일) · 7일 473(11/30~12/7) · 30일 473(11/7~12/7) · 아웃바운드 0",
+    "time": "09:00",
+    "title": "09시 점검 — 판매 변동 없음(8권 Live 유지 · Pinterest 기간 창 이동)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(변동 없음) · Pinterest 핀 38 · 24h 노출 125(창 12/5~12/6, 07:00과 동일) · 7일 473(11/29~12/6) · 30일 473(창 11/6~12/6로 이동) · 아웃바운드 0",
+    "time": "08:00",
+    "title": "08시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 24h 125 그대로)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(변동 없음) · Pinterest 핀 38 · 24h 노출 125(창 12/5~12/6, 06:00과 동일) · 7일 473(11/29~12/6) · 아웃바운드 0",
+    "time": "07:00",
+    "title": "07시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 24h 125 그대로)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(변동 없음) · Pinterest 핀 38 · 24h 노출 125(창 12/5~12/6, 05:00과 동일) · 7일 473(11/29~12/6) · 아웃바운드 0",
+    "time": "06:00",
+    "title": "06시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 24h 125 그대로)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(변동 없음) · Pinterest 핀 38 · 24h 노출 125(창 12/5~12/6, 04:00과 동일) · 7일 473(11/29~12/6) · 아웃바운드 0",
+    "time": "05:00",
+    "title": "05시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 24h 125 그대로)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(변동 없음) · Pinterest 핀 38 · 24h 노출 125(창 12/5~12/6, 02:00 164 → -39) · 7일 473(11/29~12/6) · 아웃바운드 0",
+    "time": "04:00",
+    "title": "04시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 24h 125로 창 이동)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(변동 없음) · Pinterest 핀 38 · 24h 노출 164(창 12/5~12/6, 01:00과 동일) · 7일 473 · 아웃바운드 0",
+    "time": "02:00",
+    "title": "02시 점검 — 판매·노출 변동 없음(8권 Live 유지 · 핀 24h 164 그대로)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0 · Gumroad 조회 48(변동 없음) · Pinterest 핀 38 · 24h 노출 164(창 12/5~12/6, 00:00 대비 +7) · 7일 473(+7) · 아웃바운드 0",
+    "time": "01:00",
+    "title": "01시 점검 — 판매 변동 없음(8권 Live 유지 · 핀 노출 +7)"
+   },
+   {
+    "detail": "KDP 판매 0·KENP 0·$0(12/6 마감도 0) · Gumroad 조회 48(변동 없음) · Pinterest 핀 38 · 24h 노출 157(창 12/5~12/6, 동일) · 7일 466 · 아웃바운드 0",
+    "time": "00:00",
+    "title": "00시 점검 — 변동 없음(8권 Live 유지 · 12/6 마감 주문 0)"
+   }
+  ]
+ },
+ "settlement": {
+  "as_of": "2026-12-09 10:28 KST",
+  "exchange_rate": 1450,
+  "monthly": [
+   {
+    "detail": "KDP 페이퍼백 · KDP Kindle · Gumroad · Etsy",
+    "krw": 0,
+    "label": "2026년 12월",
+    "month": "2026-12",
+    "payout": "KDP 2027년 2월 28일경 · Gumroad 매주 수요일",
+    "status": "정산 대기",
+    "usd": 0.0
+   },
+   {
+    "detail": "KDP 페이퍼백 · Gumroad · Etsy",
+    "krw": 0,
+    "label": "2027년 1월",
+    "month": "2027-01",
+    "payout": "KDP 2027년 3월 31일경 · Gumroad 매주 수요일",
+    "status": "판매 전",
+    "usd": 0.0
+   },
+   {
+    "detail": "KDP 페이퍼백 · Gumroad · Etsy",
+    "krw": 0,
+    "label": "2027년 2월",
+    "month": "2027-02",
+    "payout": "KDP 2027년 4월 30일경 · Gumroad 매주 수요일",
+    "status": "판매 전",
+    "usd": 0.0
+   },
+   {
+    "detail": "KDP 페이퍼백 · Gumroad · Etsy",
+    "krw": 0,
+    "label": "2027년 3월",
+    "month": "2027-03",
+    "payout": "KDP 2027년 5월 31일경 · Gumroad 매주 수요일",
+    "status": "판매 전",
+    "usd": 0.0
+   }
+  ],
+  "platforms": [
+   {
+    "completed_krw": 0,
+    "completed_usd": 0.0,
+    "cycle": "월 마감 +60일 · 매달 말일경",
+    "cycle_detail": "판매가 보고된 달이 끝난 뒤 약 60일 뒤 지급 (예: 2026년 12월 판매 → 2027년 2월 말경)",
+    "fee_note": "로열티 60~70%에서 인쇄비·전송료 차감 · W-8BEN 한미 조세조약 10% 원천징수",
+    "format": "페이퍼백 POD · Kindle eBook",
+    "key": "kdp",
+    "min_payout": "$100 누적 시 (EFT는 금액 무관)",
+    "name": "Amazon KDP (페이퍼백 & Kindle eBook)",
+    "next_date": "2027-02-28",
+    "next_display": "2027년 2월 28일경",
+    "next_label": "2026년 12월 판매분",
+    "note": "판매 데이터 없음 · KDP 8권 Live(페이퍼백 4·동화 4) · 아직 첫 유료 판매 없음",
+    "pending_krw": 0,
+    "pending_usd": 0.0,
+    "scheduled_krw": 0,
+    "scheduled_usd": 0.0,
+    "short_name": "Amazon KDP",
+    "state": "정산 대기"
+   },
+   {
+    "completed_krw": 0,
+    "completed_usd": 0.0,
+    "cycle": "판매 7일 후 매주 수요일",
+    "cycle_detail": "판매 후 7일 보류했다가 매주 수요일에 지급",
+    "fee_note": "플랫폼 수수료 10%(결제 처리비 포함) 차감 · 원천징수 없음",
+    "format": "디지털 PDF",
+    "key": "gumroad",
+    "min_payout": "$100 누적 ($100 미만이면 다음 주기로 이월)",
+    "name": "Gumroad (디지털 PDF)",
+    "next_date": "",
+    "next_display": "",
+    "next_label": "",
+    "note": "유료 판매 0건 · 무료 샘플 2건 · $100 미달",
+    "pending_krw": 0,
+    "pending_usd": 0.0,
+    "scheduled_krw": 0,
+    "scheduled_usd": 0.0,
+    "short_name": "Gumroad",
+    "state": "정산 대기"
+   }
+  ],
+  "rate_label": "1 USD = 1,450원",
+  "rules": [
+   "Amazon KDP — 월 마감 후 약 60일 뒤 매달 말일경, $100 누적 시 지급. 2026년 12월 판매분은 2027년 2월 말경.",
+   "Gumroad — 판매 후 7일 보류, 매주 수요일 지급. $100(₩40,000) 미만이면 다음 주기로 이월.",
+   "Etsy — Payoneer 정산(매주 월요일)이지만 계정 미개설로 아직 정산 없음."
+  ],
+  "source": "전자책-출간-판매정산표.xlsx · 연도별_월별_정산현황 / 플랫폼별_정산규칙",
+  "status_rule": "정산 대기 = 판매 후 지급일 전이거나 최소 지급액 미달 · 입금 예정 = 지급일이 31일 안으로 다가옴 · 입금 완료 = 실제 입금 확인",
+  "summary": {
+   "completed_krw": 0,
+   "completed_usd": 0.0,
+   "next_payout_date": "2027-02-28",
+   "next_payout_display": "2027년 2월 28일경",
+   "next_payout_label": "2026년 12월 판매분",
+   "next_payout_platform": "Amazon KDP",
+   "note": "아직 유료 판매가 없어 정산 금액이 0원입니다. 첫 유료 판매가 생기면 자동으로 반영됩니다.",
+   "pending_krw": 0,
+   "pending_usd": 0.0,
+   "scheduled_krw": 0,
+   "scheduled_usd": 0.0
+  }
+ },
+ "storybooks": [
+  {
+   "concept": "숲속 친구들이 함께 만든 커다란 누빔 담요",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://www.amazon.com/dp/B0HTKLF26T",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-01",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "Live",
+   "status_label": "Live · 판매 중",
+   "title": "Pip and the Cozy Forest Blanket",
+   "title_id": "B0HTKLF26T",
+   "vol": 1
+  },
+  {
+   "concept": "담요 요새를 짓는 밤, 인형 친구들의 잘 자요",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://www.amazon.com/dp/B0HTKFL6Q8",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-06",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "Live",
+   "status_label": "Live · 판매 중",
+   "title": "Goodnight, Little Cozy Room",
+   "title_id": "B0HTKFL6Q8",
+   "vol": 2
+  },
+  {
+   "concept": "눈 내리는 아침, 작은 곰의 빵집과 나눔",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://www.amazon.com/dp/B0HTZTGZLR",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-06",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.38,
+   "sales": 0,
+   "status": "Live",
+   "status_label": "Live · 판매 중",
+   "title": "Pippin’s Snowy Morning Bakery",
+   "title_id": "B0HTZTGZLR",
+   "vol": 3
+  },
+  {
+   "concept": "가을 산책에서 만난 포근한 하루",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://www.amazon.com/dp/B0HTKDLFQ2",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-01",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.38,
+   "sales": 0,
+   "status": "Live",
+   "status_label": "Live · 판매 중",
+   "title": "Milo & Coco’s Cozy Day",
+   "title_id": "B0HTKDLFQ2",
+   "vol": 4
+  },
+  {
+   "concept": "달빛 길을 따라 바다로 들어간 아기 거북",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-13",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "The Little Sea Turtle’s Starlight Swim",
+   "title_id": "",
+   "vol": 5
+  },
+  {
+   "concept": "비 오는 날 길을 잃은 개구리가 찾은 버섯집",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-13",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "The Little Rainy-Day Mushroom House",
+   "title_id": "",
+   "vol": 6
+  },
+  {
+   "concept": "꿈나라 역으로 떠나는 마지막 구름 기차",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-20",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "The Starlight Cloud Train",
+   "title_id": "",
+   "vol": 7
+  },
+  {
+   "concept": "해바라기 정원에서 연 여름 소풍",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-20",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Sunny’s Little Garden Picnic",
+   "title_id": "",
+   "vol": 8
+  },
+  {
+   "concept": "눈사람에게 찾아온 가장 따뜻한 겨울밤",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-27",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "The Snowman’s Warm Red Scarf",
+   "title_id": "",
+   "vol": 9
+  },
+  {
+   "concept": "작은 날개로 처음 밤하늘을 나는 부엉이",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2026-12-27",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Ollie’s First Moonlit Flight",
+   "title_id": "",
+   "vol": 10
+  },
+  {
+   "concept": "도토리 우체국에 도착한 가을 편지들",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-03",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Maple and the Acorn Post Office",
+   "title_id": "",
+   "vol": 11
+  },
+  {
+   "concept": "저녁 강에 종이배를 띄우는 개구리",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-03",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Pebble’s Little Paper Boat",
+   "title_id": "",
+   "vol": 12
+  },
+  {
+   "concept": "언덕에 올라 별을 세는 아기 양",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-10",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Woolly’s Starry Hilltop",
+   "title_id": "",
+   "vol": 13
+  },
+  {
+   "concept": "비 오는 오후, 나뭇잎 책방의 손님들",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-10",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Bramble’s Cozy Leaf Bookshop",
+   "title_id": "",
+   "vol": 14
+  },
+  {
+   "concept": "극야의 하늘 조각을 담은 얼음 등불",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-17",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Nori’s Little Ice Lantern",
+   "title_id": "",
+   "vol": 15
+  },
+  {
+   "concept": "강이 굽어지는 자리에서 들려준 자장가",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-17",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Otto’s Pebble Lullaby",
+   "title_id": "",
+   "vol": 16
+  },
+  {
+   "concept": "안개 낀 저녁, 찻잔 여관의 작은 손님들",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-24",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Thimble’s Teacup Inn",
+   "title_id": "",
+   "vol": 17
+  },
+  {
+   "concept": "유칼립투스 나무 위 종이 등불 세 개",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-24",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Kip’s Paper-Lantern Treehouse",
+   "title_id": "",
+   "vol": 18
+  },
+  {
+   "concept": "사바나의 저녁, 하늘에 덮인 구름 이불",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-31",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Barnaby’s Cloud Blanket",
+   "title_id": "",
+   "vol": 19
+  },
+  {
+   "concept": "반딧불이가 밝혀 준 집으로 가는 길",
+   "format": "Kindle eBook · 16p",
+   "kenp": 0,
+   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "price_usd": 3.99,
+   "reg_date": "2027-01-31",
+   "royalty_pct": 70,
+   "royalty_per_copy_usd": 2.35,
+   "sales": 0,
+   "status": "등록 대기",
+   "status_label": "등록 대기",
+   "title": "Hazel’s Firefly Path",
+   "title_id": "",
+   "vol": 20
+  }
+ ],
+ "summary": {
+  "coloring_in_review": 0,
+  "coloring_live": 44,
+  "coloring_titles": 56,
+  "coloring_waiting": 12,
+  "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
+  "gumroad_free_downloads": 2,
+  "gumroad_paid_sales": 0,
+  "gumroad_revenue_usd": 0.0,
+  "gumroad_views": 62,
+  "kdp_royalty_usd": 0.0,
+  "kdp_units": 0,
+  "kenp_pages": 0,
+  "next_kdp_date": "2026-12-13 (일) 09:00 KST",
+  "next_kdp_items": "포근한 숲속 Vol. 2·3 (12/13) · Cats&Dogs Vol. 1·2 (12/20) · Cats&Dogs Vol.3·빵집 Vol.1 (12/27) · 빵집 Vol.2·3 (2027-01-03) · 아기 동물·탈것 Vol.1·2 (01-10) · Vol.3 (01-17) · Fruit & Veggie Friends Vol.1 (2027-02-07) · Vol.2·3 (02-14)",
+  "pinterest_clicks_24h": 0,
+  "pinterest_impressions_24h": 8,
+  "storybooks_in_review": 0,
+  "storybooks_live": 4,
+  "storybooks_total": 20,
+  "storybooks_waiting": 16
+ },
+ "youtube": {
+  "as_of": "2026-12-09 10:28 KST",
+  "brands": {
+   "count": 10,
+   "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
+   "next": "쿠팡 파트너스(AF4925773) 활동 채널 · 위 3개 채널이 먼저 운영 중",
+   "prefix": "EX BRAND",
+   "state": "10개 개설 완료"
+  },
+  "channels": [
+   {
+    "auth": {
+     "label": "3단계 고급 기능 완료",
+     "note": "12/7 16:03 넣은 영상 인증이 12/8 승인됐어요. 설명란의 아마존·유튜브 링크가 이제 클릭 링크로 열립니다.",
+     "state": "done",
+     "steps": [
+      {
+       "name": "1단계 표준",
+       "ok": true,
+       "state": "사용 설정됨"
+      },
+      {
+       "name": "2단계 중급",
+       "ok": true,
+       "state": "사용 설정됨"
+      },
+      {
+       "name": "3단계 고급",
+       "ok": true,
+       "state": "사용 설정됨"
+      }
+     ]
+    },
+    "channel_id": "UCD8cOj8ycX8Zgq2jxq75-Yw",
+    "emoji": "📚",
+    "handle": "@JStudioStories",
+    "key": "stories",
+    "kind": "story",
+    "metrics": {
+     "impressions_28d": 6,
+     "impressions_total": 6,
+     "monetization": {
+      "residence": "대한민국",
+      "shorts_views_required": 10000000,
+      "state": "미수익화",
+      "subscribers_required": 1000,
+      "watch_hours_required": 4000
+     },
+     "note": "J STUDIO Stories(12/9 10:10~10:21 KST, '내 채널 J STUDIO Stories' 대조 · 클릭 전환) · 구독자 0 · 28일 조회 3 · 시청 0.1h · 누적 조회·28일 예상 수익 카드 표시 없음(기존값 유지) · 미수익화 · 썸네일 노출 합계 행 화면 잘림(행별 3·0·3, 기존 6 유지) · 콘텐츠 4편 전부 예약",
+     "revenue_krw": 0,
+     "revenue_usd": 0.0,
+     "subscribers": 0,
+     "views_28d": 3,
+     "views_48h": 3,
+     "views_total": 3,
+     "watch_hours": 0.1
+    },
+    "name": "J STUDIO Stories",
+    "playlists": [
+     {
+      "desc": "풀영상 전체 모음 · 밤 연속 재생",
+      "name": "Cozy Bedtime Stories"
+     },
+     {
+      "desc": "세로 쇼츠 예고편 모음",
+      "name": "Story Previews"
+     }
+    ],
+    "residence": "대한민국",
+    "shorts": [
+     {
+      "date": "2026-12-12",
+      "likes": 0,
+      "note": "12/9 03:00~03:09 KST Shorts 목록 · 예약 공개 2026-12-12 · 조회수 0 · 평균 조회율 표시 없음",
+      "status": "예약됨",
+      "title": "The First Snowflake ❄️ | Pip and the Cozy Forest Blanket #Shorts #BedtimeStory",
+      "video_id": "",
+      "views": 0
+     },
+     {
+      "date": "2026-12-19",
+      "likes": 0,
+      "note": "12/9 03:00~03:09 KST Shorts 목록 · 예약 공개 2026-12-19 · 조회수 표시 없음 · 평균 조회율 0%",
+      "status": "예약됨",
+      "title": "The Blanket Fort 🧸 | Goodnight, Little Cozy Room #Shorts #BedtimeStory",
+      "video_id": "",
+      "views": 0
+     },
+     {
+      "avg_view_pct": 33.3,
+      "date": "2026-12-26",
+      "likes": 0,
+      "note": "12/9 03:00~03:09 KST Shorts 목록 · 예약 공개 2026-12-26 · 조회수 2 · 평균 조회율 33.3% · 좋아요 표시 없음",
+      "status": "예약됨",
+      "title": "Warm Cinnamon Buns 🥐 | Pippin's Snowy Morning Bakery #Shorts #BedtimeStory",
+      "video_id": "",
+      "views": 2
+     }
+    ],
+    "tagline": "동화책 낭독 · 풀영상과 세로 쇼츠",
+    "upload_cycle": "주 1회 · 금 09:30 풀영상 / 토 09:30 쇼츠",
+    "url": "https://www.youtube.com/@JStudioStories",
+    "videos": [
+     {
+      "book_status": "KDP Live",
+      "full": {
+       "date": "2026-12-11 09:30",
+       "note": "영어·한국어 자막 · 4:10",
+       "status": "예약",
+       "views": 0
+      },
+      "shorts": {
+       "date": "2026-12-12 09:30",
+       "note": "풀영상 관련 동영상 연결",
+       "status": "예약",
+       "views": 0
+      },
+      "title": "Pip and the Cozy Forest Blanket",
+      "vol": 1
+     },
+     {
+      "book_status": "KDP Live",
+      "full": {
+       "date": "2026-12-18 09:30",
+       "note": "영어·한국어 자막 · 썸네일 적용 · 4:01",
+       "status": "예약",
+       "views": 0
+      },
+      "shorts": {
+       "date": "2026-12-19 09:30",
+       "note": "풀영상 관련 동영상 연결",
+       "status": "예약",
+       "views": 0
+      },
+      "title": "Goodnight, Little Cozy Room",
+      "vol": 2
+     },
+     {
+      "book_status": "KDP Live",
+      "full": {
+       "date": "2026-12-25 09:30",
+       "note": "영어·한국어 자막 · 썸네일 적용 · 4:37",
+       "status": "예약",
+       "views": 1
+      },
+      "shorts": {
+       "date": "2026-12-26 09:30",
+       "note": "풀영상 관련 동영상 연결",
+       "status": "예약",
+       "views": 2
+      },
+      "title": "Pippin’s Snowy Morning Bakery",
+      "vol": 3
+     },
+     {
+      "book_status": "KDP Live · 4권 세트 완성",
+      "full": {
+       "date": "2027-01-01 09:30",
+       "note": "12/9 09:05 KST 콘텐츠 목록: 예약됨 2027. 1. 1. · 조회수 0",
+       "planned": true,
+       "status": "예약",
+       "views": 0
+      },
+      "shorts": {
+       "date": "2027-01-02 09:30",
+       "note": "12/9 09:05 KST 콘텐츠 목록 기준 예약 상태",
+       "planned": true,
+       "status": "예약",
+       "views": 0
+      },
+      "title": "Milo & Coco’s Cozy Day",
+      "vol": 4
+     }
+    ]
+   },
+   {
+    "auth": {
+     "label": "3단계 고급 기능 완료",
+     "note": "전화 인증(전화 인증)으로 2단계가 열렸고 3단계까지 승인됐어요. 설명란·고정댓글 링크가 클릭 링크로 열립니다.",
+     "state": "done",
+     "steps": [
+      {
+       "name": "1단계 표준",
+       "ok": true,
+       "state": "사용 설정됨"
+      },
+      {
+       "name": "2단계 중급",
+       "ok": true,
+       "state": "사용 설정됨"
+      },
+      {
+       "name": "3단계 고급",
+       "ok": true,
+       "state": "사용 설정됨"
+      }
+     ]
+    },
+    "channel_id": "UCiDBcdWabxEyrCQizjo58hQ",
+    "emoji": "🚀",
+    "handle": "@오늘의로켓특가",
+    "key": "rocket",
+    "kind": "shorts",
+    "metrics": {
+     "impressions_28d": 5,
+     "impressions_total": 168,
+     "monetization": {
+      "residence": "대한민국",
+      "shorts_views_required": 10000000,
+      "state": "미수익화",
+      "subscribers_required": 1000,
+      "watch_hours_required": 4000
+     },
+     "note": "오늘의 로켓특가(12/9 10:14~10:17 KST, '내 채널 오늘의 로켓특가' 대조 · 클릭 전환) · 구독자 0 · 28일 조회 317 · 시청 0.4h · 28일 노출 5·클릭률 20.0% · 누적 조회·예상 수익 카드 표시 없음(기존값 유지) · 미수익화 · Shorts 4편",
+     "revenue_krw": 0,
+     "revenue_usd": 0.0,
+     "subscribers": 0,
+     "views_28d": 317,
+     "views_48h": 308,
+     "views_total": 526,
+     "watch_hours": 0.4
+    },
+    "name": "오늘의 로켓특가",
+    "note": "누적 조회는 28일 값보다 작을 수 없어 28일 값으로 맞춤(전체 기간 화면 미표시).",
+    "residence": "대한민국",
+    "shorts": [
+     {
+      "date": "2026-12-09",
+      "note": "12/9 09:06 KST 콘텐츠 목록 · 조회수 58 · 평균 조회율·좋아요 표시 없음",
+      "status": "공개",
+      "subject": "화장지·물티슈·유연제·오트밀·밥용기 최대 52%",
+      "title": "12/9 골드박스 실속 5종",
+      "url": "",
+      "video_id": "",
+      "views": 58
+     },
+     {
+      "avg_view_pct": 67.0,
+      "date": "2026-12-08",
+      "likes": 1,
+      "note": "12/9 09:06 KST 콘텐츠 목록 조회수 100(기존 101 유지) · 평균 조회율·좋아요는 목록에 표시 없음(기존값 유지)",
+      "status": "공개",
+      "subject": "가전 특가 5종",
+      "title": "가전특가 5종 한 번에! 로켓특가 총정리",
+      "url": "",
+      "video_id": "",
+      "views": 101
+     },
+     {
+      "avg_view_pct": 22.3,
+      "date": "2026-12-08 07:55",
+      "likes": 0,
+      "note": "12/9 09:06 KST 콘텐츠 목록 조회수 78(기존 79 유지) · 평균 조회율·좋아요 목록 표시 없음(기존값 유지)",
+      "status": "공개",
+      "subject": "가그린 · 키친타월 · 리큐 · 핫팩 · 옷걸이",
+      "title": "12/8 생활용품 로켓특가 5종",
+      "url": "https://youtube.com/shorts/OeLsVUthEC8",
+      "video_id": "OeLsVUthEC8",
+      "views": 79
+     },
+     {
+      "avg_view_pct": 41.1,
+      "date": "2026-12-07 19:00",
+      "likes": 0,
+      "note": "12/9 09:06 KST 콘텐츠 목록 조회수 387(기존 392 유지) · 평균 조회율·좋아요 목록 표시 없음(기존값 유지)",
+      "status": "공개",
+      "subject": "만 원대 조리도구 ~ 61% 할인 프라이팬",
+      "title": "12/7 주방특가 5종",
+      "url": "https://youtube.com/shorts/WAC4kCMW6mg",
+      "video_id": "WAC4kCMW6mg",
+      "views": 392
+     }
+    ],
+    "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
+    "upload_cycle": "매일 07:20 · 당일 로켓특가 5종 쇼츠",
+    "url": "https://www.youtube.com/@오늘의로켓특가"
+   },
+   {
+    "auth": {
+     "label": "전화 인증 보류",
+     "note": "전화번호 1개당 연 2계정 한도를 J STUDIO Stories·오늘의 로켓특가가 이미 써서 인증이 막혔어요. 다른 번호가 있으면 열 수 있습니다.",
+     "state": "hold",
+     "steps": [
+      {
+       "name": "1단계 표준",
+       "ok": true,
+       "state": "사용 설정됨"
+      },
+      {
+       "name": "2단계 중급",
+       "ok": false,
+       "state": "요건 충족 · 인증 필요"
+      },
+      {
+       "name": "3단계 고급",
+       "ok": false,
+       "state": "요건 충족 · 인증 필요"
+      }
+     ]
+    },
+    "channel_id": "UC-WTS7uPqr3Rt74XSDssXyQ",
+    "emoji": "🍳",
+    "handle": "@주방살림픽",
+    "key": "kitchen",
+    "kind": "shorts",
+    "metrics": {
+     "impressions_28d": 174,
+     "impressions_total": 137,
+     "monetization": {
+      "residence": "대한민국",
+      "shorts_views_required": 10000000,
+      "state": "미수익화",
+      "subscribers_required": 1000,
+      "watch_hours_required": 4000
+     },
+     "note": "주방살림 픽(12/9 10:05~10:17 KST, '내 채널 주방살림 픽' 대조 · 클릭 전환) · 구독자 0 · 28일 조회 '1.2천'(기존 1,229 유지) · 시청 1.9h · 누적 조회·노출·예상 수익 카드 표시 없음(기존값 유지) · 미수익화 · Shorts 2편(밀폐용기 1.2천·조회율 43.2%·좋아요 2, 도시락통 159)",
+     "revenue_krw": 0,
+     "revenue_usd": 0.0,
+     "subscribers": 0,
+     "views_28d": 1229,
+     "views_48h": 1183,
+     "views_total": 1329,
+     "watch_hours": 1.9
+    },
+    "name": "주방살림 픽",
+    "note": "2026-12-08 16:52 YouTube Studio 화면 실측(채널 전환으로 진입): 전체 기간 조회수 1.3K · 시청 11.1시간 · 48시간 조회 1,183 · 28일 조회 0 · 구독자 0. 28일 카드와 그래프는 아직 집계 전이라 비어 있다.",
+    "residence": "대한민국",
+    "shorts": [
+     {
+      "avg_view_pct": 43.2,
+      "date": "2026-12-07 19:00",
+      "likes": 2,
+      "note": "12/9 05:14 KST 콘텐츠 목록: 조회수 1,153(인사이트 1.1천) · 평균 조회율 43.2% · 좋아요 2 · 기존 1,170 유지",
+      "status": "공개",
+      "subject": "유리 · 트라이탄 · 스텐 · 김치통 · 냉동밥",
+      "title": "자취·주부 밀폐용기 추천 5종",
+      "url": "https://youtube.com/shorts/WvKZWFHnxOo",
+      "video_id": "WvKZWFHnxOo",
+      "views": 1170
+     },
+     {
+      "date": "2026-12-07 18:00",
+      "note": "12/9 05:14 KST 콘텐츠 목록: 조회수 159(지난 28일 121) · 평균 조회율·좋아요 표시 없음",
+      "status": "공개",
+      "subject": "용량 · 보온력 · 전자레인지 비교",
+      "title": "직장인 도시락통 4종",
+      "url": "https://youtube.com/shorts/BSvRqaP0PGw",
+      "video_id": "BSvRqaP0PGw",
+      "views": 159
+     }
+    ],
+    "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
+    "upload_cycle": "매일 18:30 · 주방 꿀템 4~5종 쇼츠",
+    "url": "https://www.youtube.com/@주방살림픽"
+   }
+  ],
+  "note": "YouTube Studio 화면 실측(채널 전환 클릭 진입, 12/9 08시 회차). 주방살림 픽 전환 중 Google 본인 인증 다이얼로그가 1회 떠 인증 없이 종료했고, '내 채널' 표시로 채널 일치를 확인한 뒤 값을 읽었다.",
+  "residence_note": "수익 창출 거주 국가를 세 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST)",
+  "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
+ }
+}
