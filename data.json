@@ -757,7 +757,7 @@
     },
     "name": "전체",
     "note": "쿠팡 파트너스 리포트의 전체 합계입니다. 12월·최근 30일 모두 클릭 0 · 구매 0.",
-    "sub": "유튜브 2 + 인스타 1 합계"
+    "sub": "두 채널 합계"
    },
    {
     "channel_id": "UCiDBcdWabxEyrCQizjo58hQ",
@@ -774,14 +774,6 @@
     "key": "kitchen",
     "name": "주방살림 픽",
     "note": "채널별 구분 집계(subId)가 없어 따로 나온 수치가 없습니다. 전체 합계가 0이라 이 채널도 0입니다."
-   },
-   {
-    "key": "insta",
-    "emoji": "📱",
-    "name": "인스타 자취살림 픽",
-    "handle": "@jachwi.pick.official",
-    "url": "https://www.instagram.com/jachwi.pick.official/",
-    "note": "쿠팡 파트너스 활동 채널로 등록한 인스타그램입니다. 프로필 링크(litt.ly)로 상품을 모아 두고, 릴스 캡션과 고정 댓글로 프로필 링크를 안내합니다. 파트너스 리포트에는 아직 채널별(subId) 집계가 없습니다."
    }
   ],
   "currency": "KRW",
@@ -794,7 +786,7 @@
    "orders": 0,
    "range": "2026-12-01~2026-12-08"
   },
-  "note": "채널별(subId) 구분 집계가 없어 채널 수치를 나눠 보여줄 수 없습니다. 지금은 전체 합계만 0이고, 운영 채널은 유튜브 2개(오늘의 로켓특가·주방살림 픽)와 인스타그램 1개(@jachwi.pick.official)입니다.",
+  "note": "채널별(subId) 구분 집계가 없어 두 채널 수치를 나눠 보여줄 수 없습니다. 지금은 전체 합계만 0입니다.",
   "partner_id": "AF4925773",
   "periods": [
    {
@@ -844,7 +836,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "유료 판매 0 · 무료 샘플 $0 다운로드 누적 2회 · 신규 Cozy Winter Cabin 4개 Published(Vol.1~3·번들, 12/10 11:10) · 무료 샘플은 상품 10개/일 한도로 20:03 KST 이후 공개",
+  "note": "Gumroad Analytics(12/10 11:0x KST, 2026.11.9~12.9 UTC) · Views 67 · Sales 1건은 $0 무료(FREE Cozy Rooms Sample Pack) → 유료 0 · Downloads 2 · Total $0 · 1~3세 5권 번들 $12.99 Published 확인 · 상품 60개",
   "paid_sales": 0,
   "products": [
    {
@@ -1560,14 +1552,14 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/10 10:00 KST, This month · December) · Processed orders 0 · KENP Pages 0 · 'You have no sales to report.' · Estimated royalties 는 설정 필요('choose your settings')로 금액 미표시 → 기존값 유지",
+  "reports_note": "KDP Reports(12/10 11:0x KST) · December 이번 달 · Processed orders 0 'You have no sales to report' · KENP 0 Pages · Estimated royalties 미표시(설정 필요) → 기존값 유지",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3) 2026-12-09 제작·EPUB 검증 통과, KDP 순번 21~25",
   "units": 0
  },
  "meta": {
   "as_of": "2026-12-10 11:20 KST",
-  "data_basis": "Firebase jstudio.json(12/10 09:00 점검본 기반) + Cozy Winter Cabin 5종 검로드 게시 결과 (12/10 11:20 KST) · Instagram @jachwi.pick.official 프로필·게시물 인사이트 실측(12/10 11:10 KST)",
+  "data_basis": "GitHub 11:20 기준본(Cozy Winter Cabin Vol.1~3·번들 4종 반영) + 11:0x KST 화면 실측 숫자. KDP Reports(This month, December)·Gumroad Analytics(2026.11.9~12.9)·Pinterest 분석(24시간 카드 못 읽음 → 기존값 유지)·YouTube Studio 3채널('내 채널' 이름+콘텐츠 제목 대조). 화면에 미표시된 항목은 키를 빼서 기존값 유지.",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
   "updated_at": "2026-12-10T11:20:00+09:00"
@@ -1578,7 +1570,7 @@
   "clicks_24h": 0,
   "engagement_24h": 8,
   "impressions_24h": 26,
-  "note": "핀 62개(시리즈별 4~5핀 · 동화책 아마존 핀 2) · 12/10 새 보드 `Cozy Winter Cabin · Coloring` 4핀 게시(Vol.1~3·번들, 무료 샘플 핀은 상품 공개 후) · 24h·7일 노출은 다음 정기 점검에서 집계",
+  "note": "핀 62개(12/10 11:20 기준 유지) · 12/10 새 보드 `Cozy Winter Cabin · Coloring` 게시 · 24시간 카드 못 읽음(기존값 유지) · 30일(11.9~12.9) 노출 558·참여 9·아웃바운드 클릭 0·저장 0·총 독자 1 · 7일 카드 '–'(데이터 불충분)",
   "outbound_clicks_24h": 0,
   "pins": 62,
   "saves_24h": 0
@@ -1799,6 +1791,11 @@
   ],
   "today": [
    {
+    "time": "11:20",
+    "title": "11시 점검 — 4사이트 읽음, 큰 변동 없음",
+    "detail": "KDP 0/0/로열티 미표시 · Gumroad 67/유료0/무료2/$0 · Pinterest 30일 558·참여9·24h 못읽음 · YouTube 구독0, 누적 3/660/1,323 · 로켓 12/10 쇼츠 107회·주방 설거지 473회"
+   },
+   {
     "time": "09:30",
     "title": "컬러링북 새 시리즈 Cozy Winter Cabin 1~3권 제작·출간 (8~13세)",
     "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드(Vol.1~3·번들·샘플) · 정산표 8행 추가 · KDP 대기열 2027-02-28·03-07 추가"
@@ -1992,21 +1989,11 @@
     "detail": "KDP 주문 0·KENP 0·로열티 표시 안 됨 · Gumroad 이번 회차 읽기 실패(로그인 벽·브라우저 점유) · Pinterest 30일 노출 528·참여 9·클릭 0 · YouTube 주방살림 픽 구독자 109·28일 조회 4,934 / 오늘의 로켓특가 구독자 5·28일 조회 5,483·시청 110h / J STUDIO Stories 구독자 0·28일 조회 0",
     "time": "15:13",
     "title": "15시 점검 — 판매 0 유지 · YouTube 구독자 첫 집계"
-   },
-   {
-    "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드(Vol.1~3·번들·샘플) · 정산표 8행 추가 · KDP 대기열 2027-02-07·02-14 추가",
-    "time": "09:30",
-    "title": "컬러링북 새 시리즈 Fruit & Veggie Friends 1~3권 제작·출간 (1~3세)"
-   },
-   {
-    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 56(19:00과 동일)·상품 35개 · Pinterest 핀 43 · 24h 노출 42 · 7일 508 · 30일 508 · Stationery 5핀 누적 5 · YouTube 구독자 0·조회 0·$0 · 예약 6편 유지 · 고급 기능 영상 인증 검토 중 유지",
-    "time": "20:00",
-    "title": "20시 점검 — 판매 변동 없음(Gumroad 56 · 핀 24h 42/7일 508)"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-10 10:00 KST",
+  "as_of": "2026-12-10 11:20 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2552,7 +2539,7 @@
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-10 10:00 KST",
+  "as_of": "2026-12-10 11:20 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -2825,7 +2812,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/10 10:20 KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 누적 조회 660 · 28일 조회 660 · 시청 0.7h · 28일 노출 15 · 28일 예상 수익 '—' → 키 제외 · 12/10 골드박스 겨울 케어 5종 대시보드 실적 104회",
+     "note": "오늘의 로켓특가(12/10 11:0x KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 누적 조회 660 · 28일 조회 660(11.11~12.8) · 시청 0.7h · 28일 노출 15 · 12/10 골드박스 겨울 케어 5종 107회",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -2854,13 +2841,13 @@
       "avg_view_pct": 67.0,
       "date": "2026-12-08",
       "likes": 1,
-      "note": "12/10 08:08 KST 콘텐츠 목록 162회",
+      "note": "12/10 11:0x KST 콘텐츠 목록 166회",
       "status": "공개",
       "subject": "가전 특가 5종",
       "title": "가전특가 5종 한 번에! 로켓특가 총정리",
       "url": "https://youtube.com/shorts/OqYqo7TOjVc",
       "video_id": "OqYqo7TOjVc",
-      "views": 162
+      "views": 166
      },
      {
       "avg_view_pct": 22.3,
@@ -2889,12 +2876,13 @@
      {
       "date": "2026-12-10",
       "likes": 0,
-      "note": "12/10 10:20 KST 대시보드 실적 104회 (콘텐츠 목록 80회 → 대시보드 104회) · 평균 조회율·좋아요 데이터 불충분",
+      "note": "12/10 11:0x KST 대시보드 실적 107회(콘텐츠 목록 87회) · 평균 조회율 83.5% · 좋아요 0",
       "status": "공개",
       "subject": "가습기·다우니·장갑·핸드솝·앰플 최대 69%",
       "title": "12/10 골드박스 겨울 케어 5종",
       "video_id": "",
-      "views": 104
+      "views": 107,
+      "avg_view_pct": 83.5
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -2939,7 +2927,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/10 10:24 KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 누적 조회 1,323 · 28일 조회 1,320·시청 시간 10.1h 는 기존 기록(28일 1,323·2.1h)과 어긋나 오독 위험 → 기존값 유지 · 28일 노출 '데이터 불충분' → 키 제외 · 28일 예상 수익 '—' → 키 제외",
+     "note": "주방살림 픽(12/10 11:0x KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 누적 1,323 · 28일 조회 약 1.3천(축약, 기존 1,323 유지) · 시청 2.1h · 28일 노출 167 · 설거지·싱크대 쇼츠 473회",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -2976,16 +2964,16 @@
       "avg_view_pct": 4.6
      },
      {
-      "avg_view_pct": 39.0,
+      "avg_view_pct": 38.0,
       "date": "2026-12-09",
       "likes": 0,
-      "note": "12/9 공개 · 콘텐츠 탭 351회 → 대시보드 실시간 443회 · 평균 조회율 39%",
+      "note": "12/10 11:0x KST 인사이트 최근 실적 473회 · 콘텐츠 목록 440회 · 평균 조회율 38% · 좋아요 0",
       "status": "공개",
       "subject": "설거지·싱크대 살림 꿀템 5종",
       "title": "설거지·싱크대 살림 꿀템 5종 총정리 | 3.6만원 세팅",
       "url": "",
       "video_id": "",
-      "views": 443
+      "views": 473
      },
      {
       "date": "2026-12-10",
@@ -3036,56 +3024,5 @@
   "note": "12/10 08:15 KST 회차: 3채널 '내 채널' 이름과 콘텐츠 제목 대조로 채널 확인. 로켓특가·주방살림 픽 누적 조회가 기존값과 일치(660·1,323)해 오독 없음. 쇼츠 조회수는 기존값보다 큰 경우만 갱신.",
   "residence_note": "수익 창출 거주 국가를 네 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST · 제이 : 로그 12/9 확인)",
   "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
- },
- "instagram": {
-  "as_of": "2026-12-10 11:10 KST",
-  "handle": "jachwi.pick.official",
-  "name": "자취살림 픽 | 가성비 쿠팡 꿀템",
-  "url": "https://www.instagram.com/jachwi.pick.official/",
-  "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
-  "bio": [
-   "🚀 삶의 질 올려주는 자취 & 살림 꿀템",
-   "📦 아침 로켓특가 & 저녁 살림 꿀템",
-   "👇 영상 속 상품은 아래 링크에서 한눈에!"
-  ],
-  "followers": 0,
-  "following": 0,
-  "posts": 1,
-  "reels_count": 1,
-  "links": [
-   {
-    "label": "오늘의 로켓특가 모음",
-    "short": "litt.ly/rocketdeal",
-    "url": "https://litt.ly/rocketdeal",
-    "state": "연결됨",
-    "note": "12/10 골드박스 겨울 케어 5종까지 최신 반영 확인"
-   },
-   {
-    "label": "주방살림 픽 모음",
-    "short": "litt.ly/kitchenpick",
-    "url": "https://litt.ly/kitchenpick",
-    "state": "연결됨",
-    "note": "12/9 설거지·싱크대 살림 5종까지 반영 확인"
-   }
-  ],
-  "reels": [
-   {
-    "title": "겨울 자취방 필수템, 오늘만 최대 69% 특가 ❄️",
-    "shortcode": "DgwBh3xspXG",
-    "url": "https://www.instagram.com/reels/DgwBh3xspXG/",
-    "date": "2026-12-10 10:56",
-    "views": null,
-    "likes": 0,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "caption": "겨울 자취방 필수템, 오늘만 최대 69% 특가 ❄️ · 5종(홈플래닛 초음파 가습기 4L 56%↓ 21,780원 · 다우니 퍼퓸 쥬얼 향기부스터 2개 33%↓ 22,900원 · 코멧 니트릴장갑 200매 69%↓ 11,490원 · 아이깨끗해 항균 폼 핸드솝 3개 60%↓ 11,880원 · 웰라쥬 히알루로닉 블루 앰플 100ml 47%↓ 14,830원) · 프로필 링크 안내 + 쿠팡 파트너스 문구 + 해시태그 12개",
-    "hashtags": 12,
-    "pinned_comment": "👉 오늘 특가 5종 링크는 프로필(@jachwi.pick.official) 링크에서 바로 확인하실 수 있어요! 🔗",
-    "note": "첫 릴스 · 첫 댓글 작성 후 상단 고정 완료 · 조회수는 인사이트에서 아직 '--'(집계 전)"
-   }
-  ],
-  "note": "게시물 1편(첫 릴스) · 팔로워 0명에서 시작. 프로필 링크 2개 정상 연결. 조회·도달은 게시 직후라 인사이트가 아직 '--' 로, 다음 점검에서 숫자가 잡히면 채운다.",
-  "source": "instagram.com/jachwi.pick.official 프로필 · 게시물 인사이트 · litt.ly 링크 2건 실제 접속 확인 (2026-12-10 11:10 KST)"
  }
 }
