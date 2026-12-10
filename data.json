@@ -2809,10 +2809,11 @@
      {
       "date": "2026-12-12",
       "likes": 0,
-      "note": "12/10 08:08 KST 콘텐츠 목록(풀영상 12/11 예약) · 조회수 0 · Shorts 공개일 미표시(기존값 유지)",
+      "note": "12/11 Nora 음성 재제작본 교체 · 22.6초 · 풀영상 12/11 09:30 예약",
       "status": "예약됨",
       "title": "The First Snowflake ❄️ | Pip and the Cozy Forest Blanket #Shorts #BedtimeStory",
-      "video_id": "",
+      "url": "https://youtube.com/shorts/kQpEdJ1JiEU",
+      "video_id": "kQpEdJ1JiEU",
       "views": 0
      },
      {
@@ -2851,8 +2852,10 @@
       "book_status": "KDP Live",
       "full": {
        "date": "2026-12-11 09:30",
-       "note": "영어·한국어 자막 · 4:10",
+       "note": "Nora 내레이션 + 배역별 목소리(아이 3·노인 1) · 영어·한국어 자막 · 3:42",
        "status": "예약",
+       "url": "https://youtu.be/p2mLOHJYeO4",
+       "video_id": "p2mLOHJYeO4",
        "views": 0
       },
       "shorts": {
