@@ -621,7 +621,7 @@ function ytVidRows(ch){
     rows += '<div class="row">' + (v.vol ? '<div class="vol">Vol.' + esc(v.vol) + '</div>' : '') + '<div class="body">';
     rows += '<div class="title">' + esc(v.title) + '</div>';
     if (v.book_status) rows += '<div class="concept">' + esc(v.book_status) + '</div>';
-    [['full','풀영상'], ['shorts','쇼츠']].forEach(function(pair){
+    [['full', ch.kind === 'story' ? '풀영상' : '영상'], ['shorts','쇼츠']].forEach(function(pair){
       var p = v[pair[0]];
       if (!p || !p.status) return;
       rows += '<div class="yt-row"><span class="yt-k">' + pair[1] + '</span>' + ytBadge(p.status);
