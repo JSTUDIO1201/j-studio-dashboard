@@ -193,6 +193,26 @@ main{padding:14px 14px 10px}
 .yt-vid .vstat{font-size:11px;color:var(--muted);margin-top:6px;font-variant-numeric:tabular-nums}
 .yt-vid .vstat b{color:var(--ink);font-weight:800;font-size:12.5px}
 .yt-vid .vlink{display:inline-block;margin-top:5px;font-size:10.5px;color:var(--blue);font-weight:700;text-decoration:none}
+/* 인스타그램 탭 (계정 · 프로필 링크 · 릴스) */
+.ig-hero{display:flex;align-items:center;gap:12px}
+.ig-ava{width:46px;height:46px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:21px;line-height:1;background:linear-gradient(135deg,#F9CE34 0%,#EE2A7B 55%,#6228D7 100%);box-shadow:0 8px 18px -10px rgba(238,42,123,.85)}
+.ig-hero-t{min-width:0}
+.ig-hero-t b{display:block;font-size:14px;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ig-hero-t span{display:block;font-size:11.5px;color:var(--blue);font-weight:700;margin-top:1px}
+.ig-hero-t em{display:block;font-style:normal;font-size:10.5px;color:var(--muted);margin-top:3px}
+.ig-bio{font-size:11.5px;color:#40505F;line-height:1.6;margin-top:11px;padding-top:11px;border-top:1px solid var(--line)}
+.ig-link{display:flex;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.ig-link:first-child{padding-top:0}
+.ig-link:last-child{border-bottom:0;padding-bottom:0}
+.ig-link .nm{flex:1;min-width:0}
+.ig-link .nm b{display:block;font-size:12.5px;font-weight:700;letter-spacing:-.2px}
+.ig-link .nm i{display:block;font-style:normal;font-size:10.5px;color:var(--blue);font-weight:700;margin-top:2px}
+.ig-link .nm u{display:block;text-decoration:none;font-size:10px;color:var(--muted);margin-top:2px;line-height:1.4}
+.ig-link .ar{font-size:14px;color:#B4C0CD;flex:none}
+.ig-q{margin-top:8px;padding:9px 11px;border-radius:12px;background:#F7F9FC;border-left:3px solid #EE2A7B;font-size:11px;color:#40505F;line-height:1.5}
+.ig-q b{display:block;font-size:9.5px;color:#B4267C;font-weight:800;letter-spacing:.3px;margin-bottom:3px}
+.ig-sum .chips{margin:10px 0 2px}
+.ig-cp .out{font-size:10px;color:#B4C0CD}
 nav{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:430px;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-top:1px solid rgba(16,24,40,.07);display:flex;padding-bottom:env(safe-area-inset-bottom)}
 nav button{flex:1 1 0;min-width:0;border:0;background:none;padding:9px 0 8px;color:#8A96A3;font-size:9.5px;font-weight:700;font-family:inherit;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative;letter-spacing:-.2px;white-space:nowrap}
 nav button.on{color:var(--navy)}
@@ -227,6 +247,7 @@ nav button .n{font-size:9px;color:var(--muted);font-weight:700}
   <button data-tab="coloring"><span class="ic">◐</span><span>컬러링북</span></button>
   <button data-tab="plan"><span class="ic">◷</span><span>일정</span></button>
   <button data-tab="youtube"><span class="ic">▶</span><span>유튜브</span></button>
+  <button data-tab="insta"><span class="ic">◙</span><span>인스타</span></button>
   <button data-tab="settle"><span class="ic">₩</span><span>정산</span></button>
 </nav>
 <script>
@@ -803,6 +824,92 @@ function viewYoutube(d){
   return html;
 }
 
+/* ── 인스타그램 (data.instagram 단일 소스 · 요약 탭 카드와 인스타 탭이 같은 값) ── */
+function igData(d){ return (d && d.instagram) || null; }
+function igWhen(v){
+  var m = String(v || '').match(/(\d{4})-(\d{2})-(\d{2})(?:[^\d]*(\d{1,2}):(\d{2}))?/);
+  if (!m) return esc(v || '');
+  var s = Number(m[2]) + '/' + Number(m[3]);
+  if (m[4]) s += ' ' + (m[4].length < 2 ? '0' + m[4] : m[4]) + ':' + m[5];
+  return s;
+}
+function igViews(v){
+  return (v == null || !isFinite(Number(v))) ? '집계 전' : n0(v) + '회';
+}
+function igSummaryCard(d){
+  var g = igData(d);
+  if (!g) return '';
+  var r = (g.reels || [])[0];
+  var chips = [['팔로워', n0(g.followers) + '명'], ['게시물', n0(g.posts) + '개'], ['릴스', n0(g.reels_count) + '편']];
+  var html = '<div class="card ig-sum">';
+  html += '<div class="ig-hero"><span class="ig-ava">◙</span><div class="ig-hero-t"><b>' + esc(g.name) + '</b><span>@' + esc(g.handle) + '</span></div>';
+  html += '<a class="link" style="margin:0 0 0 auto;flex:none" href="' + esc(g.url) + '">프로필 ›</a></div>';
+  html += '<div class="chips">';
+  chips.forEach(function(c){ html += '<div class="chip"><b>' + c[1] + '</b><span>' + esc(c[0]) + '</span></div>'; });
+  html += '</div>';
+  if (r) {
+    html += '<div class="vline" style="margin-top:2px"><b>' + esc(r.title) + '</b><br>' + esc(igWhen(r.date)) + ' · 조회 ' + igViews(r.views) +
+      ' · 좋아요 ' + n0(r.likes) + ' · 댓글 ' + n0(r.comments) + (r.pinned_comment ? ' · 첫 댓글 고정' : '') + '</div>';
+  }
+  html += '<span class="link" role="button" data-goto="insta">인스타 관리로 보기 ›</span>';
+  html += '</div>';
+  return html;
+}
+function viewInstagram(d){
+  var g = igData(d);
+  if (!g) return '<div class="sect">인스타그램</div><div class="card"><div class="vline" style="margin-top:0">인스타그램 데이터가 아직 없어요. 다음 정기 점검에서 채워집니다.</div></div>';
+  var html = '';
+
+  html += '<div class="sect">계정<em>' + esc(g.as_of || '') + '</em></div>';
+  html += '<div class="card">';
+  html += '<div class="ig-hero"><span class="ig-ava">◙</span><div class="ig-hero-t"><b>' + esc(g.name) + '</b><span>@' + esc(g.handle) + '</span><em>' + esc(g.account_type || '') + '</em></div></div>';
+  html += '<div class="chips" style="margin-top:13px">';
+  [['팔로워', n0(g.followers) + '명'], ['게시물', n0(g.posts) + '개'], ['릴스', n0(g.reels_count) + '편'], ['팔로잉', n0(g.following) + '명']].forEach(function(c){
+    html += '<div class="chip"><b>' + c[1] + '</b><span>' + esc(c[0]) + '</span></div>';
+  });
+  html += '</div>';
+  if (g.bio && g.bio.length) html += '<div class="ig-bio">' + g.bio.map(function(x){ return esc(x); }).join('<br>') + '</div>';
+  html += '<a class="link" href="' + esc(g.url) + '">인스타 프로필 열기 ›</a>';
+  html += '</div>';
+
+  html += '<div class="sect">프로필 링크<em>' + (g.links || []).length + '개 · 실제 접속 확인</em></div><div class="card">';
+  (g.links || []).forEach(function(l){
+    html += '<a class="ig-link" href="' + esc(l.url) + '"><span class="badge b-live"><i class="dot"></i>' + esc(l.state || '연결됨') + '</span>' +
+      '<span class="nm"><b>' + esc(l.label) + '</b><i>' + esc(l.short || l.url) + '</i>' + (l.note ? '<u>' + esc(l.note) + '</u>' : '') + '</span><span class="ar">›</span></a>';
+  });
+  if (!(g.links || []).length) html += '<div class="vline" style="margin-top:0">등록된 프로필 링크가 없어요.</div>';
+  html += '</div>';
+
+  html += '<div class="sect">릴스<em>' + n0(g.reels_count) + '편</em></div><div class="card">';
+  (g.reels || []).forEach(function(r){
+    html += '<div class="yt-vid"><div class="vtop"><div class="vt">' + esc(r.title) + '</div><span class="badge b-live"><i class="dot"></i>게시</span></div>';
+    var st = [];
+    st.push('조회 ' + igViews(r.views));
+    st.push('좋아요 ' + n0(r.likes));
+    st.push('댓글 ' + n0(r.comments));
+    st.push('저장 ' + n0(r.saves));
+    html += '<div class="vstat">' + st.join(' · ') + '</div>';
+    html += '<div class="vsub">' + esc(igWhen(r.date)) + ' 게시' + (r.hashtags ? ' · 해시태그 ' + n0(r.hashtags) + '개' : '') + '</div>';
+    if (r.caption) html += '<div class="vsub">' + esc(r.caption) + '</div>';
+    if (r.pinned_comment) html += '<div class="ig-q"><b>고정 댓글</b>' + esc(r.pinned_comment) + '</div>';
+    if (r.note) html += '<div class="vsub">' + esc(r.note) + '</div>';
+    if (r.url) html += '<a class="vlink" href="' + esc(r.url) + '">릴스 열기 ›</a>';
+    html += '</div>';
+  });
+  if (!(g.reels || []).length) html += '<div class="calempty">아직 올린 릴스가 없어요</div>';
+  html += '</div>';
+
+  html += '<div class="sect">운영</div><div class="card"><div class="rulelist">';
+  html += '<div><b>업로드</b><span>아침 `오늘의 로켓특가`(07:20) · 저녁 `주방살림 픽`(18:30) 쇼츠를 릴스로 함께 올림</span></div>';
+  html += '<div><b>유도</b><span>캡션과 고정 댓글로 프로필 링크(litt.ly) 안내</span></div>';
+  html += '<div><b>수익</b><span>쿠팡 파트너스 · 정산 > 쿠팡 파트너스 탭에서 채널별 확인</span></div>';
+  html += '</div></div>';
+
+  html += '<div class="sect">데이터 기준<em>' + esc(g.as_of || '') + '</em></div><div class="card"><div class="vline" style="margin-top:0">' + esc(g.note || '') +
+    (g.source ? '<br>' + esc(g.source) : '') + '</div></div>';
+  return html;
+}
+
 function viewSummary(d){
   var s = d.summary || {};
   var sales = (s.kdp_units || 0) + (s.gumroad_paid_sales || 0);
@@ -837,6 +944,12 @@ function viewSummary(d){
     var yts = ytStats(d);
     html += '<div class="sect">유튜브<em>' + yts.cs.length + '개 채널 · ' + esc(yts.asOf) + '</em></div>';
     html += ytSummaryCard(d);
+  }
+
+  if (d.instagram) {
+    var igs = d.instagram;
+    html += '<div class="sect">인스타그램<em>@' + esc(igs.handle) + ' · ' + esc(igs.as_of || '') + '</em></div>';
+    html += igSummaryCard(d);
   }
 
   if (s.next_kdp_date) {
@@ -1109,9 +1222,15 @@ function viewCoupang(d){
 
   html += '<div class="yt-tabs" style="margin:2px 0 8px">';
   chs.forEach(function(c, i){
+    if (c.url) {
+      /* 인스타처럼 파트너스 실적 대신 채널 자체로 보내는 운영 채널은 링크 버튼으로 */
+      html += '<a class="yt-tab ig-cp' + (i === idx ? ' on' : '') + '" href="' + esc(c.url) + '"><span class="em">' + esc(c.emoji || '•') + '</span>' + esc(c.name) + '<span class="out">↗</span></a>';
+      return;
+    }
     html += '<button type="button" class="yt-tab' + (i === idx ? ' on' : '') + '" data-cp="' + i + '"><span class="em">' + esc(c.emoji || '•') + '</span>' + esc(c.name) + '</button>';
   });
   html += '</div>';
+  if (chs.some(function(c){ return c.url; })) html += '<div class="vline" style="margin:-4px 0 2px">📱 인스타 버튼은 인스타그램 프로필로 바로 열려요.</div>';
   html += '<div style="font-size:10.5px;color:#95A2B0;line-height:1.5;margin:0 4px 2px">파트너스 ID <b style="color:var(--ink)">' + esc(cp.partner_id || '') + '</b> · ' + esc(cp.status || '') + ' · 채널별 집계 ' + (cp.channel_breakdown ? '있음' : '없음(전체 합계만)') + '</div>';
 
   html += '<div class="sect">' + esc(ch.name) + (ch.handle ? ' · ' + esc(ch.handle) : '') + '<em>' + (ch.key === 'all' ? '전체 합계' : '이 채널 실적') + '</em></div>';
@@ -1181,6 +1300,7 @@ function render(){
   else if (TAB === 'coloring') html = viewColoring(D);
   else if (TAB === 'settle') html = viewSettle(D);
   else if (TAB === 'youtube') html = viewYoutube(D);
+  else if (TAB === 'insta') html = viewInstagram(D);
   else html = viewPlan(D);
   document.getElementById('view').innerHTML = html;
   var navs = document.querySelectorAll('nav button');
