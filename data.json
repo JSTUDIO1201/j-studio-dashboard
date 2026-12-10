@@ -844,7 +844,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(12/10 18:0x KST, 2026.11.10~12.10) · Views 73 · Sales 1 은 $0 무료샘플(FREE Cozy Rooms Sample Pack)이라 유료 아님 → paid_sales 0 · Downloads 2 · Total $0 · 상품 55 전부 Published(1p 50 + 2p 5), Draft 0",
+  "note": "Gumroad Analytics(12/10 19:01 KST, 2026.11.10~12.10) · Views 73 · Sales 1 은 $0 무료샘플(FREE Cozy Rooms Sample Pack)이라 유료 아님 → paid_sales 0 · Downloads 2 · Total $0 · 상품 55 전부 Published(1p 50 + 2p 5), Draft 0",
   "paid_sales": 0,
   "products": [
    {
@@ -1610,17 +1610,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(kdpreports.amazon.com/dashboard, This month=December) 12/10 18:0x KST · Processed orders 0 · Pages 0 · 'You have no sales to report' · Estimated royalties 는 'To see today's estimated royalties, choose your settings.' 문구만 있고 금액 미표시 → 키 제외(기존값 유지) · 화면에 보고서 기준 시각 표시 없음",
+  "reports_note": "KDP Reports(kdpreports.amazon.com/dashboard, This month=December) 12/10 18:59 KST · Processed orders 0 · Pages 0 · 'You have no sales to report' · Estimated royalties 자물쇠로 금액 미표시 → 키 제외(기존값 유지)",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3) 2026-12-09 제작·EPUB 검증 통과, KDP 순번 21~25",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-10 18:00 KST",
-  "data_basis": "Firebase jstudio.json(12/10 17:00 기준) + 18:00~18:10 KST KDP/Gumroad/Pinterest/YouTube 화면 실측(읽기 전용) · 12/10 18:18 작은방 무드연구소 1편 400MB 원본 API 업로드(dGD5iDCcX60) 반영 · 12/10 18:38 작은방 무드연구소 2편(9rOTm8DluSg) API 업로드 반영",
+  "as_of": "2026-12-10 19:23 KST",
+  "data_basis": "Firebase jstudio.json(12/10 18:00 기준) + 19:00~19:25 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측(읽기 전용)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-10T18:42:00+09:00"
+  "updated_at": "2026-12-10T19:24:31+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -1628,7 +1628,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 29,
-  "note": "Pinterest Analytics @JSTUDIO1201 개요(12/10 18:0x KST) · 24시간(12.9~12.10) 노출 29·참여 0·아웃바운드 클릭 0·저장 0 · 총 핀 62(프로필 pin_count) · 30일 값은 이번 회차 미확인",
+  "note": "Pinterest Analytics @JSTUDIO1201 개요(12/10 19:03 KST) · 24시간(12.9~12.10) 노출 29·참여 0·아웃바운드 클릭 0·저장 0 · 총 핀 62(프로필 pin_count) · 30일 노출 578·참여 9·클릭 0·저장 0",
   "outbound_clicks_24h": 0,
   "pins": 62,
   "saves_24h": 0
@@ -1849,9 +1849,14 @@
   ],
   "today": [
    {
+    "time": "19:24",
+    "title": "19시 점검 — 판매·구독 변화 없음, 주방살림 조회 1.9천",
+    "detail": "KDP 0 units·0 KENP·로열티 미표시 · Gumroad 조회 73·유료 0·무료 2·$0·상품 55 게시 · Pinterest 핀 62·24h 노출 29·클릭 0 · YouTube Stories 구독 0/28일 3회 · 로켓 구독 0 · 주방 구독 0/28일 1,901회·시청 2.8h"
+   },
+   {
+    "detail": "유튜브 API로 418,575,335바이트(400MiB) 원본을 공개 업로드(dGD5iDCcX60 · 18:17 KST) · 이전 압축본 AE1rh4lif1I는 이미 삭제된 상태라 대시보드 링크를 새 URL로 교체 · 1080p 처리 완료(1080p HD 재생 확인) · 대시보드 3곳(깃허브·Firebase·피클 미니앱) 동기화",
     "time": "18:17",
-    "title": "작은방 무드연구소 1편 — 400MB 원본(1080p) API 업로드",
-    "detail": "유튜브 API로 418,575,335바이트(400MiB) 원본을 공개 업로드(dGD5iDCcX60 · 18:17 KST) · 이전 압축본 AE1rh4lif1I는 이미 삭제된 상태라 대시보드 링크를 새 URL로 교체 · 1080p 처리 완료(1080p HD 재생 확인) · 대시보드 3곳(깃허브·Firebase·피클 미니앱) 동기화"
+    "title": "작은방 무드연구소 1편 — 400MB 원본(1080p) API 업로드"
    },
    {
     "detail": "KDP 0 units·0 KENP·$0 · Gumroad 조회 73·유료 0·무료 2·$0·상품 55 게시 · Pinterest 핀 62·24h 노출 29·클릭 0 · YouTube 구독자 0/0/0/1(작은방)·28일 조회 3/미표시/미표시/0 · 유료 판매·수익 변동 없음",
@@ -2042,21 +2047,11 @@
     "detail": "KDP 0 units·0 KENP·로열티 미표시 · Gumroad 조회 62·유료 0·무료 2·상품 40 게시 · Pinterest 24h 노출 17·클릭 0·저장 0 · YouTube 3채널 구독자 0·미수익화(Stories 누적 3회, 로켓 누적 표시 불일치로 유지, 주방 시청 1.9h)",
     "time": "02:10",
     "title": "02시 점검 — 네 사이트 숫자 확인, 변동 없음"
-   },
-   {
-    "detail": "KDP 0 units·0 KENP·$0(로열티 미표시) · Gumroad 조회 62·유료 0·무료 2·상품 40 · Pinterest 24h 노출 17·클릭 0·저장 0 · YouTube Stories 28일 3회·로켓 '가전특가' 73회·주방살림 숫자 미표시",
-    "time": "01:10",
-    "title": "01시 점검 — 네 사이트 숫자 확인"
-   },
-   {
-    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 유료 0·수익 $0·상품 40 Published · Pinterest 24h 노출 17·클릭 0·저장 0 · YouTube 3채널 구독자 0·미수익화(Stories 공개 0, 로켓 3편, 주방 2편)",
-    "time": "00:13",
-    "title": "00시 점검 — 네 사이트 실측, 숫자 변동 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-10 18:00 KST",
+  "as_of": "2026-12-10 19:23 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2602,7 +2597,7 @@
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-10 18:40 KST",
+  "as_of": "2026-12-10 19:23 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -2718,35 +2713,35 @@
     "url": "https://www.youtube.com/@작은방무드연구소",
     "videos": [
      {
-      "title": "봄날 한옥 마루에 앉아, 사랑에 빠진 날 듣는 국악 로맨스 연주 [Playlist] | 가야금·대금·피아노",
-      "status": "공개",
       "date": "2026-12-10",
-      "views": 0,
       "full": {
-       "status": "공개",
        "date": "2026-12-10 18:38",
-       "views": 0,
        "likes": 0,
+       "note": "14분 04초 · 봄날 한옥·벚꽃 일러스트(카메라 완전 고정) · Suno Premier 국악 5곡(가야금·대금·해금·피아노) 3.5초 크로스페이드 · loudnorm -14 LUFS/TP -1.5/LRA 6.7 · 474.8MB 원본(1920×1080 24fps · 4.7Mbps) YouTube API 업로드 · AI 사용 '예' 설정 · 트랙 00:00/02:49/05:36/08:25/11:14",
+       "status": "공개",
        "url": "https://youtu.be/9rOTm8DluSg",
        "video_id": "9rOTm8DluSg",
-       "note": "14분 04초 · 봄날 한옥·벚꽃 일러스트(카메라 완전 고정) · Suno Premier 국악 5곡(가야금·대금·해금·피아노) 3.5초 크로스페이드 · loudnorm -14 LUFS/TP -1.5/LRA 6.7 · 474.8MB 원본(1920×1080 24fps · 4.7Mbps) YouTube API 업로드 · AI 사용 '예' 설정 · 트랙 00:00/02:49/05:36/08:25/11:14"
+       "views": 0
       },
+      "status": "공개",
+      "title": "봄날 한옥 마루에 앉아, 사랑에 빠진 날 듣는 국악 로맨스 연주 [Playlist] | 가야금·대금·피아노",
+      "views": 0,
       "vol": "2"
      },
      {
-      "title": "괜히 마음 아련해지는 밤, 비 오는 한옥 처마 아래 듣는 사극풍 국악 연주곡 모음 [Playlist] | 가야금·해금",
-      "status": "공개",
       "date": "2026-12-10",
-      "views": 0,
       "full": {
-       "status": "공개",
        "date": "2026-12-10 18:17",
-       "views": 0,
        "likes": 0,
+       "note": "14분 01초 · 비트 없는 국악 9곡 플레이리스트 · 400MB 원본(418,575,335바이트 · 1920×1080 24fps · 3.78Mbps)을 유튜브 API로 업로드 · 12/10 18:17 KST 공개 · 압축본(AE1rh4lif1I) 삭제 후 고화질 재업로드 · 조회 0(18:18 기준) · 1080p HD 재생 확인(18:20)",
+       "status": "공개",
        "url": "https://youtu.be/dGD5iDCcX60",
        "video_id": "dGD5iDCcX60",
-       "note": "14분 01초 · 비트 없는 국악 9곡 플레이리스트 · 400MB 원본(418,575,335바이트 · 1920×1080 24fps · 3.78Mbps)을 유튜브 API로 업로드 · 12/10 18:17 KST 공개 · 압축본(AE1rh4lif1I) 삭제 후 고화질 재업로드 · 조회 0(18:18 기준) · 1080p HD 재생 확인(18:20)"
+       "views": 0
       },
+      "status": "공개",
+      "title": "괜히 마음 아련해지는 밤, 비 오는 한옥 처마 아래 듣는 사극풍 국악 연주곡 모음 [Playlist] | 가야금·해금",
+      "views": 0,
       "vol": "1"
      }
     ]
@@ -2789,7 +2784,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/10 18:0x KST, '내 채널 J STUDIO Stories' + 'Milo & Coco's Cozy Day' 제목 대조) · 구독자 0 · 28일 조회 3 · 28일 시청 0.1h · 누적 조회·28일 노출은 고급 모드 합계 '—'로 미표시 → 기존값 유지 · 예상 수익 미표시(미수익화) · 콘텐츠 4편 모두 예약 상태(12/11·12/18·12/25·2027/1/1)",
+     "note": "J STUDIO Stories(12/10 19:0x KST, '내 채널 J STUDIO Stories' 확인) · 구독자 0 · 28일 조회 3 · 28일 시청 0.1h · 누적 조회·28일 노출은 '데이터 불충분'/— 로 미표시 → 기존값 유지 · 수익 창출 시작하기(미가입) · 콘텐츠 4편 모두 예약",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -2962,7 +2957,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/10 18:0x KST, '내 채널 오늘의 로켓특가' + #로켓특가 #쿠팡특가 제목 대조) · 구독자 0 · 28일 조회·시청·누적 조회·노출 모두 '데이터 불충분'/'—'로 미표시 → 기존값 유지 · 예상 수익 미표시(미수익화) · 콘텐츠: 12/7 공개 Shorts 1편 조회 397",
+     "note": "오늘의 로켓특가(12/10 19:0x KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 28일 조회·시청·누적 조회·노출 모두 '데이터 불충분'/축약으로 미확인 → 기존값 유지 · 수익 창출 시작하기(미가입) · 인기 콘텐츠 12/10 108회·12/9 73회",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3027,12 +3022,12 @@
       "avg_view_pct": 83.0,
       "date": "2026-12-10",
       "likes": 0,
-      "note": "12/10 15:10 KST 콘텐츠 목록 106회·인사이트 최근 실적 107회(게시 후 7시간 29분) · 평균 조회율 83% · 좋아요 0",
+      "note": "12/10 19:0x KST 대시보드 인기 콘텐츠 108회(콘텐츠 목록 107회)",
       "status": "공개",
       "subject": "가습기·다우니·장갑·핸드솝·앰플 최대 69%",
       "title": "12/10 골드박스 겨울 케어 5종",
       "video_id": "",
-      "views": 107
+      "views": 108
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -3068,7 +3063,7 @@
     "key": "kitchen",
     "kind": "shorts",
     "metrics": {
-     "impressions_28d": 167,
+     "impressions_28d": 244,
      "impressions_total": 137,
      "monetization": {
       "residence": "대한민국",
@@ -3077,14 +3072,14 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/10 18:0x KST, '내 채널 주방살림 픽' + '주방 수납·행주걸이 4종' 제목 대조) · 구독자 0 · 28일 조회·시청·누적 조회·노출 미표시 → 기존값 유지 · 예상 수익 미표시(미수익화) · 콘텐츠 Shorts 8편 유지(12/7 공개 1편 조회 162 확인)",
+     "note": "주방살림 픽(12/10 19:0x KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 28일 조회 1,901(대시보드 1.9천 → 고급모드 1,901) · 시청 2.8h · 썸네일 노출 244(CTR 2.5%) · 누적=28일(채널 12/6 시작) · 수익 창출 시작하기(미가입)",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
-     "views_28d": 1323,
+     "views_28d": 1901,
      "views_48h": 1183,
-     "views_total": 1323,
-     "watch_hours": 2.1
+     "views_total": 1901,
+     "watch_hours": 2.8
     },
     "name": "주방살림 픽",
     "note": "2026-12-08 16:52 YouTube Studio 화면 실측(채널 전환으로 진입): 전체 기간 조회수 1.3K · 시청 11.1시간 · 48시간 조회 1,183 · 28일 조회 0 · 구독자 0. 28일 카드와 그래프는 아직 집계 전이라 비어 있다.",
@@ -3094,7 +3089,7 @@
       "avg_view_pct": 42.9,
       "date": "2026-12-07",
       "likes": 2,
-      "note": "12/10 15:15 KST 콘텐츠 목록 1,181회 · 인기 콘텐츠 28일 1.1천",
+      "note": "12/10 19:0x KST 콘텐츠 목록 1,181회(고급모드 28일 1,191회·평균 조회율 62.6%·시청 2.0h)",
       "status": "공개",
       "subject": "유리 · 트라이탄 · 스텐 · 김치통 · 냉동밥",
       "title": "자취·주부 밀폐용기 추천 5종",
@@ -3105,7 +3100,7 @@
      {
       "avg_view_pct": 4.6,
       "date": "2026-12-07",
-      "note": "12/10 15:15 KST 콘텐츠 목록 162회 · 인기 콘텐츠 28일 159회",
+      "note": "12/10 19:0x KST 콘텐츠 목록 162회(고급모드 28일 162회·8.5%·시청 0.2h)",
       "status": "공개",
       "subject": "용량 · 보온력 · 전자레인지 비교",
       "title": "직장인 도시락통 4종",
@@ -3117,21 +3112,22 @@
       "avg_view_pct": 37.0,
       "date": "2026-12-09",
       "likes": 0,
-      "note": "12/10 15:15 KST 인사이트 최근 실적 510회(게시 후 20시간 4분)·콘텐츠 목록 498회 · 평균 조회율 37% · 좋아요 0",
+      "note": "12/10 19:0x KST 콘텐츠 목록 552회(고급모드 28일 548회·평균 조회율 28.8%·시청 0.6h) · 댓글 2",
       "status": "공개",
       "subject": "설거지·싱크대 살림 꿀템 5종",
       "title": "설거지·싱크대 살림 꿀템 5종 총정리 | 3.6만원 세팅",
       "url": "",
       "video_id": "",
-      "views": 510
+      "views": 552
      },
      {
       "date": "2026-12-10",
-      "note": "12/9 22:10 KST 콘텐츠 목록 · 예약 공개 2026-12-10 · 조회수 0",
-      "status": "예약됨",
+      "note": "12/10 19:0x KST 콘텐츠 목록 20회 · 대시보드 최신 실적 22회 · 댓글 1",
+      "status": "공개",
       "title": "프라이팬·냄비 살림 4종 총정리 | 5.6만원 세팅",
       "video_id": "",
-      "views": 0
+      "views": 22,
+      "likes": 1
      },
      {
       "date": "2026-12-11",
@@ -3163,6 +3159,13 @@
       "status": "예약됨",
       "title": "에어프라이어 조리 보조템 4종 | 설거지 줄이는 법",
       "video_id": "",
+      "views": 0
+     },
+     {
+      "date": "2026-12-15",
+      "note": "12/10 19:0x KST 콘텐츠 목록 · 예약 공개 2026-12-15 · 조회수 0",
+      "status": "예약됨",
+      "title": "식기건조대 4종 총정리 | 5.7만원이면 설거지 끝",
       "views": 0
      }
     ],
