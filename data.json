@@ -2660,6 +2660,76 @@
     "url": "https://www.youtube.com/@Jey_log"
    },
    {
+    "key": "mood",
+    "name": "작은방 무드연구소",
+    "emoji": "🏮",
+    "handle": "@작은방무드연구소",
+    "channel_id": "UCZI3aTkkFAyAiocULJcBMHg",
+    "url": "https://www.youtube.com/@작은방무드연구소",
+    "kind": "playlist",
+    "tagline": "비 오는 한옥 처마 아래, 비트 없는 국악 플레이리스트",
+    "upload_cycle": "미정 · 12/10 첫 국악 플레이리스트(14분 02초) 공개",
+    "residence": "대한민국",
+    "auth": {
+     "state": "partial",
+     "label": "1단계 표준만 사용 설정됨",
+     "note": "12/10 17:38 KST 설정 > 채널 > 기능 사용 자격 요건 실측 — 1단계 표준 '사용 설정됨', 2단계 중급·3단계 고급은 '요건 충족'(전화 인증 전)이라 맞춤 썸네일·15분 초과 영상은 아직 안 됩니다.",
+     "steps": [
+      {
+       "name": "1단계 표준",
+       "ok": true,
+       "state": "사용 설정됨"
+      },
+      {
+       "name": "2단계 중급",
+       "ok": false,
+       "state": "요건 충족"
+      },
+      {
+       "name": "3단계 고급",
+       "ok": false,
+       "state": "요건 충족"
+      }
+     ]
+    },
+    "metrics": {
+     "subscribers": 1,
+     "views_total": 3,
+     "views_28d": 0,
+     "views_48h": 3,
+     "impressions_total": 0,
+     "impressions_28d": 0,
+     "watch_hours": 0.0,
+     "revenue_usd": 0.0,
+     "revenue_krw": 0,
+     "monetization": {
+      "state": "미수익화",
+      "residence": "대한민국",
+      "subscribers_required": 1000,
+      "watch_hours_required": 4000,
+      "shorts_views_required": 10000000
+     },
+     "note": "작은방 무드연구소(12/10 17:38 KST, Studio '작은방 무드연구소' 채널에서 실측) · 총 구독자 1(28일 신규 0) · 콘텐츠 1편 누적 조회 3 · 48시간 조회 3 · 시청 0.0h · 28일 조회는 분석 집계 전이라 0 · 썸네일 노출은 '데이터 불충분'이라 0으로 둠 · 예상 수익 표시 없음"
+    },
+    "videos": [
+     {
+      "title": "괜히 마음 아련해지는 밤, 비 오는 한옥 처마 아래 듣는 사극풍 국악 연주곡 모음 [Playlist] | 가야금·해금",
+      "status": "공개",
+      "date": "2026-12-10",
+      "views": 3,
+      "full": {
+       "status": "공개",
+       "date": "2026-12-10 17:26",
+       "views": 3,
+       "likes": 0,
+       "url": "https://youtu.be/AE1rh4lif1I",
+       "video_id": "AE1rh4lif1I",
+       "note": "14분 02초 · 비트 없는 국악 9곡 플레이리스트 · 12/10 17:26 KST 공개(조회 3은 17:39 기준)"
+      }
+     }
+    ]
+   },
+   {
     "auth": {
      "label": "3단계 고급 기능 완료",
      "note": "12/7 16:03 넣은 영상 인증이 12/8 승인됐어요. 설명란의 아마존·유튜브 링크가 이제 클릭 링크로 열립니다.",
@@ -3077,76 +3147,6 @@
     "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
     "upload_cycle": "매일 18:30 · 주방 꿀템 4~5종 쇼츠",
     "url": "https://www.youtube.com/@주방살림픽"
-   },
-   {
-    "key": "mood",
-    "name": "작은방 무드연구소",
-    "emoji": "🏮",
-    "handle": "@작은방무드연구소",
-    "channel_id": "UCZI3aTkkFAyAiocULJcBMHg",
-    "url": "https://www.youtube.com/@작은방무드연구소",
-    "kind": "playlist",
-    "tagline": "비 오는 한옥 처마 아래, 비트 없는 국악 플레이리스트",
-    "upload_cycle": "미정 · 12/10 첫 국악 플레이리스트(14분 02초) 공개",
-    "residence": "대한민국",
-    "auth": {
-     "state": "partial",
-     "label": "1단계 표준만 사용 설정됨",
-     "note": "12/10 17:38 KST 설정 > 채널 > 기능 사용 자격 요건 실측 — 1단계 표준 '사용 설정됨', 2단계 중급·3단계 고급은 '요건 충족'(전화 인증 전)이라 맞춤 썸네일·15분 초과 영상은 아직 안 됩니다.",
-     "steps": [
-      {
-       "name": "1단계 표준",
-       "ok": true,
-       "state": "사용 설정됨"
-      },
-      {
-       "name": "2단계 중급",
-       "ok": false,
-       "state": "요건 충족"
-      },
-      {
-       "name": "3단계 고급",
-       "ok": false,
-       "state": "요건 충족"
-      }
-     ]
-    },
-    "metrics": {
-     "subscribers": 1,
-     "views_total": 3,
-     "views_28d": 0,
-     "views_48h": 3,
-     "impressions_total": 0,
-     "impressions_28d": 0,
-     "watch_hours": 0.0,
-     "revenue_usd": 0.0,
-     "revenue_krw": 0,
-     "monetization": {
-      "state": "미수익화",
-      "residence": "대한민국",
-      "subscribers_required": 1000,
-      "watch_hours_required": 4000,
-      "shorts_views_required": 10000000
-     },
-     "note": "작은방 무드연구소(12/10 17:38 KST, Studio '작은방 무드연구소' 채널에서 실측) · 총 구독자 1(28일 신규 0) · 콘텐츠 1편 누적 조회 3 · 48시간 조회 3 · 시청 0.0h · 28일 조회는 분석 집계 전이라 0 · 썸네일 노출은 '데이터 불충분'이라 0으로 둠 · 예상 수익 표시 없음"
-    },
-    "videos": [
-     {
-      "title": "괜히 마음 아련해지는 밤, 비 오는 한옥 처마 아래 듣는 사극풍 국악 연주곡 모음 [Playlist] | 가야금·해금",
-      "status": "공개",
-      "date": "2026-12-10",
-      "views": 3,
-      "full": {
-       "status": "공개",
-       "date": "2026-12-10 17:26",
-       "views": 3,
-       "likes": 0,
-       "url": "https://youtu.be/AE1rh4lif1I",
-       "video_id": "AE1rh4lif1I",
-       "note": "14분 02초 · 비트 없는 국악 9곡 플레이리스트 · 12/10 17:26 KST 공개(조회 3은 17:39 기준)"
-      }
-     }
-    ]
    }
   ],
   "note": "12/10 17:40 KST 회차: 5번째 채널 '작은방 무드연구소'를 Studio에서 직접 실측(구독자 1·콘텐츠 1편·조회 3)하고 프로필·배너·설명을 새 값으로 게시. 나머지 4개 채널 값은 12/10 10:20 KST 실측을 그대로 두었습니다. 12/10 08:15 회차: 3채널 '내 채널' 이름과 콘텐츠 제목 대조로 채널 확인. 로켓특가·주방살림 픽 누적 조회가 기존값과 일치(660·1,323)해 오독 없음. 쇼츠 조회수는 기존값보다 큰 경우만 갱신.",
