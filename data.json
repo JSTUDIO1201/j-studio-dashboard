@@ -844,7 +844,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(12/10 14:01 KST, 2026.11.9~12.9) · Views 71 · Sales 1(무료 샘플 $0) · Downloads 2 · Total $0 · Products 55 전부 Published(1페이지 50 + 2페이지 5) · Draft 0",
+  "note": "Gumroad Analytics(12/10 15:01 KST, 2026.11.9~12.9 UTC) · Views 72 · Sales 1(무료 샘플 $0) · Downloads 2 · Total $0 · Products 55 전부 Published(1페이지 50 + 2페이지 5) · Draft 0",
   "paid_sales": 0,
   "products": [
    {
@@ -1510,7 +1510,7 @@
   ],
   "products_count": 55,
   "revenue_usd": 0.0,
-  "views": 71
+  "views": 72
  },
  "instagram": {
   "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
@@ -1610,25 +1610,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(kdpreports.amazon.com/dashboard, 12/10 13:59 KST 실측) · This month(12월) · Orders 0 · KENP 0 · 'You have no sales to report.' · Estimated royalties 카드는 'Choose your settings' 안내만 있어 금액 미표시 → 기존값 유지",
+  "reports_note": "KDP Reports(12/10 14:59 KST, kdpreports.amazon.com/dashboard) · 기간 This month · Processed orders 0('You have no sales to report') · Pages 0 · 예상 로열티 금액은 화면 미표시(설정 필요) → 기존값 유지",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3) 2026-12-09 제작·EPUB 검증 통과, KDP 순번 21~25",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-10 14:15 KST",
-  "data_basis": "Firebase jstudio.json(12/10 13:00 점검본) 기준 + 13:59~14:17 KST KDP/Gumroad/Pinterest/YouTube 화면 실측 숫자로 갱신",
+  "as_of": "2026-12-10 15:05 KST",
+  "data_basis": "Firebase jstudio.json(12/10 14:15 기준) + 14:59~15:10 KST KDP/Gumroad/Pinterest/YouTube 화면 실측",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-10T14:18:48+09:00"
+  "updated_at": "2026-12-10T15:18:45+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin",
   "clicks_24h": 0,
-  "engagement_24h": 8,
-  "impressions_24h": 35,
-  "note": "Pinterest Analytics @JSTUDIO1201(12/10 14:03 KST) · 지난 24시간(12.9~12.10) 노출 35·아웃바운드 클릭 0·저장 0 · 지난 30일(11.10~12.10) 노출 577·참여 9·클릭 0·저장 0 · 총 핀 수는 개요에 미표시 → 기존값 유지",
+  "engagement_24h": 0,
+  "impressions_24h": 29,
+  "note": "Pinterest Analytics @JSTUDIO1201(12/10 15:02 KST) · 지난 24시간(12.9~12.10) 노출 29·아웃바운드 클릭 0·저장 0·참여 0 · 지난 30일(11.10~12.10) 노출 577·참여 9·클릭 0·저장 0 · 총 핀 수는 인기 보드 4개 합산(405)만 보여 전체값 아님 → 기존값 유지",
   "outbound_clicks_24h": 0,
   "pins": 62,
   "saves_24h": 0
@@ -1849,9 +1849,14 @@
   ],
   "today": [
    {
+    "time": "15:18",
+    "title": "15시 점검 — KDP·Gumroad·Pinterest 정체",
+    "detail": "KDP 이번 달 주문 0·KENP 0 · Gumroad 조회 72·무료 다운로드 2·유료 0·$0 · Pinterest 24h 노출 29·클릭 0 · YouTube 3채널 구독자 0"
+   },
+   {
+    "detail": "KDP 12월 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 71·유료 0·다운로드 2·$0·상품 55 전부 게시 · Pinterest 핀 기존 62 유지·24h 노출 35·클릭 0·저장 0(30일 577) · YouTube 스토리 구독 0/시청 0.1h, 로켓 구독 0·28일 660·0.7h·노출 15, 주방살림 구독 0·누적 1,323·2.1h·노출 167 · 전 채널 미수익화",
     "time": "14:18",
-    "title": "14시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 실측 갱신",
-    "detail": "KDP 12월 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 71·유료 0·다운로드 2·$0·상품 55 전부 게시 · Pinterest 핀 기존 62 유지·24h 노출 35·클릭 0·저장 0(30일 577) · YouTube 스토리 구독 0/시청 0.1h, 로켓 구독 0·28일 660·0.7h·노출 15, 주방살림 구독 0·누적 1,323·2.1h·노출 167 · 전 채널 미수익화"
+    "title": "14시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 실측 갱신"
    },
    {
     "detail": "KDP units 0·KENP 0 / Gumroad Views 71·유료 0·무료 다운 2·상품 55 / Pinterest 24h 노출 34·클릭 0 / YT Stories 누적 3·Rocket 660·Kitchen 1,323",
@@ -2042,16 +2047,11 @@
     "detail": "KDP 0/0 · Gumroad views 62·유료 0·무료 2 · Pinterest 24h 노출 17·클릭 0(21시 조회는 노출 518로 나와 40분 전 17과 어긋나 기존 값 유지) · YouTube 3채널 구독자 0·미수익화",
     "time": "21:11",
     "title": "21시 점검 — 유료 판매 0, 변화 없음"
-   },
-   {
-    "detail": "KDP 0/0 · Gumroad views 62·유료 0·무료 2 · Pinterest 24h 노출 17·클릭 0 · Stories 28일 조회 3 · 주방살림 28일 1,188",
-    "time": "20:24",
-    "title": "20시 점검 — 유료 판매 0, 조회만 소폭"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-10 14:15 KST",
+  "as_of": "2026-12-10 15:05 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2583,21 +2583,21 @@
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
   "gumroad_revenue_usd": 0.0,
-  "gumroad_views": 71,
+  "gumroad_views": 72,
   "kdp_royalty_usd": 0.0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-13 (일) 09:00 KST",
   "next_kdp_items": "포근한 숲속 Vol. 2·3 (12/13) · Cats&Dogs Vol. 1·2 (12/20) · Cats&Dogs Vol.3·빵집 Vol.1 (12/27) · 빵집 Vol.2·3 (2027-01-03) · 아기 동물·탈것 Vol.1·2 (01-10) · Vol.3 (01-17) · Fruit & Veggie Friends Vol.1 (2027-02-07) · Vol.2·3 (02-14) · Cozy Ocean Friends Vol.1·2 (2027-02-21) · Vol.3 (02-28) · 1~3세 첫 영어 그림동화 5권(순번 21~25)은 기존 대기열 뒤에 편성 · Cozy Winter Cabin Vol.1 (2027-02-28) · Vol.2·3 (03-07)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 35,
+  "pinterest_impressions_24h": 29,
   "storybooks_in_review": 0,
   "storybooks_live": 4,
   "storybooks_total": 25,
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-10 14:15 KST",
+  "as_of": "2026-12-10 15:05 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -2697,7 +2697,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/10 14:1x KST, '내 채널 J STUDIO Stories' 확인) · 구독자 0 · 시청 0.1h · 누적 조회·28일 조회·28일 노출은 인사이트에서 '데이터 불충분' → 기존값 유지 · 예상 수익 데이터 없음 · 수익 창출 시작하기(미수익화)",
+     "note": "J STUDIO Stories(12/10 15:05 KST, '내 채널 J STUDIO Stories' 확인) · 구독자 0 · 누적 조회 3 · 28일 조회 3 · 시청 0.1h · 28일 노출 6(클릭률 16.7%) · 예상 수익 데이터 없음 · 수익 창출 자격 미달",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -2870,7 +2870,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/10 14:1x KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 28일 조회 660 · 시청 0.7h · 28일 썸네일 노출 15(클릭률 6.7%) · 누적 조회는 전체 기간 '데이터 불충분'이라 기존값 유지 · 예상 수익 데이터 없음 · 미수익화",
+     "note": "오늘의 로켓특가(12/10 15:10 KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 누적 660 · 28일 조회 660 · 시청 0.7h · 28일 노출 15(클릭률 6.7%) · 예상 수익 데이터 없음 · 미수익화",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -2887,7 +2887,7 @@
       "avg_view_pct": 37.8,
       "date": "2026-12-09",
       "likes": 0,
-      "note": "12/10 08:08 KST 콘텐츠 목록 69회(분석 마감 12/8 기준) · 기존 73 유지",
+      "note": "12/10 15:10 KST 콘텐츠 목록 69회(분석 마감 12/8 기준) · 기존 73 유지",
       "status": "공개",
       "subject": "화장지·물티슈·유연제·오트밀·밥용기 최대 52%",
       "title": "12/9 골드박스 실속 5종",
@@ -2899,13 +2899,13 @@
       "avg_view_pct": 67.0,
       "date": "2026-12-08",
       "likes": 1,
-      "note": "12/10 11:0x KST 콘텐츠 목록 166회",
+      "note": "12/10 15:10 KST 콘텐츠 목록 168회",
       "status": "공개",
       "subject": "가전 특가 5종",
       "title": "가전특가 5종 한 번에! 로켓특가 총정리",
       "url": "https://youtube.com/shorts/OqYqo7TOjVc",
       "video_id": "OqYqo7TOjVc",
-      "views": 166
+      "views": 168
      },
      {
       "avg_view_pct": 22.3,
@@ -2923,7 +2923,7 @@
       "avg_view_pct": 41.1,
       "date": "2026-12-07",
       "likes": 1,
-      "note": "12/10 08:08 KST 콘텐츠 목록 397회(분석 기준) · 기존 399 유지",
+      "note": "12/10 15:10 KST 콘텐츠 목록 397회(분석 기준) · 기존 402 유지",
       "status": "공개",
       "subject": "만 원대 조리도구 ~ 61% 할인 프라이팬",
       "title": "12/7 주방특가 5종",
@@ -2932,10 +2932,10 @@
       "views": 402
      },
      {
-      "avg_view_pct": 83.5,
+      "avg_view_pct": 83.0,
       "date": "2026-12-10",
       "likes": 0,
-      "note": "12/10 11:0x KST 대시보드 실적 107회(콘텐츠 목록 87회) · 평균 조회율 83.5% · 좋아요 0",
+      "note": "12/10 15:10 KST 콘텐츠 목록 106회·인사이트 최근 실적 107회(게시 후 7시간 29분) · 평균 조회율 83% · 좋아요 0",
       "status": "공개",
       "subject": "가습기·다우니·장갑·핸드솝·앰플 최대 69%",
       "title": "12/10 골드박스 겨울 케어 5종",
@@ -2985,7 +2985,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/10 14:1x KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 누적 1.3천 · 28일 조회 1.3천(고급 모드 1,323) · 시청 2.1h · 28일 썸네일 노출 167(클릭률 2.4%) · 누적이 28일보다 작지 않음 · 예상 수익 데이터 없음 · 미수익화",
+     "note": "주방살림 픽(12/10 15:15 KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 누적 1.3천 · 28일 조회 1.3천 · 시청 2.1h · 예상 수익 데이터 없음 · 미수익화 · 28일 노출은 9·클릭률 14.4%로 읽혔으나 기존 167과 크게 어긋나 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3002,7 +3002,7 @@
       "avg_view_pct": 42.9,
       "date": "2026-12-07",
       "likes": 2,
-      "note": "12/10 08:11 KST 고급 모드 1,164회(분석 마감 12/8 기준) · 기존 1,181 유지",
+      "note": "12/10 15:15 KST 콘텐츠 목록 1,181회 · 인기 콘텐츠 28일 1.1천",
       "status": "공개",
       "subject": "유리 · 트라이탄 · 스텐 · 김치통 · 냉동밥",
       "title": "자취·주부 밀폐용기 추천 5종",
@@ -3013,7 +3013,7 @@
      {
       "avg_view_pct": 4.6,
       "date": "2026-12-07",
-      "note": "12/10 08:11 KST 고급 모드 159회 · 기존 162 유지",
+      "note": "12/10 15:15 KST 콘텐츠 목록 162회 · 인기 콘텐츠 28일 159회",
       "status": "공개",
       "subject": "용량 · 보온력 · 전자레인지 비교",
       "title": "직장인 도시락통 4종",
@@ -3022,16 +3022,16 @@
       "views": 162
      },
      {
-      "avg_view_pct": 38.0,
+      "avg_view_pct": 37.0,
       "date": "2026-12-09",
       "likes": 0,
-      "note": "12/10 11:0x KST 인사이트 최근 실적 473회 · 콘텐츠 목록 440회 · 평균 조회율 38% · 좋아요 0",
+      "note": "12/10 15:15 KST 인사이트 최근 실적 510회(게시 후 20시간 4분)·콘텐츠 목록 498회 · 평균 조회율 37% · 좋아요 0",
       "status": "공개",
       "subject": "설거지·싱크대 살림 꿀템 5종",
       "title": "설거지·싱크대 살림 꿀템 5종 총정리 | 3.6만원 세팅",
       "url": "",
       "video_id": "",
-      "views": 473
+      "views": 510
      },
      {
       "date": "2026-12-10",
