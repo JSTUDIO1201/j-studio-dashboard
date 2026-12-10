@@ -757,7 +757,7 @@
     },
     "name": "전체",
     "note": "쿠팡 파트너스 리포트의 전체 합계입니다. 12월·최근 30일 모두 클릭 0 · 구매 0.",
-    "sub": "두 채널 합계"
+    "sub": "유튜브 2 + 인스타 1 합계"
    },
    {
     "channel_id": "UCiDBcdWabxEyrCQizjo58hQ",
@@ -774,6 +774,14 @@
     "key": "kitchen",
     "name": "주방살림 픽",
     "note": "채널별 구분 집계(subId)가 없어 따로 나온 수치가 없습니다. 전체 합계가 0이라 이 채널도 0입니다."
+   },
+   {
+    "key": "insta",
+    "emoji": "📱",
+    "name": "인스타 자취살림 픽",
+    "handle": "@jachwi.pick.official",
+    "url": "https://www.instagram.com/jachwi.pick.official/",
+    "note": "쿠팡 파트너스 활동 채널로 등록한 인스타그램입니다. 프로필 링크(litt.ly)로 상품을 모아 두고, 릴스 캡션과 고정 댓글로 프로필 링크를 안내합니다. 파트너스 리포트에는 아직 채널별(subId) 집계가 없습니다."
    }
   ],
   "currency": "KRW",
@@ -786,7 +794,7 @@
    "orders": 0,
    "range": "2026-12-01~2026-12-08"
   },
-  "note": "채널별(subId) 구분 집계가 없어 두 채널 수치를 나눠 보여줄 수 없습니다. 지금은 전체 합계만 0입니다.",
+  "note": "채널별(subId) 구분 집계가 없어 채널 수치를 나눠 보여줄 수 없습니다. 지금은 전체 합계만 0이고, 운영 채널은 유튜브 2개(오늘의 로켓특가·주방살림 픽)와 인스타그램 1개(@jachwi.pick.official)입니다.",
   "partner_id": "AF4925773",
   "periods": [
    {
@@ -1559,7 +1567,7 @@
  },
  "meta": {
   "as_of": "2026-12-10 11:20 KST",
-  "data_basis": "GitHub 11:20 기준본(Cozy Winter Cabin Vol.1~3·번들 4종 반영) + 11:0x KST 화면 실측 숫자. KDP Reports(This month, December)·Gumroad Analytics(2026.11.9~12.9)·Pinterest 분석(24시간 카드 못 읽음 → 기존값 유지)·YouTube Studio 3채널('내 채널' 이름+콘텐츠 제목 대조). 화면에 미표시된 항목은 키를 빼서 기존값 유지.",
+  "data_basis": "Firebase jstudio.json(12/10 09:00 점검본 기반) + Cozy Winter Cabin 5종 검로드 게시 결과 (12/10 11:20 KST) · Instagram @jachwi.pick.official 프로필·게시물 인사이트 실측(12/10 11:10 KST) · 11:0x KST KDP/Gumroad/Pinterest/YouTube 화면 실측 숫자로 갱신",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
   "updated_at": "2026-12-10T11:20:00+09:00"
@@ -1989,6 +1997,16 @@
     "detail": "KDP 주문 0·KENP 0·로열티 표시 안 됨 · Gumroad 이번 회차 읽기 실패(로그인 벽·브라우저 점유) · Pinterest 30일 노출 528·참여 9·클릭 0 · YouTube 주방살림 픽 구독자 109·28일 조회 4,934 / 오늘의 로켓특가 구독자 5·28일 조회 5,483·시청 110h / J STUDIO Stories 구독자 0·28일 조회 0",
     "time": "15:13",
     "title": "15시 점검 — 판매 0 유지 · YouTube 구독자 첫 집계"
+   },
+   {
+    "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드(Vol.1~3·번들·샘플) · 정산표 8행 추가 · KDP 대기열 2027-02-07·02-14 추가",
+    "time": "09:30",
+    "title": "컬러링북 새 시리즈 Fruit & Veggie Friends 1~3권 제작·출간 (1~3세)"
+   },
+   {
+    "detail": "KDP 8권 Live 유지·주문 0·KENP 0·$0 · Gumroad 조회 56(19:00과 동일)·상품 35개 · Pinterest 핀 43 · 24h 노출 42 · 7일 508 · 30일 508 · Stationery 5핀 누적 5 · YouTube 구독자 0·조회 0·$0 · 예약 6편 유지 · 고급 기능 영상 인증 검토 중 유지",
+    "time": "20:00",
+    "title": "20시 점검 — 판매 변동 없음(Gumroad 56 · 핀 24h 42/7일 508)"
    }
   ]
  },
@@ -3024,5 +3042,56 @@
   "note": "12/10 08:15 KST 회차: 3채널 '내 채널' 이름과 콘텐츠 제목 대조로 채널 확인. 로켓특가·주방살림 픽 누적 조회가 기존값과 일치(660·1,323)해 오독 없음. 쇼츠 조회수는 기존값보다 큰 경우만 갱신.",
   "residence_note": "수익 창출 거주 국가를 네 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST · 제이 : 로그 12/9 확인)",
   "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
+ },
+ "instagram": {
+  "as_of": "2026-12-10 11:10 KST",
+  "handle": "jachwi.pick.official",
+  "name": "자취살림 픽 | 가성비 쿠팡 꿀템",
+  "url": "https://www.instagram.com/jachwi.pick.official/",
+  "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
+  "bio": [
+   "🚀 삶의 질 올려주는 자취 & 살림 꿀템",
+   "📦 아침 로켓특가 & 저녁 살림 꿀템",
+   "👇 영상 속 상품은 아래 링크에서 한눈에!"
+  ],
+  "followers": 0,
+  "following": 0,
+  "posts": 1,
+  "reels_count": 1,
+  "links": [
+   {
+    "label": "오늘의 로켓특가 모음",
+    "short": "litt.ly/rocketdeal",
+    "url": "https://litt.ly/rocketdeal",
+    "state": "연결됨",
+    "note": "12/10 골드박스 겨울 케어 5종까지 최신 반영 확인"
+   },
+   {
+    "label": "주방살림 픽 모음",
+    "short": "litt.ly/kitchenpick",
+    "url": "https://litt.ly/kitchenpick",
+    "state": "연결됨",
+    "note": "12/9 설거지·싱크대 살림 5종까지 반영 확인"
+   }
+  ],
+  "reels": [
+   {
+    "title": "겨울 자취방 필수템, 오늘만 최대 69% 특가 ❄️",
+    "shortcode": "DgwBh3xspXG",
+    "url": "https://www.instagram.com/reels/DgwBh3xspXG/",
+    "date": "2026-12-10 10:56",
+    "views": null,
+    "likes": 0,
+    "comments": 1,
+    "saves": 0,
+    "shares": 0,
+    "caption": "겨울 자취방 필수템, 오늘만 최대 69% 특가 ❄️ · 5종(홈플래닛 초음파 가습기 4L 56%↓ 21,780원 · 다우니 퍼퓸 쥬얼 향기부스터 2개 33%↓ 22,900원 · 코멧 니트릴장갑 200매 69%↓ 11,490원 · 아이깨끗해 항균 폼 핸드솝 3개 60%↓ 11,880원 · 웰라쥬 히알루로닉 블루 앰플 100ml 47%↓ 14,830원) · 프로필 링크 안내 + 쿠팡 파트너스 문구 + 해시태그 12개",
+    "hashtags": 12,
+    "pinned_comment": "👉 오늘 특가 5종 링크는 프로필(@jachwi.pick.official) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "note": "첫 릴스 · 첫 댓글 작성 후 상단 고정 완료 · 조회수는 인사이트에서 아직 '--'(집계 전)"
+   }
+  ],
+  "note": "게시물 1편(첫 릴스) · 팔로워 0명에서 시작. 프로필 링크 2개 정상 연결. 조회·도달은 게시 직후라 인사이트가 아직 '--' 로, 다음 점검에서 숫자가 잡히면 채운다.",
+  "source": "instagram.com/jachwi.pick.official 프로필 · 게시물 인사이트 · litt.ly 링크 2건 실제 접속 확인 (2026-12-10 11:10 KST)"
  }
 }
