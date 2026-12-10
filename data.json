@@ -720,13 +720,13 @@
   },
   {
    "isbn": "",
-   "link": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-winter-cabin-free-sample",
    "name": "Cozy Winter Cabin 무료 샘플 5장",
-   "note": "$0+ · 7p 샘플 PDF 2.2MB 준비 완료 · 검로드 일일 상품 10개 한도(20:03 KST 해제) 후 공개",
+   "note": "$0+ · 7p 샘플 PDF 2.2MB · 커버 3장(미리보기 2) · 12/10 20:20 공개",
    "platform": "Gumroad",
    "price": "$0+",
    "sales": 0,
-   "status": "게시 대기",
+   "status": "Live",
    "views": 0
   },
   {
@@ -844,7 +844,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(12/10 19:01 KST, 2026.11.10~12.10) · Views 73 · Sales 1 은 $0 무료샘플(FREE Cozy Rooms Sample Pack)이라 유료 아님 → paid_sales 0 · Downloads 2 · Total $0 · 상품 55 전부 Published(1p 50 + 2p 5), Draft 0",
+  "note": "Gumroad Analytics(12/10 19:01 KST, 2026.11.10~12.10) · Views 73 · Sales 1 은 $0 무료샘플(FREE Cozy Rooms Sample Pack)이라 유료 아님 → paid_sales 0 · Downloads 2 · Total $0 · 상품 56 전부 Published(1p 51 + 2p 5), Draft 0 · 12/10 20:2x Cozy Winter Cabin 무료 샘플 `cozy-winter-cabin-free-sample` 공개(+1)",
   "paid_sales": 0,
   "products": [
    {
@@ -1487,13 +1487,13 @@
    },
    {
     "isbn": "",
-    "link": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-winter-cabin-free-sample",
     "name": "Cozy Winter Cabin 무료 샘플 5장",
-    "note": "$0+ · 7p 샘플 PDF 2.2MB 준비 완료 · 검로드 일일 상품 10개 한도(20:03 KST 해제) 후 공개",
+    "note": "$0+ · 7p 샘플 PDF 2.2MB · 커버 3장(미리보기 2) · 12/10 20:20 공개",
     "platform": "Gumroad",
     "price": "$0+",
     "sales": 0,
-    "status": "게시 대기",
+    "status": "Live",
     "views": 0
    },
    {
@@ -1508,7 +1508,7 @@
     "views": 0
    }
   ],
-  "products_count": 55,
+  "products_count": 56,
   "revenue_usd": 0.0,
   "views": 73
  },
@@ -1616,11 +1616,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-10 19:23 KST",
-  "data_basis": "Firebase jstudio.json(12/10 18:00 기준) + 19:00~19:25 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측(읽기 전용)",
+  "as_of": "2026-12-10 20:18 KST",
+  "data_basis": "Firebase jstudio.json(12/10 18:00 기준) + 19:00~19:25 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측(읽기 전용) · 12/10 20:2x Cozy Winter Cabin 무료 샘플 검로드 공개(kejinny.gumroad.com/l/cozy-winter-cabin-free-sample) · 핀터레스트 새 보드에 핀 1개 추가(총 63)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-10T19:24:31+09:00"
+  "updated_at": "2026-12-10T20:18:55+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -1628,9 +1628,9 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 29,
-  "note": "Pinterest Analytics @JSTUDIO1201 개요(12/10 19:03 KST) · 24시간(12.9~12.10) 노출 29·참여 0·아웃바운드 클릭 0·저장 0 · 총 핀 62(프로필 pin_count) · 30일 노출 578·참여 9·클릭 0·저장 0",
+  "note": "Pinterest Analytics @JSTUDIO1201 개요(12/10 19:03 KST) · 24시간(12.9~12.10) 노출 29·참여 0·아웃바운드 클릭 0·저장 0 · 총 핀 63(프로필 pin_count) · 30일 노출 578·참여 9·클릭 0·저장 0 · 12/10 20:2x Cozy Winter Cabin 무료 샘플 핀 1개 추가(보드 핀 5개)",
   "outbound_clicks_24h": 0,
-  "pins": 62,
+  "pins": 63,
   "saves_24h": 0
  },
  "schedule": {
@@ -2576,9 +2576,9 @@
  ],
  "summary": {
   "coloring_in_review": 0,
-  "coloring_live": 53,
+  "coloring_live": 54,
   "coloring_titles": 68,
-  "coloring_waiting": 15,
+  "coloring_waiting": 14,
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
