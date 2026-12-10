@@ -770,7 +770,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(12/10 10:06 KST, 2026.11.9~12.9) · Views 67 · Sales 1건은 $0 무료(FREE Cozy Rooms Sample Pack) → 유료 0 · Downloads 2 · Total $0 · 상품 50개 전부 Published(Draft 표기 없음)",
+  "note": "Gumroad Analytics(12/10 10:06 KST, 2026.11.9~12.9) · Views 67 · Sales 1건은 $0 무료(FREE Cozy Rooms Sample Pack) → 유료 0 · Downloads 2 · Total $0 · 상품 52개(12/10 10:25 Products 목록 실측: Published 51 + Unpublished 1 · 1~3세 그림동화 5권 12/9 공개, 5권 번들 12/10 10:2x 공개)",
   "paid_sales": 0,
   "products": [
    {
@@ -1355,9 +1355,20 @@
     "sales": 0,
     "status": "Live",
     "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/first-words-toddler-bundle",
+    "name": "First Words & Toddler Stories 5권 합본 번들",
+    "note": "5권 PDF 5개 55.9MB · 개별 대비 35% 할인 · 12/10 공개",
+    "platform": "Gumroad",
+    "price": "$12.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0
    }
   ],
-  "products_count": 50,
+  "products_count": 52,
   "revenue_usd": 0.0,
   "views": 67
  },
@@ -1404,11 +1415,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-10 10:00 KST",
-  "data_basis": "KDP Reports Dashboard(This month, December · 12/10 10:00 KST 확인)·Gumroad Analytics(2026.11.9~12.9)·Pinterest 분석 개요(지난 24시간 카드 전부 '–' → 데이터 불충분)·YouTube Studio 3채널('내 채널' 이름+콘텐츠 제목 대조) 화면 실측. 화면에 미표시된 항목은 키를 빼서 기존값 유지.",
+  "as_of": "2026-12-10 10:40 KST",
+  "data_basis": "KDP Reports Dashboard(This month, December · 12/10 10:00 KST 확인)·Gumroad Analytics(2026.11.9~12.9)·Pinterest 분석 개요(지난 24시간 카드 전부 '–' → 데이터 불충분)·YouTube Studio 3채널('내 채널' 이름+콘텐츠 제목 대조) 화면 실측. 화면에 미표시된 항목은 키를 빼서 기존값 유지. · 12/10 10:10~10:40 1~3세 5권 번들 검로드 공개($12.99·PDF 5개 55.9MB·상품 52개)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-10T10:25:35+09:00"
+  "updated_at": "2026-12-10T10:40:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
