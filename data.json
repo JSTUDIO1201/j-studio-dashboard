@@ -844,7 +844,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(12/11 06:00 KST, 2026.11.10~12.10 UTC) · Views 73 · Total revenue $0 · Downloads 2 · Sales 카드 1은 금액 $0 무료 상품 건이라 유료 판매 0 유지 · 상품 56개(1p 50 + 2p 6) 전부 Published, Draft 0",
+  "note": "Gumroad(12/11 07:05 KST, 2026.11.10~12.10) · Views 73 · Sales 카드 1건은 $0 무료(FREE Cozy Rooms Sample Pack, 11/30)라 유료 판매 0 · Total revenue $0 · Downloads 2 · 상품 56개 전부 Published, Draft 0",
   "paid_sales": 0,
   "products": [
    {
@@ -1610,25 +1610,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/11 06:00 KST, 탭 This month) · Orders 0 · KENP 0 · 'You have no sales to report.' · Estimated royalties 자물쇠로 금액 미표시 → 기존값 유지",
+  "reports_note": "KDP Reports(12/11 06:58 KST, 탭 This month) · Orders 0 · KENP 0 · 'You have no sales to report.' · Estimated royalties 'To see today's estimated royalties, choose your settings.' 로 금액 미표시 → 기존값 유지",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3) 2026-12-09 제작·EPUB 검증 통과, KDP 순번 21~25",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-11 06:10 KST",
+  "as_of": "2026-12-11 07:00 KST",
   "data_basis": "Firebase jstudio.json(12/11 05:05 기준) + 12/11 05:59~06:10 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측(읽기 전용)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-11T06:11:51+09:00"
+  "updated_at": "2026-12-11T07:11:35+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin",
   "clicks_24h": 0,
   "engagement_24h": 2,
-  "impressions_24h": 43,
-  "note": "Pinterest Analytics(12/11 06:00 KST) · 이번 화면 기간 헤더가 '지난 30일'(2026.11.10~12.10)이라 노출 601·참여도 9·클릭 0·저장 0 은 30일 값 → 24시간 값으로 쓰지 않고 기존값 유지 · 총 핀 수 화면 미표시(최대 50핀 표시) → 기존값 유지",
+  "impressions_24h": 44,
+  "note": "Pinterest Analytics(12/11 07:08 KST, 기간 '지난 24시간' 12/9~12/10) · 노출 44 · 아웃바운드 클릭 0 · 저장 0 · 총 핀 수는 프로필 화면이 비어 미확인 → 기존값(62) 유지 · 참고로 30일(11/10~12/10) 노출 602·참여 9",
   "outbound_clicks_24h": 0,
   "pins": 62,
   "saves_24h": 0
@@ -1849,19 +1849,24 @@
   ],
   "today": [
    {
+    "time": "07:09",
+    "title": "07시 점검 — 판매 0 유지",
+    "detail": "KDP 0 units·0 KENP · YouTube Stories 3회/0.1h · 로켓특가 28일 11회 · 주방살림 2.8h"
+   },
+   {
+    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 73·유료 0·무료 2·수익 $0·상품 56개 Published · Pinterest 24시간 값 미표시(화면 30일) → 기존 유지 · YouTube 구독자 0·조회 3/832/1963·시청 0.1/0.9/2.8h·쇼츠 4/5/9 감소 없음",
     "time": "06:11",
-    "title": "06시 점검 — 네 사이트 모두 변화 없음",
-    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 73·유료 0·무료 2·수익 $0·상품 56개 Published · Pinterest 24시간 값 미표시(화면 30일) → 기존 유지 · YouTube 구독자 0·조회 3/832/1963·시청 0.1/0.9/2.8h·쇼츠 4/5/9 감소 없음"
+    "title": "06시 점검 — 네 사이트 모두 변화 없음"
    },
    {
+    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 유료 0·무료 2·수익 $0 · Pinterest 24h 노출 43·클릭 0·저장 0 · YouTube 구독자 0/0/0 · 로켓 28일 832·노출 46 · Stories 공개 0편 · 주방 '—' 기존값 유지",
     "time": "05:11",
-    "title": "05시 점검 — 숫자 변동 없음",
-    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 유료 0·무료 2·수익 $0 · Pinterest 24h 노출 43·클릭 0·저장 0 · YouTube 구독자 0/0/0 · 로켓 28일 832·노출 46 · Stories 공개 0편 · 주방 '—' 기존값 유지"
+    "title": "05시 점검 — 숫자 변동 없음"
    },
    {
+    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 73·유료 0·무료 2·상품 56 Published · Pinterest 24h 노출 43·클릭 0·저장 0 · YouTube Stories 0/로켓특가 28일 832/주방살림 픽 1.9천, 전부 미수익화",
     "time": "04:07",
-    "title": "04시 점검 — 판매·유입 그대로",
-    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 73·유료 0·무료 2·상품 56 Published · Pinterest 24h 노출 43·클릭 0·저장 0 · YouTube Stories 0/로켓특가 28일 832/주방살림 픽 1.9천, 전부 미수익화"
+    "title": "04시 점검 — 판매·유입 그대로"
    },
    {
     "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 73·유료 0·무료 2·상품 56 Published · Pinterest 24h 노출 43·클릭 0·저장 0 · YouTube Stories 0/로켓특가 832/주방살림 픽 1.9천, 전부 미수익화",
@@ -2042,16 +2047,11 @@
     "detail": "KDP Orders 0·KENP 0·로열티 표시 없음 · Gumroad 30일 views 67·유료 0·무료 2·상품 45 전부 게시 · Pinterest 24h 노출 18·클릭 0·저장 0(30일 542) · YouTube 주방살림 28일 1,188·1.9h·누적 1,305, 로켓 28일 317·0.4h·누적 653 (Stories 28일은 권한 오류로 기존 유지)",
     "time": "14:30",
     "title": "14시 점검 — KDP·Gumroad·Pinterest 실측, YouTube 3채널 재확인 반영"
-   },
-   {
-    "detail": "KDP 주문 0·KENP 0·로열티 표시 없음 · Gumroad 30일 조회 67·유료 판매 0·무료 다운로드 2·상품 45개 전부 게시 · Pinterest 24h 노출 18·클릭 0·저장 0 · YouTube 주방살림 값 불일치로 미반영",
-    "time": "13:12",
-    "title": "13시 점검 — KDP·Gumroad·Pinterest 읽음, YouTube 일부 미반영"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-11 06:10 KST",
+  "as_of": "2026-12-11 07:00 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2590,14 +2590,14 @@
   "next_kdp_date": "2026-12-13 (일) 09:00 KST",
   "next_kdp_items": "포근한 숲속 Vol. 2·3 (12/13) · Cats&Dogs Vol. 1·2 (12/20) · Cats&Dogs Vol.3·빵집 Vol.1 (12/27) · 빵집 Vol.2·3 (2027-01-03) · 아기 동물·탈것 Vol.1·2 (01-10) · Vol.3 (01-17) · Fruit & Veggie Friends Vol.1 (2027-02-07) · Vol.2·3 (02-14) · Cozy Ocean Friends Vol.1·2 (2027-02-21) · Vol.3 (02-28) · 1~3세 첫 영어 그림동화 5권(순번 21~25)은 기존 대기열 뒤에 편성 · Cozy Winter Cabin Vol.1 (2027-02-28) · Vol.2·3 (03-07)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 43,
+  "pinterest_impressions_24h": 44,
   "storybooks_in_review": 0,
   "storybooks_live": 4,
   "storybooks_total": 25,
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-11 06:10 KST",
+  "as_of": "2026-12-11 07:00 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -2784,7 +2784,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/11 06:05 KST, 채널 전환 실측·영상 제목 2개 대조) · 구독자 0 · 누적 조회 3 · 28일 조회 3 · 시청 0.1h · 쇼츠 4개(감소 없음) · 노출·수익 '데이터 불충분'",
+     "note": "J STUDIO Stories(12/11 06:59 KST, 채널 전환 실측·동화 제목 대조) · 구독자 0 · 누적 조회 3 · 28일 조회 3 · 시청 0.1h · 노출·수익 '데이터 불충분' → 기존값 유지 · 쇼츠 4개 유지",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -2957,7 +2957,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/11 06:05 KST, 채널 전환 실측·영상 제목 2개 대조) · 구독자 0 · 누적 조회 832 · 28일 조회 832 · 시청 0.9h · 쇼츠 5개(감소 없음) · 노출·수익 '데이터 불충분'",
+     "note": "오늘의 로켓특가(12/11 06:59 KST, 채널 전환 실측·로켓특가 제목 대조) · 구독자 0 · 28일 조회는 화면 11로 나왔으나 기존 832 유지(누적 14 표기는 기존 832와 모순 — 오독 의심이라 덮지 않음) · 시청 0.9h 유지 · 노출·수익 데이터 불충분 → 기존값 유지 · 쇼츠 5개 유지",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3073,7 +3073,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/11 06:05 KST, 채널 전환 실측·영상 제목 2개 대조 · 전환 중 '제이 : 로그'가 한 번 열려 확인 후 재전환) · 구독자 0 · 누적 조회 1.9천(기존 1963 유지) · 시청 2.8h · 쇼츠 9개(감소 없음) · 노출·수익 '데이터 불충분'",
+     "note": "주방살림 픽(12/11 06:59 KST, 채널 전환 실측·주방꿀템 제목 대조) · 구독자 0 · 누적 1.9천(기존 1963 유지) · 시청 2.8h · 노출·수익 '데이터 불충분' → 기존값 유지 · 쇼츠 9개 유지",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
