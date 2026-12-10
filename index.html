@@ -168,7 +168,7 @@ main{padding:14px 14px 10px}
 .yt-note{color:var(--muted)}
 .yt-views{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
 .vline b{color:var(--ink);font-weight:700}
-/* 유튜브 4채널 하위 탭 (🎬 제이 : 로그 · 📚 J STUDIO Stories · 🚀 오늘의 로켓특가 · 🍳 주방살림 픽) */
+/* 유튜브 5채널 하위 탭 (🎬 제이 : 로그 · 📚 J STUDIO Stories · 🚀 오늘의 로켓특가 · 🍳 주방살림 픽 · 🏮 작은방 무드연구소) */
 .link[data-goto]{cursor:pointer}
 .yt-tabs{display:flex;gap:7px;overflow-x:auto;padding:1px 1px 3px;margin:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .yt-tabs::-webkit-scrollbar{display:none}
@@ -571,7 +571,7 @@ function ytMiniRows(ys){
   html += '</div>';
   return html;
 }
-/* 요약 탭 카드 — 4개 채널 합산 + 채널별 미니 요약 */
+/* 요약 탭 카드 — 5개 채널 합산 + 채널별 미니 요약 */
 function ytSummaryCard(d){
   var ys = ytStats(d);
   var a = ys.agg;
@@ -618,7 +618,7 @@ function ytAuthCard(s){
 function ytVidRows(ch){
   var rows = '';
   (ch.videos || []).forEach(function(v){
-    rows += '<div class="row"><div class="vol">Vol.' + esc(v.vol) + '</div><div class="body">';
+    rows += '<div class="row">' + (v.vol ? '<div class="vol">Vol.' + esc(v.vol) + '</div>' : '') + '<div class="body">';
     rows += '<div class="title">' + esc(v.title) + '</div>';
     if (v.book_status) rows += '<div class="concept">' + esc(v.book_status) + '</div>';
     [['full','풀영상'], ['shorts','쇼츠']].forEach(function(pair){
@@ -783,8 +783,8 @@ function ytChannelBody(s){
   html += ytAuthCard(s);
 
   if (ch.videos && ch.videos.length) {
-    html += '<div class="sect">동화책별 영상 · 예약 현황<em>예약 ' + s.counts.sched + ' · 업로드 대기 ' + s.counts.wait + '</em></div><div class="card">' + ytVidRows(ch) + '</div>';
-    html += ytExpandBlock(ch, 'full', '풀영상', 3, 2);
+    html += '<div class="sect">' + (ch.kind === 'story' ? '동화책별 영상' : '영상') + ' · 예약 현황<em>예약 ' + s.counts.sched + ' · 업로드 대기 ' + s.counts.wait + '</em></div><div class="card">' + ytVidRows(ch) + '</div>';
+    html += ytExpandBlock(ch, 'full', ch.kind === 'story' ? '풀영상' : '영상', 3, 2);
     html += ytExpandBlock(ch, 'shorts', '쇼츠', 3, 2);
   } else if (ytParts(ch).length) {
     html += ytExpandBlock(ch, 'shorts', '쇼츠', 5, 3);
