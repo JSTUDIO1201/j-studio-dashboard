@@ -1617,10 +1617,10 @@
  },
  "meta": {
   "as_of": "2026-12-11 10:00 KST",
-  "data_basis": "Firebase jstudio.json(12/11 09:00 기준) + 12/11 09:59~10:24 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측(읽기 전용)",
+  "data_basis": "Firebase jstudio.json(12/11 09:00 기준) + 12/11 09:59~10:24 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측(읽기 전용) · 10:47 KST 1권 Bella 재제작본(풀영상 FSKbRjxYDH4·쇼츠 UkuE3XAD6Ao) 교체 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-11T10:26:19+09:00"
+  "updated_at": "2026-12-11T10:47:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2809,11 +2809,12 @@
      {
       "date": "2026-12-12",
       "likes": 0,
-      "note": "12/10 08:08 KST 콘텐츠 목록(풀영상 12/11 예약) · 조회수 0 · Shorts 공개일 미표시(기존값 유지)",
+      "note": "12/11 Bella 음성 재제작본 교체 · 25.0초 · 풀영상 12/11 09:30 공개",
       "status": "예약됨",
       "title": "The First Snowflake ❄️ | Pip and the Cozy Forest Blanket #Shorts #BedtimeStory",
-      "video_id": "",
-      "views": 0
+      "video_id": "UkuE3XAD6Ao",
+      "views": 0,
+      "url": "https://youtube.com/shorts/UkuE3XAD6Ao"
      },
      {
       "date": "2026-12-19",
@@ -2851,9 +2852,11 @@
       "book_status": "KDP Live",
       "full": {
        "date": "2026-12-11 09:30",
-       "note": "영어·한국어 자막 · 4:10",
-       "status": "예약",
-       "views": 0
+       "note": "Bella 내레이션 + 배역별 목소리(Duri·Gabby·Munni·Bill) · 영어·한국어 자막 · 새 썸네일 · AI 사용 표시 · 4:18",
+       "status": "공개",
+       "views": 0,
+       "url": "https://youtu.be/FSKbRjxYDH4",
+       "video_id": "FSKbRjxYDH4"
       },
       "shorts": {
        "date": "2026-12-12 09:30",
