@@ -1773,25 +1773,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/11 20:59 KST) · This month 탭 · Orders 0 · KENP 0 · Estimated royalties 잠금('To see today's estimated royalties, choose your settings.') · 화면에 기준일/갱신 시각 표시 없음",
+  "reports_note": "KDP Reports(12/11 21:00 KST) · This month 탭 · Orders 0 · KENP 0 · Estimated royalties 잠금('To see today's estimated royalties, choose your settings.') · 화면에 기준일/갱신 시각 표시 없음",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 검로드 판매중지 완료(12/11) → KDP 전자책 대기. 주간 한도(포맷별 2권, 일요일 09:00 KST 해제)에 맞춰 매주 일요일 09:20 유아용 1권+아동용 1권씩 출간 → Goodnight, Sleepy Bunny(12/13) · Moo, Woof, Hello!(12/20) · Where Is the Red Ball?(12/27) · Beep, Honk, Zoom!(2027-01-03) · Yum, Yum, Fruit!(2027-01-10)",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-11 21:05 KST",
-  "data_basis": "Firebase jstudio.json(12/11 19:15 기준) + 12/11 20:00~20:19 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · KDP 0/0 유지(로열티 'choose your settings' 잠금) · Gumroad Views 77 동일·유료 0·상품 61(게시 55·중지 6) · Pinterest 24시간 노출 76·클릭 0·저장 0(7일 534·30일 609), 프로필 총 핀 수 화면 미표시로 기존 유지 · YouTube 3채널 전환 확인(stories 28일 9회·노출 16·Shorts 5편 / rocket 28일 973·노출 53 / kitchen 28일 1,976·노출 290)",
+  "as_of": "2026-12-11 22:10 KST",
+  "data_basis": "Firebase jstudio.json(12/11 21:05 기준) + 12/11 21:00~21:10 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · KDP 0/0 유지(로열티 'choose your settings' 잠금) · Gumroad Views 77 동일·유료 0·다운 2·상품 61(게시 55·중지 6) · Pinterest 24시간 노출 73·클릭 0·저장 0(7일 536·30일 609), 프로필 총 핀 수 화면 미표시로 기존 유지 · YouTube 3채널 전환 확인했으나 stories·rocket 지표 화면 판독 실패, kitchen 은 '1.9천' 축약 표기만 확인 → 채널 숫자는 기존값 유지",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-11T21:11:25+09:00"
+  "updated_at": "2026-12-11T22:12:34+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 2,
-  "impressions_24h": 74,
-  "note": "Pinterest Analytics(12/11 21:02 KST, J STUDIO @JSTUDIO1201) · 지난 24시간(12/10~12/11) 노출 74·아웃바운드 클릭 0·저장 0 · 7일(12/4~12/11) 노출 536 · 30일(11/11~12/11) 노출 667 · 프로필 총 핀 수 화면 미표시(프로필 본문 빈 화면)로 기존 값 유지",
+  "impressions_24h": 73,
+  "note": "Pinterest Analytics(12/11 21:03 KST, J STUDIO @JSTUDIO1201) · 지난 24시간(12/10~12/11) 노출 73·아웃바운드 클릭 0·저장 0 · 7일(12/4~12/11) 노출 536 · 30일(11/10~12/10) 노출 609·참여 9 · 프로필 총 핀 수 화면 미표시로 기존 값 유지",
   "outbound_clicks_24h": 0,
   "pins": 68,
   "saves_24h": 0
@@ -2012,6 +2012,11 @@
   ],
   "today": [
    {
+    "time": "22:12",
+    "title": "22시 점검 — 판매 0 유지, Pinterest 24시간 노출 73",
+    "detail": "KDP units 0·KENP 0·로열티 잠금 / Gumroad Views 77·유료 0·다운 2·상품 61(게시 55) / Pinterest 24시간 노출 73·클릭 0·저장 0 (7일 536·30일 609) / YouTube stories·rocket 지표 판독 실패·kitchen 28일 1.9천·시청 2.9h (기존값 유지)"
+   },
+   {
     "time": "21:11",
     "title": "21시 점검 — KDP·Gumroad·Pinterest·YouTube 확인",
     "detail": "KDP 0 units/0 KENP/$0(로열티 잠금) · Gumroad Views 77·유료 0·다운 2·$0·상품 61(게시 55) · Pinterest 24h 노출 74·클릭 0·저장 0 · YouTube stories 전체 9·28일 9, rocket·kitchen 기존값 유지"
@@ -2205,16 +2210,11 @@
     "detail": "KDP units 0·KENP 0 / Gumroad Views 68·유료 0·무료 다운 2·상품 55 / Pinterest 24h 노출 34 / YT Stories 누적 3·Rocket 660·Kitchen 약 1.3천",
     "time": "12:15",
     "title": "12시 점검 — 판매 0 유지, 구독자 변화 없음"
-   },
-   {
-    "detail": "KDP 0/0/로열티 미표시 · Gumroad 67/유료0/무료2/$0 · Pinterest 30일 558·참여9·24h 못읽음 · YouTube 구독0, 누적 3/660/1,323 · 로켓 12/10 쇼츠 107회·주방 설거지 473회",
-    "time": "11:20",
-    "title": "11시 점검 — 4사이트 읽음, 큰 변동 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-11 21:05 KST",
+  "as_of": "2026-12-11 22:10 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2759,14 +2759,14 @@
   "next_kdp_date": "2026-12-13 (일) 09:20 KST",
   "next_kdp_items": "유아용 Goodnight, Sleepy Bunny + 아동용 5권 The Little Sea Turtle’s Starlight Swim (12/13) · 유아용 Moo, Woof, Hello! + 아동용 6권 (12/20) · 유아용 Where Is the Red Ball? + 아동용 7권 (12/27) · 유아용 Beep, Honk, Zoom! + 아동용 8권 (2027-01-03) · 유아용 Yum, Yum, Fruit! + 아동용 9권 (2027-01-10) · 이후 아동용 10~20권과 컬러링북 대기열이 주 2권 한도를 나눠 씀",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 74,
+  "pinterest_impressions_24h": 73,
   "storybooks_in_review": 0,
   "storybooks_live": 4,
   "storybooks_total": 25,
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-11 21:05 KST",
+  "as_of": "2026-12-11 22:10 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3409,7 +3409,7 @@
     "url": "https://www.youtube.com/@주방살림픽"
    }
   ],
-  "note": "12/11 17:15~17:35 KST J STUDIO Stories 4편 일괄 처리 — 1~3세 1편 《Goodnight, Sleepy Bunny》 Gabby v4(1:35) 공개(https://youtu.be/2gq02Lq3rIo), 2화 《Goodnight, Little Cozy Room》 Gabby(4:53) 12/18 예약(https://youtu.be/Qfpz-Eo-lNc), 쇼츠 2편 12/16·12/19 예약. 한/영 자막·AI 표시·재생목록·삭제까지 완료. 두 책 전자책 QR도 새 URL로 교체(2권 KDP 심사 제출).",
+  "note": "12/11 21:05~21:10 KST YouTube Studio 3채널 전환 확인(내 채널 이름 대조 완료, 김제이·시즌별 선물창고가 잘못 열린 경우 값 버리고 재시도) · 주방살림 픽만 전 항목 판독: 구독자 0·누적 1.9천·28일 1.9천·시청 2.9h·미수익화(자격 구독자 0/500·업로드 3/3·시청 0/3,000h·Shorts 0/300만) · J STUDIO Stories·오늘의 로켓특가는 구독자 0·미수익화만 확인되고 28일 조회·노출·시청·누적을 화면에서 끝까지 읽지 못해 기존값 유지 · Shorts 목록은 주방살림 픽 10편(공개 5·예약 5) 확인, 조회수가 기존 기록과 1~9회 차이(목록 표 vs 인사이트)여서 기존값 유지",
   "residence_note": "수익 창출 거주 국가를 네 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST · 제이 : 로그 12/9 확인)",
   "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
  }
