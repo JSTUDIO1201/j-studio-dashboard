@@ -1779,11 +1779,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-12 00:05 KST",
-  "data_basis": "Firebase jstudio.json(12/11 21:05 기준) + 12/11 21:00~21:10 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · KDP 0/0 유지(로열티 'choose your settings' 잠금) · Gumroad Views 77 동일·유료 0·다운 2·상품 61(게시 55·중지 6) · Pinterest 24시간 노출 73·클릭 0·저장 0(7일 536·30일 609), 프로필 총 핀 수 화면 미표시로 기존 유지 · YouTube 3채널 전환 확인했으나 stories·rocket 지표 화면 판독 실패, kitchen 은 '1.9천' 축약 표기만 확인 → 채널 숫자는 기존값 유지 · 12/11 22:38 작은방 무드연구소 3편(zTebsWjr_rY) 업로드·조회수 갱신 반영",
+  "as_of": "2026-12-12 00:11 KST",
+  "data_basis": "Firebase jstudio.json(12/11 21:05 기준) + 12/11 21:00~21:10 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · KDP 0/0 유지(로열티 'choose your settings' 잠금) · Gumroad Views 77 동일·유료 0·다운 2·상품 61(게시 55·중지 6) · Pinterest 24시간 노출 73·클릭 0·저장 0(7일 536·30일 609), 프로필 총 핀 수 화면 미표시로 기존 유지 · YouTube 3채널 전환 확인했으나 stories·rocket 지표 화면 판독 실패, kitchen 은 '1.9천' 축약 표기만 확인 → 채널 숫자는 기존값 유지 · 12/11 22:38 작은방 무드연구소 3편(zTebsWjr_rY) 업로드·조회수 갱신 반영 · 12/12 유튜브 5채널 영상별 조회수·좋아요를 YouTube Data API v3 실측으로 갱신(views_total 을 영상별 합으로 통일 — stories 9→13·rocket 973→960·kitchen 1,963→2,033·mood 33→38), kitchen 48시간 값을 누적 자리에 넣은 오기 정정(560→551), stories vol1 쇼츠 공개→12/12 09:30 예약 정정, stories vol3·vol4 와 쇼츠 2편의 빈 video_id/url 채움",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-12T00:05:14+09:00"
+  "updated_at": "2026-12-12T00:11:12+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2766,7 +2766,7 @@
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-12 00:05 KST",
+  "as_of": "2026-12-12 00:11 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -2813,7 +2813,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "제이 : 로그(12/9 18:52~18:56 KST, '채널 전환'에서 제이 : 로그 선택해 실측) · 콘텐츠 0편 · 총 구독자 1명(28일 신규 0) · 28일 조회 0회 · 시청 0.0h · 48시간 조회 0회 · 썸네일 노출은 '데이터 불충분'(측정 전)이라 0으로 둠 · 수익 표시 없음",
+     "note": "제이 : 로그(2026-12-12 00:11 KST, YouTube Data API v3 실측) · 콘텐츠 0편 · 총 구독자 1명 · 조회 0회(영상별 합 0회 = 채널 통계 0회) · 28일 0회 · 48시간 0회(12/9 스튜디오) · 썸네일 노출은 '데이터 불충분'이라 0으로 둠 · 수익 표시 없음",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 1,
@@ -2866,13 +2866,13 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "작은방 무드연구소(12/11 22:45 KST, YouTube API·Studio 실측) · 구독자 1 · 공개 영상 3편 (1편 dGD5iDCcX60 26회 · 2편 9rOTm8DluSg 7회 · 3편 zTebsWjr_rY 0회) · 28일 조회 37 · 시청 1.2h · 1단계 표준만 사용 설정(맞춤 썸네일·15분 초과 불가)",
+     "note": "작은방 무드연구소(2026-12-12 00:11 KST, YouTube Data API v3 실측) · 구독자 1 · 공개 3편 dGD5iDCcX60 30회·좋아요 2 · 9rOTm8DluSg 7회·좋아요 1 · zTebsWjr_rY 1회 · 영상별 합 38회(채널 통계 카드는 25회로 집계 지연) · 28일 38회 · 48시간 38회(12/11 22:45 스튜디오) · 시청 1.2h · 1단계 표준만 사용 설정",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 1,
-     "views_28d": 37,
+     "views_28d": 38,
      "views_48h": 38,
-     "views_total": 33,
+     "views_total": 38,
      "watch_hours": 1.2
     },
     "name": "작은방 무드연구소",
@@ -2886,11 +2886,11 @@
       "full": {
        "date": "2026-12-11 22:38",
        "likes": 0,
-       "note": "13분 58초 · 눈 내리는 겨울 한옥·귀싸개 쓴 한복 소녀 일러스트(카메라 완전 고정) · Suno Premier 사극풍 국악 8곡(가야금·거문고·해금·대금, 드럼·피아노 제외) 3.5초 크로스페이드 · loudnorm -14 LUFS/TP -1.5/LRA 7.1 · 396.9MB 원본(1920×1080 24fps · 3.5Mbps) YouTube API 업로드 · AI 사용 '예' 설정 · 트랙 00:00/01:44/03:27/05:12/06:57/08:41/10:25/12:09",
+       "note": "13분 58초 · 눈 내리는 겨울 한옥·귀싸개 쓴 한복 소녀 일러스트(카메라 완전 고정) · Suno Premier 사극풍 국악 8곡(가야금·거문고·해금·대금, 드럼·피아노 제외) 3.5초 크로스페이드 · loudnorm -14 LUFS/TP -1.5/LRA 7.1 · 396.9MB 원본(1920×1080 24fps · 3.5Mbps) YouTube API 업로드 · AI 사용 '예' 설정 · 트랙 00:00/01:44/03:27/05:12/06:57/08:41/10:25/12:09 · 12/12 00:11 KST API 실측 1회 · 좋아요 0",
        "status": "공개",
        "url": "https://youtu.be/zTebsWjr_rY",
        "video_id": "zTebsWjr_rY",
-       "views": 0
+       "views": 1
       },
       "status": "공개",
       "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 눈밭에 홀로 선 겨울 한복 소녀, 듣다 보면 전생이 떠오르는 애절한 사극풍 국악 연주",
@@ -2901,8 +2901,8 @@
       "date": "2026-12-10",
       "full": {
        "date": "2026-12-10 18:38",
-       "likes": 0,
-       "note": "14분 04초 · 봄날 한옥·벚꽃 일러스트(카메라 완전 고정) · Suno Premier 국악 5곡(가야금·대금·해금·피아노) 3.5초 크로스페이드 · loudnorm -14 LUFS/TP -1.5/LRA 6.7 · 474.8MB 원본(1920×1080 24fps · 4.7Mbps) YouTube API 업로드 · AI 사용 '예' 설정 · 트랙 00:00/02:49/05:36/08:25/11:14",
+       "likes": 1,
+       "note": "14분 04초 · 봄날 한옥·벚꽃 일러스트(카메라 완전 고정) · Suno Premier 국악 5곡(가야금·대금·해금·피아노) 3.5초 크로스페이드 · loudnorm -14 LUFS/TP -1.5/LRA 6.7 · 474.8MB 원본(1920×1080 24fps · 4.7Mbps) YouTube API 업로드 · AI 사용 '예' 설정 · 트랙 00:00/02:49/05:36/08:25/11:14 · 12/12 00:11 KST API 실측 7회 · 좋아요 1",
        "status": "공개",
        "url": "https://youtu.be/9rOTm8DluSg",
        "video_id": "9rOTm8DluSg",
@@ -2917,12 +2917,12 @@
       "date": "2026-12-10",
       "full": {
        "date": "2026-12-10 18:17",
-       "likes": 0,
-       "note": "14분 01초 · 비트 없는 국악 9곡 플레이리스트 · 400MB 원본(418,575,335바이트 · 1920×1080 24fps · 3.78Mbps)을 유튜브 API로 업로드 · 12/10 18:17 KST 공개 · 압축본(AE1rh4lif1I) 삭제 후 고화질 재업로드 · 조회 0(18:18 기준) · 1080p HD 재생 확인(18:20)",
+       "likes": 2,
+       "note": "14분 01초 · 비트 없는 국악 9곡 플레이리스트 · 400MB 원본(418,575,335바이트 · 1920×1080 24fps · 3.78Mbps)을 유튜브 API로 업로드 · 12/10 18:17 KST 공개 · 압축본(AE1rh4lif1I) 삭제 후 고화질 재업로드 · 조회 0(18:18 기준) · 1080p HD 재생 확인(18:20) · 12/12 00:11 KST API 실측 30회 · 좋아요 2",
        "status": "공개",
        "url": "https://youtu.be/dGD5iDCcX60",
        "video_id": "dGD5iDCcX60",
-       "views": 26
+       "views": 30
       },
       "status": "공개",
       "title": "괜히 마음 아련해지는 밤, 비 오는 한옥 처마 아래 듣는 사극풍 국악 연주곡 모음 [Playlist] | 가야금·해금",
@@ -2969,13 +2969,13 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/12 00:05 KST, '내 채널 J STUDIO Stories' 확인) · 총 구독자 0 · 28일 조회 9 · 시청 0.2h · 28일 썸네일 노출·전체 기간 조회 화면 미표시로 기존 값 유지 · 수익 창출 자격요건 미충족 · 공개 2편(Goodnight, Sleepy Bunny 8회 · Pip and the Cozy Forest Blanket 2회)",
+     "note": "J STUDIO Stories(2026-12-12 00:11 KST, YouTube Data API v3 실측) · 구독자 0 · 공개 2편 (Pip and the Cozy Forest Blanket FSKbRjxYDH4 2회·좋아요 1 · Goodnight, Sleepy Bunny 2gq02Lq3rIo 8회) · 예약 8편 · 영상별 조회 합 13회(예약 편에 찍힌 1·2회 포함) · 28일 13회 · 스튜디오 '전체 기간 총 조회' 카드는 12/11 21:0x 기준 9회로 지연 표시 · 48시간 3회(같은 시각 스튜디오) · 옛 버전 3편(GeljEVNbNdA·PpVgAmoVfFg·ZPInpmk4eZ4)은 삭제돼 영상별 합에 없음",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
-     "views_28d": 9,
+     "views_28d": 13,
      "views_48h": 3,
-     "views_total": 9,
+     "views_total": 13,
      "watch_hours": 0.2
     },
     "name": "J STUDIO Stories",
@@ -2996,41 +2996,45 @@
     "residence": "대한민국",
     "shorts": [
      {
-      "date": "2026-12-12",
+      "date": "2026-12-12 09:30",
       "likes": 0,
       "note": "12/11 Bella 음성 재제작본 교체 · 25.0초 · 풀영상 12/11 09:30 공개",
-      "status": "예약됨",
+      "status": "예약",
       "title": "The First Snowflake ❄️ | Pip and the Cozy Forest Blanket #Shorts #BedtimeStory",
       "url": "https://youtube.com/shorts/UkuE3XAD6Ao",
       "video_id": "UkuE3XAD6Ao",
       "views": 0
      },
      {
-      "date": "2026-12-19",
+      "date": "2026-12-19 09:30",
       "likes": 0,
       "note": "12/10 08:08 KST 인사이트 28일 조회 '—'·노출 3·클릭률 0% · 풀영상 12/18 예약 · Shorts 공개일 미표시(기존값 유지)",
-      "status": "예약됨",
+      "status": "예약",
       "title": "The Blanket Fort 🧸 | Goodnight, Little Cozy Room #Shorts #BedtimeStory",
-      "video_id": "",
-      "views": 0
+      "video_id": "MAQ93w3HVX0",
+      "views": 0,
+      "url": "https://youtube.com/shorts/MAQ93w3HVX0"
      },
      {
       "avg_view_pct": 33.3,
-      "date": "2026-12-26",
+      "date": "2026-12-26 09:30",
       "likes": 0,
       "note": "12/10 08:08 KST 인사이트 28일 조회 2·노출 3·클릭률 33.3% · 풀영상 12/25 예약 · Shorts 공개일 미표시(기존값 유지)",
-      "status": "예약됨",
+      "status": "예약",
       "title": "Warm Cinnamon Buns 🥐 | Pippin's Snowy Morning Bakery #Shorts #BedtimeStory",
-      "video_id": "",
-      "views": 2
+      "video_id": "zHrObUimuQc",
+      "views": 2,
+      "url": "https://youtube.com/shorts/zHrObUimuQc"
      },
      {
-      "date": "2027-01-02",
+      "date": "2027-01-02 09:30",
       "likes": 0,
       "note": "12/10 08:08 KST 콘텐츠 목록(풀영상 2027-01-01 예약) · 조회수 0 · Shorts 공개일 미표시(기존값 유지)",
-      "status": "예약됨",
+      "status": "예약",
       "title": "Two Little Walkers 🐾 | Milo & Coco's Cozy Day #Shorts #BedtimeStory",
-      "views": 0
+      "views": 0,
+      "video_id": "r5WRiat_nbw",
+      "url": "https://youtube.com/shorts/r5WRiat_nbw"
      }
     ],
     "tagline": "동화책 낭독 · 풀영상과 세로 쇼츠",
@@ -3046,15 +3050,17 @@
        "status": "공개",
        "url": "https://youtu.be/FSKbRjxYDH4",
        "video_id": "FSKbRjxYDH4",
-       "views": 0
+       "views": 2,
+       "likes": 1
       },
       "shorts": {
-       "date": "2026-12-11 10:18",
+       "date": "2026-12-12 09:30",
        "note": "The First Snowflake 세로 쇼츠 · 12/11 10:18 KST 공개(API 조회로 확인) · 풀영상 FSKbRjxYDH4 연결",
-       "status": "공개",
+       "status": "예약",
        "url": "https://youtu.be/UkuE3XAD6Ao",
        "video_id": "UkuE3XAD6Ao",
-       "views": 0
+       "views": 0,
+       "likes": 0
       },
       "status": "공개",
       "title": "Pip and the Cozy Forest Blanket",
@@ -3070,7 +3076,8 @@
        "status": "예약",
        "url": "https://youtu.be/Qfpz-Eo-lNc",
        "video_id": "Qfpz-Eo-lNc",
-       "views": 0
+       "views": 0,
+       "likes": 0
       },
       "shorts": {
        "date": "2026-12-19 09:30",
@@ -3078,7 +3085,8 @@
        "status": "예약",
        "url": "https://youtu.be/MAQ93w3HVX0",
        "video_id": "MAQ93w3HVX0",
-       "views": 0
+       "views": 0,
+       "likes": 0
       },
       "title": "Goodnight, Little Cozy Room",
       "vol": 2
@@ -3089,13 +3097,19 @@
        "date": "2026-12-25 09:30",
        "note": "영어·한국어 자막 · 썸네일 적용 · 4:37",
        "status": "예약",
-       "views": 1
+       "views": 1,
+       "video_id": "K5nIHSJN2AA",
+       "url": "https://youtu.be/K5nIHSJN2AA",
+       "likes": 0
       },
       "shorts": {
        "date": "2026-12-26 09:30",
        "note": "풀영상 관련 동영상 연결",
        "status": "예약",
-       "views": 2
+       "views": 2,
+       "video_id": "zHrObUimuQc",
+       "url": "https://youtu.be/zHrObUimuQc",
+       "likes": 0
       },
       "title": "Pippin’s Snowy Morning Bakery",
       "vol": 3
@@ -3107,14 +3121,20 @@
        "note": "12/9 09:05 KST 콘텐츠 목록: 예약됨 2027. 1. 1. · 조회수 0",
        "planned": true,
        "status": "예약",
-       "views": 0
+       "views": 0,
+       "video_id": "eMaZgTDjU5c",
+       "url": "https://youtu.be/eMaZgTDjU5c",
+       "likes": 0
       },
       "shorts": {
        "date": "2027-01-02 09:30",
        "note": "12/9 09:05 KST 콘텐츠 목록 기준 예약 상태",
        "planned": true,
        "status": "예약",
-       "views": 0
+       "views": 0,
+       "video_id": "r5WRiat_nbw",
+       "url": "https://youtu.be/r5WRiat_nbw",
+       "likes": 0
       },
       "title": "Milo & Coco’s Cozy Day",
       "vol": 4
@@ -3128,7 +3148,8 @@
        "status": "공개",
        "url": "https://youtu.be/2gq02Lq3rIo",
        "video_id": "2gq02Lq3rIo",
-       "views": 0
+       "views": 8,
+       "likes": 0
       },
       "series": "First Words & Toddler Stories (Ages 1–3)",
       "shorts": {
@@ -3137,7 +3158,8 @@
        "status": "예약",
        "url": "https://youtu.be/RnGClKp-hzc",
        "video_id": "RnGClKp-hzc",
-       "views": 0
+       "views": 0,
+       "likes": 0
       },
       "status": "공개",
       "title": "Goodnight, Sleepy Bunny",
@@ -3185,13 +3207,13 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/12 00:05 KST, '내 채널 오늘의 로켓특가' 확인) · 총 구독자 0 · 28일 조회 973회 · 시청·노출 화면 미표시로 기존 값 유지 · 수익 창출 자격요건 미충족",
+     "note": "오늘의 로켓특가(2026-12-12 00:11 KST, YouTube Data API v3 실측) · 구독자 0 · 공개 6편 69·169·78·397·117·130회 = 합 960회(채널 통계 960회와 일치) · 28일 조회도 960회로 맞춤 (스튜디오 28일 카드는 12/12 00:05 기준 973회 — 부정 조회 정정·집계 시점 차이로 13회 많음) · 48시간 308회(12/11 스튜디오) · 시청 0.9h · 28일 노출 53회 · 좋아요는 API likeCount 기준",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
-     "views_28d": 973,
+     "views_28d": 960,
      "views_48h": 308,
-     "views_total": 973,
+     "views_total": 960,
      "watch_hours": 0.9
     },
     "name": "오늘의 로켓특가",
@@ -3202,56 +3224,56 @@
       "avg_view_pct": 37.8,
       "date": "2026-12-09",
       "likes": 0,
-      "note": "12/11 11:22 KST 콘텐츠 목록 73회",
+      "note": "12/12 00:11 KST API 실측 69회 · 좋아요 0",
       "status": "공개",
       "subject": "화장지·물티슈·유연제·오트밀·밥용기 최대 52%",
       "title": "12/9 골드박스 실속 5종",
       "url": "https://youtube.com/shorts/53pLgW6x0MI",
       "video_id": "53pLgW6x0MI",
-      "views": 73
+      "views": 69
      },
      {
       "avg_view_pct": 67.0,
       "date": "2026-12-08",
       "likes": 1,
-      "note": "12/11 11:22 KST 콘텐츠 목록 170회",
+      "note": "12/12 00:11 KST API 실측 169회 · 좋아요 1",
       "status": "공개",
       "subject": "가전 특가 5종",
       "title": "가전특가 5종 한 번에! 로켓특가 총정리",
       "url": "https://youtube.com/shorts/OqYqo7TOjVc",
       "video_id": "OqYqo7TOjVc",
-      "views": 170
+      "views": 169
      },
      {
       "avg_view_pct": 22.3,
       "date": "2026-12-08",
-      "likes": 1,
-      "note": "12/11 11:22 KST 콘텐츠 목록 79회",
+      "likes": 0,
+      "note": "12/12 00:11 KST API 실측 78회 · 좋아요 0",
       "status": "공개",
       "subject": "가그린 · 키친타월 · 리큐 · 핫팩 · 옷걸이",
       "title": "12/8 생활용품 로켓특가 5종",
       "url": "https://youtube.com/shorts/OeLsVUthEC8",
       "video_id": "OeLsVUthEC8",
-      "views": 79
+      "views": 78
      },
      {
       "avg_view_pct": 41.1,
       "date": "2026-12-07",
       "likes": 1,
-      "note": "12/11 11:22 KST 콘텐츠 목록 402회(28일 표 기준)",
+      "note": "12/12 00:11 KST API 실측 397회 · 좋아요 1",
       "status": "공개",
       "subject": "만 원대 조리도구 ~ 61% 할인 프라이팬",
       "title": "12/7 주방특가 5종",
       "url": "https://youtube.com/shorts/WAC4kCMW6mg",
       "video_id": "WAC4kCMW6mg",
-      "views": 402
+      "views": 397
      },
      {
       "avg_view_pct": 83.0,
       "avg_view_rate": 83.0,
       "date": "2026-12-10",
       "likes": 0,
-      "note": "12/11 13:10 KST 콘텐츠 목록 117회(48시간 카드 119회) · 기존 111에서 갱신",
+      "note": "12/12 00:11 KST API 실측 117회 · 좋아요 0",
       "status": "공개",
       "subject": "가습기·다우니·장갑·핸드솝·앰플 최대 69%",
       "title": "12/10 골드박스 겨울 케어 5종",
@@ -3262,7 +3284,7 @@
       "avg_view_pct": 55.0,
       "date": "2026-12-11",
       "likes": 0,
-      "note": "12/11 13:10 KST 최신 Shorts 실적 카드 130회 · 평균 조회율 55.0% · 좋아요 0",
+      "note": "12/12 00:11 KST API 실측 130회 · 좋아요 0",
       "status": "공개",
       "subject": "세탁세제·물티슈·치약·청소티슈·매직펑펑",
       "title": "생활 쟁여템 5종｜세탁세제·물티슈·치약·청소티슈·매직펑펑",
@@ -3312,13 +3334,13 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/12 00:05 KST, '내 채널 주방살림 픽' 확인) · 총 구독자 0 · 28일 조회는 화면 축약 표기('2천')라 기존 정확값 유지 · 시청 2.9h · 노출·전체 기간 조회 화면 미표시로 기존 값 유지 · 수익 창출 자격요건 미충족",
+     "note": "주방살림 픽(2026-12-12 00:11 KST, YouTube Data API v3 실측) · 구독자 0 · 공개 5편 1,186·162·551·61·73회 = 합 2,033회(채널 통계 카드는 1,956회로 집계 지연) · 28일 조회도 2,033회로 맞춤(스튜디오 12/11 20:1x 판독 1,976회) · 48시간 1,183회(12/11 스튜디오) · 시청 2.9h · 28일 노출 290회 · 좋아요 2·0·0·0·0",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
-     "views_28d": 1976,
+     "views_28d": 2033,
      "views_48h": 1183,
-     "views_total": 1963,
+     "views_total": 2033,
      "watch_hours": 2.9
     },
     "name": "주방살림 픽",
@@ -3329,43 +3351,44 @@
       "avg_view_pct": 42.9,
       "date": "2026-12-07",
       "likes": 2,
-      "note": "12/11 11:2x KST 콘텐츠 목록 1,184회(기존 1,191 유지)",
+      "note": "12/12 00:11 KST API 실측 1,186회 · 좋아요 2",
       "status": "공개",
       "subject": "유리 · 트라이탄 · 스텐 · 김치통 · 냉동밥",
       "title": "자취·주부 밀폐용기 추천 5종",
       "url": "https://youtube.com/shorts/WvKZWFHnxOo",
       "video_id": "WvKZWFHnxOo",
-      "views": 1191
+      "views": 1186
      },
      {
       "avg_view_pct": 4.6,
       "date": "2026-12-07",
-      "note": "12/11 11:2x KST 콘텐츠 목록 162회",
+      "note": "12/12 00:11 KST API 실측 162회 · 좋아요 0",
       "status": "공개",
       "subject": "용량 · 보온력 · 전자레인지 비교",
       "title": "직장인 도시락통 4종",
       "url": "https://youtube.com/shorts/BSvRqaP0PGw",
       "video_id": "BSvRqaP0PGw",
-      "views": 162
+      "views": 162,
+      "likes": 0
      },
      {
       "avg_view_pct": 37.0,
       "date": "2026-12-09",
       "likes": 0,
-      "note": "12/11 13:10 KST 인기 콘텐츠 48시간 560회(기존 유지) · 평균 조회율 37.0%",
+      "note": "12/12 00:11 KST API 실측 551회 · 좋아요 0 · 앞서 적혀 있던 560회는 이 편의 '48시간 조회' 값이라 누적 조회로 정정",
       "status": "공개",
       "subject": "설거지·싱크대 살림 꿀템 5종",
       "title": "설거지·싱크대 살림 꿀템 5종 총정리 | 3.6만원 세팅",
       "url": "",
       "video_id": "IwZ1hA-2_CU",
-      "views": 560
+      "views": 551
      },
      {
       "avg_view_pct": 67.9,
       "avg_view_rate": 8.3,
       "date": "2026-12-10",
-      "likes": 1,
-      "note": "12/11 13:10 KST 최신 Shorts 실적 카드 61회 · 평균 조회율 67.9% · 좋아요 0",
+      "likes": 0,
+      "note": "12/12 00:11 KST API 실측 61회 · 좋아요 0",
       "status": "공개",
       "title": "프라이팬·냄비 살림 4종 총정리 | 5.6만원 세팅",
       "video_id": "JEpJmbDNyZM",
@@ -3373,11 +3396,12 @@
      },
      {
       "date": "2026-12-11",
-      "note": "12/11 19:10 KST 콘텐츠 목록 · 2026-12-11 공개 · 조회수 14",
+      "note": "12/12 00:11 KST API 실측 73회 · 좋아요 0",
       "status": "공개",
       "title": "도마 위생 4종 총정리 | 4.6만원이면 끝",
       "video_id": "ApxczEpXLi0",
-      "views": 14
+      "views": 73,
+      "likes": 0
      },
      {
       "date": "2026-12-12",
@@ -3425,7 +3449,7 @@
     "url": "https://www.youtube.com/@주방살림픽"
    }
   ],
-  "note": "YouTube Studio(12/11 23:05 KST, 채널 전환으로 3채널 확인) · stories 0구독·총 9·28일 9·0.2h·노출 16 / rocket 0·28일 973·0.9h·노출 53 / kitchen 28일 1.9천(축약)·2.9h — 기존값과 같아 숫자 갱신 없음",
+  "note": "12/12 YouTube Data API v3 로 5채널 영상별 조회수·좋아요를 직접 읽어 갱신(2026-12-12 00:11 KST). 채널 누적 조회는 화면에 그려지는 영상별 조회수의 합으로 통일했고(요약 카드·유튜브 탭이 같은 값), 스튜디오의 '전체 기간/28일' 카드는 분석 집계 지연으로 이 합과 다를 수 있어 채널별 note 에 두 값을 함께 적었음. kitchen 은 48시간 값을 누적 자리에 넣었던 것(560)을 551 로, stories vol1 쇼츠는 공개가 아니라 12/12 09:30 예약으로 정정.",
   "residence_note": "수익 창출 거주 국가를 네 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST · 제이 : 로그 12/9 확인)",
   "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
  }

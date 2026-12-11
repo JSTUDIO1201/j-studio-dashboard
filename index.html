@@ -787,7 +787,10 @@ function ytChannelBody(s){
     html += ytExpandBlock(ch, 'full', ch.kind === 'story' ? '풀영상' : '영상', 3, 2);
     html += ytExpandBlock(ch, 'shorts', '쇼츠', 3, 2);
   } else if (ytParts(ch).length) {
-    html += ytExpandBlock(ch, 'shorts', '쇼츠', 5, 3);
+    /* 쇼츠형 채널: 공개된 편은 '최고 조회' 목록에 모두 올려 어느 편의 숫자도 화면에서 빠지지 않게 한다(최대 10건).
+       예약·대기 편은 '최신 5개'에 나온다. (2026-12-12 수치 정합성 점검에서 공개 5편 중 2편이 안 보이던 것 보완) */
+    var liveShorts = ytParts(ch).filter(function(e){ return ytKind(e.p.status) === 'live'; }).length;
+    html += ytExpandBlock(ch, 'shorts', '쇼츠', 5, Math.max(3, Math.min(10, liveShorts)));
   } else {
     /* 영상이 아직 한 편도 없는 채널(예: 개설 직후 브이로그) — 0편 그대로 두고 안내만 */
     html += '<div class="sect">영상</div><div class="card"><div class="vline" style="margin-top:0">아직 올린 영상이 없어요. 첫 영상을 올리면 여기에 공개·예약 현황과 조회수가 표시돼요.</div></div>';
