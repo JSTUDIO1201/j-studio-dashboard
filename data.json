@@ -910,7 +910,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(12/11 17:00~17:03 KST) · 기간 2026.11.11~12.11(UTC) · Views 77(직전과 동일) · Sales 1건 $0(무료 샘플) · Downloads 2 · Total revenue $0 · Balance $0 · 상품 목록 61개(게시 55 · 판매중지 6, 2페이지 합산)",
+  "note": "Gumroad Analytics(12/11 18:01 KST) · 기간 2026.11.11~12.11(UTC) · Views 77(직전과 동일) · Sales 1건 $0(무료 샘플) · Downloads 2 · Total revenue $0 · Balance $0 · 사이트 상품 실측 61개(게시 55 · 판매중지 6, 1페이지 50 + 2페이지 11 합산). data.json products 배열은 65개(은진 님 목록에 KDP 등록 대기 4 · 게시 대기 1 포함)라 사이트 수와 다름",
   "paid_sales": 0,
   "products": [
    {
@@ -1773,17 +1773,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/11 17:00~17:03 KST, kdpreports.amazon.com/dashboard·pmr) · This month 탭 · Processed orders 0 Units · KENP Pages 0 · Estimated Royalties 'choose your settings' 잠금(금액 미표시 → 기존 0.0 유지) · Prior Months' Royalties December 2026 eBook/Paperback/Hardcover 각 0.00 · Total earnings N/A · 'You have no sales to report.'",
+  "reports_note": "KDP Reports(12/11 18:00 KST, 읽기 전용) · 'This month' 탭 · Processed orders 0 · KENP Pages 0 · Estimated royalties 'choose your settings' 잠금으로 금액 미표시(기존 0.0 유지) · Prior Months December 2026 17개 마켓 전부 eBook/Paperback/Hardcover 0.00 · Kindle reads 0 pages · Total N/A · 'You have no sales to report.'",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 검로드 판매중지 완료(12/11) → KDP 전자책 대기. 주간 한도(포맷별 2권, 일요일 09:00 KST 해제)에 맞춰 매주 일요일 09:20 유아용 1권+아동용 1권씩 출간 → Goodnight, Sleepy Bunny(12/13) · Moo, Woof, Hello!(12/20) · Where Is the Red Ball?(12/27) · Beep, Honk, Zoom!(2027-01-03) · Yum, Yum, Fruit!(2027-01-10)",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-11 17:45 KST",
-  "data_basis": "Firebase jstudio.json(12/11 16:25 기준) + 12/11 17:00~17:14 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · KDP 0/0 유지(로열티 잠금) · Gumroad Views 77 동일·상품 61개(게시 55·판매중지 6) · Pinterest 24시간 지표가 전부 '—'로 표시돼 기존 유지 · YouTube 3채널 전환 확인(주방살림 누적 1,901<기존 1,963 은 기간 기준 차이라 기존 유지) · 12/11 17:15~17:35 2화(Gabby)·유아 1편(Gabby v4) 유튜브 업로드/자막/AI 표시/재생목록·옛 버전 삭제, 2권 전자책 QR 교체 KDP 제출, 유아 1권 원고 QR 반영",
+  "as_of": "2026-12-11 18:15 KST",
+  "data_basis": "Firebase jstudio.json(12/11 17:45 기준) + 12/11 18:00~18:15 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · KDP 0/0 유지(로열티 'choose your settings' 잠금) · Gumroad Views 77 동일·상품 61(게시 55·판매중지 6) · Pinterest 24시간 노출 71·클릭 0·저장 0·참여 0, 프로필 총 핀 수 화면 미표시로 기존 유지 · YouTube 3채널 전환 확인(Stories 구독 0·누적 3·28일 3·시청 0.1h 재확인 — 1차 세션의 1,200 은 다른 채널 오독으로 판정해 반영하지 않음)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-11T17:34:05+09:00"
+  "updated_at": "2026-12-11T18:17:48+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -1791,7 +1791,7 @@
   "clicks_24h": 0,
   "engagement_24h": 2,
   "impressions_24h": 71,
-  "note": "Pinterest Analytics 개요(12/11 17:03 KST) · '지난 24시간' 선택 · 노출·아웃바운드 클릭·저장·참여 모두 화면에 '—' 표시(집계 전) · 총 독자 '—' · 인기 보드 '표시할 데이터가 충분하지 않습니다' · 프로필 핀 수 화면 미로딩 → 이번 회차는 기존 값 유지",
+  "note": "Pinterest Analytics 개요(12/11 18:03 KST) · '지난 24시간'(2026.12.10~12.11) 선택 · 노출 71 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 총 독자 '—'(24시간 범위는 독자 지표 사용 불가 안내) · 프로필(팔로워 0·팔로잉 1·월 조회수 532)에 총 핀 수 문구가 없어 pins 기존 값 유지",
   "outbound_clicks_24h": 0,
   "pins": 68,
   "saves_24h": 0
@@ -2012,9 +2012,14 @@
   ],
   "today": [
    {
+    "time": "18:17",
+    "title": "18시 점검 — 네 사이트 모두 읽음, 숫자 변동 없음",
+    "detail": "KDP Units 0·KENP 0·로열티 잠금 / Gumroad Views 77·무료 2·유료 0·상품 61(게시 55) / Pinterest 24시간 노출 71·클릭 0·저장 0 / YouTube Stories 구독 0·누적 3·28일 3·0.1h · 로켓특가 832·0.9h·노출 46 · 주방살림 28일 1,901·2.8h"
+   },
+   {
+    "detail": "유아 1편 1:35 공개(https://youtu.be/2gq02Lq3rIo) · 2화 4:53 12/18 예약(https://youtu.be/Qfpz-Eo-lNc) · 쇼츠 2편 12/16·12/19 예약 · 한/영 자막·AI '예'·재생목록 · 옛 버전 3편 삭제 · 2권 EPUB/PDF QR 새 URL로 교체해 KDP 심사 제출(Updates in review) · 유아 1권 원고 QR도 반영(12/13 등록 대비) · Drive 교체",
     "time": "17:35",
-    "title": "2화(Gabby)·1~3세 1편 유튜브 업로드 + 두 책 전자책 QR 교체",
-    "detail": "유아 1편 1:35 공개(https://youtu.be/2gq02Lq3rIo) · 2화 4:53 12/18 예약(https://youtu.be/Qfpz-Eo-lNc) · 쇼츠 2편 12/16·12/19 예약 · 한/영 자막·AI '예'·재생목록 · 옛 버전 3편 삭제 · 2권 EPUB/PDF QR 새 URL로 교체해 KDP 심사 제출(Updates in review) · 유아 1권 원고 QR도 반영(12/13 등록 대비) · Drive 교체"
+    "title": "2화(Gabby)·1~3세 1편 유튜브 업로드 + 두 책 전자책 QR 교체"
    },
    {
     "detail": "KDP Units 0·KENP 0·로열티 잠금 / Gumroad Views 77·무료 2·유료 0·상품 61(게시 55) / Pinterest 24시간 지표 전부 '—' / YouTube 스토리즈·로켓·주방살림 숫자 변동 없음(주방살림 28일 1,901·시청 2.8h·노출 254)",
@@ -2205,21 +2210,11 @@
     "detail": "KDP 0 units · Gumroad views 67 / 유료 0 · Pinterest 24h 노출 26 · YouTube 누적 Stories 3 / 로켓 660 / 주방 1,323",
     "time": "09:18",
     "title": "09시 점검 — 네 사이트 숫자 확인·반영"
-   },
-   {
-    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 67·유료 0·무료 2·상품 50 · Pinterest 24h 데이터 불충분(7·30일 노출 558·참여 9) · YouTube 누적 3/660/1,323 · 로켓특가 12/10 쇼츠 51회 신규 공개",
-    "time": "08:16",
-    "title": "08시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 확인"
-   },
-   {
-    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 67·유료 0·다운로드 2·상품 50 · Pinterest 24h 노출 26·클릭 0 · Stories 구독 0·누적 3 · 로켓특가 28일 660·노출 15 · 주방살림 28일 1,323·시청 2.1h",
-    "time": "06:17",
-    "title": "06시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 실측, 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-11 17:00 KST",
+  "as_of": "2026-12-11 18:15 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2347,6 +2342,7 @@
    "format": "Kindle eBook · 16p",
    "kenp": 0,
    "link": "https://www.amazon.com/dp/B0HTKFL6Q8",
+   "note": "12/11 17:29 KST 전자책 원고 교체 제출 — 3쪽 QR 안내 박스 + 맨 뒷장 QR(22쪽, https://youtu.be/Qfpz-Eo-lNc) · Kindle Previewer 0 issues · Updates in review(최대 72시간)",
    "price_usd": 3.99,
    "reg_date": "2026-12-06",
    "royalty_pct": 70,
@@ -2356,8 +2352,7 @@
    "status_label": "Live · 원고 교체 심사 중 (Updates in review)",
    "title": "Goodnight, Little Cozy Room",
    "title_id": "B0HTKFL6Q8",
-   "vol": 2,
-   "note": "12/11 17:29 KST 전자책 원고 교체 제출 — 3쪽 QR 안내 박스 + 맨 뒷장 QR(22쪽, https://youtu.be/Qfpz-Eo-lNc) · Kindle Previewer 0 issues · Updates in review(최대 72시간)"
+   "vol": 2
   },
   {
    "concept": "눈 내리는 아침, 작은 곰의 빵집과 나눔",
@@ -2771,7 +2766,7 @@
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-11 17:45 KST",
+  "as_of": "2026-12-11 18:15 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -2958,7 +2953,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/11 17:05~17:12 KST, '채널 전환' 클릭 전환·'내 채널 J STUDIO Stories' + 동화 쇼츠 제목 대조) · 구독자·28일 조회·시청·노출·수익 카드 값을 이번 화면에서 확정하지 못해 모두 기존 유지 · Little Cozy Room 쇼츠 조회 3(기존 0) 확인, 공개일·좋아요·조회율은 '—' · 12/11 17:15~17:35 2화(Gabby 4:53)·유아 1편(Gabby v4 1:35) API 업로드, 한/영 자막·AI 표시·재생목록까지 완료 후 옛 버전 3편(GeljEVNbNdA·PpVgAmoVfFg·ZPInpmk4eZ4) 삭제",
+     "note": "J STUDIO Stories(12/11 18:13 KST, 채널 전환 클릭·고유 영상 제목 대조) · 구독자 0 · 누적 조회 3 · 28일 조회 3 · 시청 0.1h · 예상 수익 '—' · 노출 카드 화면 미표시(기존 6 유지) · 공개 2편(Goodnight, Sleepy Bunny 3회 · Pip and the Cozy Forest Blanket 2회, 둘 다 12/11 공개) + 예약 3편(12/18·12/25·2027/1/1). 직전 1차 세션의 '구독 6·누적 1,200·30.3h'는 재확인에서 재현되지 않아 다른 채널 오독으로 판정",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3039,11 +3034,11 @@
       },
       "shorts": {
        "date": "2026-12-11 10:18",
+       "note": "The First Snowflake 세로 쇼츠 · 12/11 10:18 KST 공개(API 조회로 확인) · 풀영상 FSKbRjxYDH4 연결",
        "status": "공개",
-       "video_id": "UkuE3XAD6Ao",
        "url": "https://youtu.be/UkuE3XAD6Ao",
-       "views": 0,
-       "note": "The First Snowflake 세로 쇼츠 · 12/11 10:18 KST 공개(API 조회로 확인) · 풀영상 FSKbRjxYDH4 연결"
+       "video_id": "UkuE3XAD6Ao",
+       "views": 0
       },
       "status": "공개",
       "title": "Pip and the Cozy Forest Blanket",
@@ -3055,19 +3050,19 @@
       "book_status": "KDP Live",
       "full": {
        "date": "2026-12-18 09:30",
+       "note": "Gabby 내레이션(짝수 화 규칙) + 배역 목소리 · 의성어까지 내레이터 한 목소리(style 0.05) · 한/영 자막 게시 · AI 사용 표시 '예' · 썸네일 v2 · 4:53(292.7초) · 12/11 17:17 API 업로드 · 이전 버전(GeljEVNbNdA 4:01) 삭제",
        "status": "예약",
-       "video_id": "Qfpz-Eo-lNc",
        "url": "https://youtu.be/Qfpz-Eo-lNc",
-       "views": 0,
-       "note": "Gabby 내레이션(짝수 화 규칙) + 배역 목소리 · 의성어까지 내레이터 한 목소리(style 0.05) · 한/영 자막 게시 · AI 사용 표시 '예' · 썸네일 v2 · 4:53(292.7초) · 12/11 17:17 API 업로드 · 이전 버전(GeljEVNbNdA 4:01) 삭제"
+       "video_id": "Qfpz-Eo-lNc",
+       "views": 0
       },
       "shorts": {
        "date": "2026-12-19 09:30",
+       "note": "30.9초 세로 쇼츠 · 설명란 풀영상 링크 Qfpz-Eo-lNc · Story Previews (#Shorts) · 한/영 자막 게시 · AI 사용 표시 '예'",
        "status": "예약",
-       "video_id": "MAQ93w3HVX0",
        "url": "https://youtu.be/MAQ93w3HVX0",
-       "views": 0,
-       "note": "30.9초 세로 쇼츠 · 설명란 풀영상 링크 Qfpz-Eo-lNc · Story Previews (#Shorts) · 한/영 자막 게시 · AI 사용 표시 '예'"
+       "video_id": "MAQ93w3HVX0",
+       "views": 0
       },
       "title": "Goodnight, Little Cozy Room",
       "vol": 2
@@ -3113,20 +3108,20 @@
       "date": "2026-12-11",
       "full": {
        "date": "2026-12-11 17:19",
+       "note": "1~3세 유아용 Gabby v4 · 1분 35초(94.8초) · Gabby 내레이션(speed 0.86·style 0.0) + Clara(엄마)·Duri(토끼) · 의성어 포함 나레이션 한 목소리 · 한/영 자막 게시 · 썸네일 v2 · AI 사용 표시 '예' · 재생목록 2개(Toddler Bedtime Stories·Cozy Bedtime Stories) · 의성어 격양 버전(ZPInpmk4eZ4) 삭제",
        "status": "공개",
-       "video_id": "2gq02Lq3rIo",
        "url": "https://youtu.be/2gq02Lq3rIo",
-       "views": 0,
-       "note": "1~3세 유아용 Gabby v4 · 1분 35초(94.8초) · Gabby 내레이션(speed 0.86·style 0.0) + Clara(엄마)·Duri(토끼) · 의성어 포함 나레이션 한 목소리 · 한/영 자막 게시 · 썸네일 v2 · AI 사용 표시 '예' · 재생목록 2개(Toddler Bedtime Stories·Cozy Bedtime Stories) · 의성어 격양 버전(ZPInpmk4eZ4) 삭제"
+       "video_id": "2gq02Lq3rIo",
+       "views": 0
       },
       "series": "First Words & Toddler Stories (Ages 1–3)",
       "shorts": {
        "date": "2026-12-16 09:30",
+       "note": "22.0초 세로 쇼츠 · 설명란 풀영상 링크 2gq02Lq3rIo ✅ · Story Previews (#Shorts) · 한/영 자막 게시 · AI 사용 표시 '예'",
        "status": "예약",
-       "video_id": "RnGClKp-hzc",
        "url": "https://youtu.be/RnGClKp-hzc",
-       "views": 0,
-       "note": "22.0초 세로 쇼츠 · 설명란 풀영상 링크 2gq02Lq3rIo ✅ · Story Previews (#Shorts) · 한/영 자막 게시 · AI 사용 표시 '예'"
+       "video_id": "RnGClKp-hzc",
+       "views": 0
       },
       "status": "공개",
       "title": "Goodnight, Sleepy Bunny",
@@ -3174,7 +3169,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/11 17:05~17:12 KST, '채널 전환' 클릭 전환·'내 채널 오늘의 로켓특가' + 로켓특가 쇼츠 제목 대조) · 전체 기간 누적 832(기존과 동일) · 28일 조회·시청 시간·합계 노출은 고급모드 행에서 확정 못해 기존 유지 · 예상 수익 '—' → 기존 유지 · 콘텐츠 목록 조회수(73·170·79·402·117·130)는 기존과 같음",
+     "note": "오늘의 로켓특가(12/11 18:10 KST, 채널 전환 클릭·영상 제목 대조) · 구독자 0 · 누적 832 · 28일 832 · 시청 0.9h · 노출 46 · 예상 수익 '—' · 미수익화(구독자 0/500·유효 시청 0h·Shorts 0회) · 쇼츠 6편 조회수는 화면값이 기존보다 낮게 나온 항목이 있어 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3301,7 +3296,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/11 17:05~17:12 KST, '채널 전환' 클릭 전환·'내 채널 주방살림 픽' + 프라이팬·냄비/설거지 제목 대조) · 구독자 0 · 28일 1.9천=1,901 · 시청 2.8h · 28일 노출 254 · CTR 2.4% · 예상 수익 '—' → 기존 유지 · 누적 조회는 화면 고급모드 기간(12.6~12.9) 합계가 1,901로 기존 1,963보다 적어 기존 유지 · 새 쇼츠 프라이팬·냄비 61회(조회율 67%) · 설거지 548<기존 560 은 기존값 유지 · 나머지 신규 3편 조회 '—'(노출 1)",
+     "note": "주방살림 픽(12/11 18:14 KST, 채널 전환 클릭·영상 제목 대조) · 구독자 0 · 28일 조회 1.9천(축약, 정수 미표시 → 기존 1,901 유지) · 시청 2.8h · 누적 1.9천(축약, 기존 1,963 유지) · 노출 카드 화면 미표시(기존 254 유지) · 공개 4편(밀폐용기 1,186 · 설거지 551 · 도시락통 162 · 프라이팬 61) + 예약 5편",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
