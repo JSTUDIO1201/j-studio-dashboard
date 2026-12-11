@@ -843,11 +843,11 @@
    },
    {
     "emoji": "📱",
-    "handle": "@jachwi.pick.official",
+    "handle": "@today.pick.note_",
     "key": "insta",
-    "name": "인스타 자취살림 픽",
+    "name": "인스타 오늘의 픽노트",
     "note": "쿠팡 파트너스 활동 채널로 등록한 인스타그램입니다. 프로필 링크(litt.ly)로 상품을 모아 두고, 릴스 캡션과 고정 댓글로 프로필 링크를 안내합니다. 파트너스 리포트에는 아직 채널별(subId) 집계가 없습니다.",
-    "url": "https://www.instagram.com/jachwi.pick.official/"
+    "url": "https://www.instagram.com/today.pick.note_/"
    }
   ],
   "currency": "KRW",
@@ -860,7 +860,7 @@
    "orders": 0,
    "range": "2026-12-01~2026-12-08"
   },
-  "note": "채널별(subId) 구분 집계가 없어 채널 수치를 나눠 보여줄 수 없습니다. 지금은 전체 합계만 0이고, 운영 채널은 유튜브 2개(오늘의 로켓특가·주방살림 픽)와 인스타그램 1개(@jachwi.pick.official)입니다.",
+  "note": "채널별(subId) 구분 집계가 없어 채널 수치를 나눠 보여줄 수 없습니다. 지금은 전체 합계만 0이고, 운영 채널은 유튜브 2개(오늘의 로켓특가·주방살림 픽)와 인스타그램 1개(@today.pick.note_)입니다.",
   "partner_id": "AF4925773",
   "periods": [
    {
@@ -1635,15 +1635,16 @@
  },
  "instagram": {
   "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
-  "as_of": "2026-12-10 11:10 KST",
+  "as_of": "2026-12-11 13:35 KST",
   "bio": [
-   "🚀 삶의 질 올려주는 자취 & 살림 꿀템",
-   "📦 아침 로켓특가 & 저녁 살림 꿀템",
-   "👇 영상 속 상품은 아래 링크에서 한눈에!"
+   "📝 매일 골라 담는 특가 & 실사용 리뷰",
+   "📦 아침 로켓특가 · 저녁 살림 꿀템",
+   "⭐ 직접 써보고 좋았던 것만 소개",
+   "👇 오늘의 픽은 아래 링크에서 한눈에!"
   ],
   "followers": 0,
-  "following": 0,
-  "handle": "jachwi.pick.official",
+  "following": 1,
+  "handle": "today.pick.note_",
   "links": [
    {
     "label": "오늘의 로켓특가 모음",
@@ -1660,10 +1661,42 @@
     "url": "https://litt.ly/kitchenpick"
    }
   ],
-  "name": "자취살림 픽 | 가성비 쿠팡 꿀템",
-  "note": "게시물 1편(첫 릴스) · 팔로워 0명에서 시작. 프로필 링크 2개 정상 연결. 조회·도달은 게시 직후라 인사이트가 아직 '--' 로, 다음 점검에서 숫자가 잡히면 채운다.",
-  "posts": 1,
+  "name": "오늘의 픽노트",
+  "note": "게시물 3편(릴스 3) · 팔로워 0 · 팔로잉 1 · 프로필 링크 2개 정상. 12/11 13:35 계정 이름 `오늘의 픽노트`, 핸들 `@today.pick.note_` 로 변경(원래 정한 @today.pick.note 는 사용 불가).",
+  "posts": 3,
   "reels": [
+   {
+    "title": "자취꿀템 쟁여템 5종, 오늘만 최대 71% 할인 중이에요 🔥",
+    "shortcode": "DgyTeh3s2YR",
+    "url": "https://www.instagram.com/reel/DgyTeh3s2YR/",
+    "date": "2026-12-11 08:10",
+    "resolution": "720×1280 (9:16)",
+    "views": null,
+    "likes": 0,
+    "comments": 1,
+    "saves": 0,
+    "shares": 0,
+    "caption": "생활 쟁여템 5종(피지 모락셀라 세탁세제 2.1L 12,300원 · 코멧 시그니처 아기물티슈 100매×10개 9,990원 · 2080 퓨어치약 150g×6개 5,850원 · 스카트 유리·거울 세정티슈 4개 6,770원 · 홈스타 매직펑펑 2L×2통 7,100원) · 프로필 링크 안내 + 공정위 문구 + 해시태그 5개",
+    "hashtags": 5,
+    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "note": "12/11 07:25 정사각형(720×720)으로 잘려 올라간 것을 12/11 08:1x 삭제 후 9:16 원본(1080×1920)으로 재업로드 · 커버 cover_1211.png · 첫 댓글 상단 고정 완료 · 실제 재생 720×1280 확인"
+   },
+   {
+    "title": "프라이팬·냄비 살림템 4종, 5.6만원이면 주방 기본 세팅 끝나요 🍳",
+    "shortcode": "DgyS-xkMUPD",
+    "url": "https://www.instagram.com/reel/DgyS-xkMUPD/",
+    "date": "2026-12-11 08:06",
+    "resolution": "720×1280 (9:16)",
+    "views": null,
+    "likes": 0,
+    "comments": 1,
+    "saves": 0,
+    "shares": 0,
+    "caption": "프라이팬·냄비 4종(코멧 키친 티타늄코팅 후라이팬 28cm 12,790원 · 키친아트 뉴 티타늄 28cm 12,800원 · 탐사 세라믹 편수 냄비 18cm 15,640원 · 코멧 키친 세라믹 한손 냄비 18cm 14,990원) · 합계 56,220원 · 프로필 링크 안내 + 쿠팡 파트너스 문구 + 해시태그 5개",
+    "hashtags": 5,
+    "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "note": "12/10 18:30 정사각형(1080×1080)으로 잘려 올라간 것을 12/11 08:0x 삭제 후 9:16 원본(1080×1920)으로 재업로드 · 커버 1.8초 인트로 프레임 · 첫 댓글 상단 고정 완료 · 실제 재생 720×1280 확인"
+   },
    {
     "caption": "겨울 자취방 필수템, 오늘만 최대 69% 특가 ❄️ · 5종(홈플래닛 초음파 가습기 4L 56%↓ 21,780원 · 다우니 퍼퓸 쥬얼 향기부스터 2개 33%↓ 22,900원 · 코멧 니트릴장갑 200매 69%↓ 11,490원 · 아이깨끗해 항균 폼 핸드솝 3개 60%↓ 11,880원 · 웰라쥬 히알루로닉 블루 앰플 100ml 47%↓ 14,830원) · 프로필 링크 안내 + 쿠팡 파트너스 문구 + 해시태그 12개",
     "comments": 1,
@@ -1671,7 +1704,7 @@
     "hashtags": 12,
     "likes": 0,
     "note": "첫 릴스 · 첫 댓글 작성 후 상단 고정 완료 · 조회수는 인사이트에서 아직 '--'(집계 전)",
-    "pinned_comment": "👉 오늘 특가 5종 링크는 프로필(@jachwi.pick.official) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "pinned_comment": "👉 오늘 특가 5종 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
     "saves": 0,
     "shares": 0,
     "shortcode": "DgwBh3xspXG",
@@ -1679,9 +1712,9 @@
     "url": "https://www.instagram.com/reels/DgwBh3xspXG/"
    }
   ],
-  "reels_count": 1,
-  "source": "instagram.com/jachwi.pick.official 프로필 · 게시물 인사이트 · litt.ly 링크 2건 실제 접속 확인 (2026-12-10 11:10 KST)",
-  "url": "https://www.instagram.com/jachwi.pick.official/"
+  "reels_count": 3,
+  "source": "instagram.com/today.pick.note_ 프로필 실측 (2026-12-11 13:35 KST) · 계정명 '오늘의 픽노트'로 변경, 핸들 @today.pick.note 는 사용 불가로 @today.pick.note_ 적용",
+  "url": "https://www.instagram.com/today.pick.note_/"
  },
  "kdp": {
   "coloring": [
@@ -1749,7 +1782,7 @@
  },
  "meta": {
   "as_of": "2026-12-11 13:10 KST",
-  "data_basis": "Firebase jstudio.json(12/11 11:30 기준) + 12/11 11:59~12:10 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · 네 사이트 모두 읽음 · KDP 0/0 유지(로열티 화면 미표시) · Gumroad Views 73 동일 · Pinterest 24h 노출 69→73 · 총 핀 수는 프로필 빈 화면으로 미확인(기존 68 유지) · YouTube 3채널 숫자 변동 없음(주방살림 1.9천=기존 1,901 유지)",
+  "data_basis": "Firebase jstudio.json(12/11 11:30 기준) + 12/11 11:59~12:10 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · 네 사이트 모두 읽음 · KDP 0/0 유지(로열티 화면 미표시) · Gumroad Views 73 동일 · Pinterest 24h 노출 69→73 · 총 핀 수는 프로필 빈 화면으로 미확인(기존 68 유지) · YouTube 3채널 숫자 변동 없음(주방살림 1.9천=기존 1,901 유지) · 12/11 13:35 인스타 계정명 '오늘의 픽노트'(@today.pick.note_) 변경 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
   "updated_at": "2026-12-11T13:21:24+09:00"
