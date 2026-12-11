@@ -910,7 +910,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(12/11 15:01 KST) · 기간 2026.11.10~12.10(UTC) · Views 77(직전과 동일) · Sales 1건 $0(무료) · Downloads 2 · Total revenue $0 · 상품 화면 61개(게시 55 · 판매중지 6, 2페이지 확인) — products_count 65 는 KDP 대기 4종 포함 수라 유지",
+  "note": "Gumroad Analytics(12/11 16:02 KST) · 기간 2026.11.10~12.10(UTC) · Views 77(직전과 동일) · Sales 1건 $0(무료) · Downloads 2 · Total revenue $0 · 상품 화면 61개(게시 55 · 판매중지 6, 2페이지 확인) — products_count 65 는 KDP 대기 4종 포함 수라 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -1773,25 +1773,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/11 15:00 KST, kdpreports.amazon.com) · Orders 'Units Processed 0 · All 8 books · Dec 1 - 11, 2026' · KENP 'Pages 0' · Estimated royalties 'choose your settings' 잠금(금액 미표시 → 기존 0.0 유지) · Prior Months' Royalties 'December 2026' US/USD eBook 0.00 · Paperback 0.00 · Hardcover 0.00 · Total N/A · Dashboard 'You have no sales to report.'",
+  "reports_note": "KDP Reports(12/11 16:00 KST, kdp.amazon.com·kdpreports) · Orders 'Units Processed 0 · All 8 books · Dec 1 - 11, 2026' · KENP 'Pages 0' · Estimated Royalties 'choose your settings' 잠금(금액 미표시 → 기존 0.0 유지) · Prior Months' Royalties 'December 2026' US/USD eBook 0.00 · Paperback 0.00 · Hardcover 0.00 · Total N/A · Dashboard 'You have no sales to report.'",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 검로드 판매중지 완료(12/11) → KDP 전자책 대기. 주간 한도(포맷별 2권, 일요일 09:00 KST 해제)에 맞춰 매주 일요일 09:20 유아용 1권+아동용 1권씩 출간 → Goodnight, Sleepy Bunny(12/13) · Moo, Woof, Hello!(12/20) · Where Is the Red Ball?(12/27) · Beep, Honk, Zoom!(2027-01-03) · Yum, Yum, Fruit!(2027-01-10)",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-11 15:15 KST",
-  "data_basis": "Firebase jstudio.json(12/11 14:20 기준) + 12/11 15:00~15:14 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · 네 사이트 모두 읽음 · KDP 0/0 유지(로열티 잠금·미표시) · Gumroad Views 77 동일 · Pinterest 24h 노출 72 동일·핀 68 확인 · YouTube 3채널 숫자 변동 없음(주방살림 28일 1.9천 축약=기존 1,901 유지, 누적 화면값 1,901<기존 1,963 은 기간 기준 차이라 기존 유지)",
+  "as_of": "2026-12-11 16:25 KST",
+  "data_basis": "Firebase jstudio.json(12/11 15:15 기준) + 12/11 16:00~16:22 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · 네 사이트 모두 읽음 · KDP 0/0 유지(로열티 잠금) · Gumroad Views 77 동일·상품 61개(게시 55·판매중지 6) · Pinterest 24h 노출 71·핀 68 · YouTube 3채널 숫자 변동 없음(주방살림 누적 화면값 1,901<기존 1,963 은 기간 기준 차이라 기존 유지)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-11T15:16:03+09:00"
+  "updated_at": "2026-12-11T16:22:44+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 2,
-  "impressions_24h": 72,
-  "note": "Pinterest Analytics 개요(12/11 15:02 KST) · 지난 24시간(2026.12.10~12.11) · 노출 72(직전과 동일) · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 총 독자 '—'(24시간 범위에선 독자 지표 사용 불가) · 총 핀 수 프로필 '모든 핀, 핀 68개' 확인 · 참여 0은 기존값 2를 0으로 덮지 않으려 미반영",
+  "impressions_24h": 71,
+  "note": "Pinterest Analytics 개요(12/11 16:03~16:05 KST) · 지난 24시간(2026.12.10~12.11) · 노출 71 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 총 독자 '—'(24시간 범위에선 독자 지표 사용 불가) · 총 핀 68(프로필 pin_count) · 참여 0은 기존값 2를 0으로 덮지 않으려 미반영",
   "outbound_clicks_24h": 0,
   "pins": 68,
   "saves_24h": 0
@@ -2012,6 +2012,11 @@
   ],
   "today": [
    {
+    "time": "16:22",
+    "title": "16시 점검 — 네 사이트 숫자 변동 없음",
+    "detail": "KDP 0 units·0 KENP·$0(로열티 잠금) · Gumroad 조회 77·유료 0·무료 2·상품 61(게시 55) · Pinterest 핀 68·24h 노출 71·클릭 0 · YouTube Stories 구독 0/누적 3 · 로켓특가 832 · 주방살림 28일 1,901"
+   },
+   {
     "time": "15:16",
     "title": "15시 점검 — 네 사이트 숫자 변동 없음",
     "detail": "KDP 0/0·로열티 미표시 · Gumroad 77 views·유료 0·무료 2 · Pinterest 24h 노출 72·클릭 0·핀 68 · YT stories 3/0.1h · rocket 832/0.9h · kitchen 1,901/2.8h(노출 254)"
@@ -2205,16 +2210,11 @@
     "detail": "KDP 0 units·0 KENP·$0 · Gumroad 조회 67·유료 0·무료 2·$0·상품 50개 게시 · Pinterest 24h 노출 26·클릭 0·저장 0 · YouTube 구독자 0(3채널)·Stories 28일 3회·로켓 660회·주방살림 1.3천, 모두 04:16과 동일",
     "time": "05:14",
     "title": "05시 점검 — 변화 없음"
-   },
-   {
-    "detail": "KDP 0/0/$0 · Gumroad views 67·유료 0·다운 2·$0·상품 50 Published · Pinterest 24h 노출 26·클릭 0·저장 0 · YouTube Stories 3회 / 로켓특가 660 / 주방살림 픽 1,323·2.1h",
-    "time": "03:11",
-    "title": "03시 점검 — KDP·Gumroad·Pinterest·YouTube 실측"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-11 15:15 KST",
+  "as_of": "2026-12-11 16:25 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2758,14 +2758,14 @@
   "next_kdp_date": "2026-12-13 (일) 09:20 KST",
   "next_kdp_items": "유아용 Goodnight, Sleepy Bunny + 아동용 5권 The Little Sea Turtle’s Starlight Swim (12/13) · 유아용 Moo, Woof, Hello! + 아동용 6권 (12/20) · 유아용 Where Is the Red Ball? + 아동용 7권 (12/27) · 유아용 Beep, Honk, Zoom! + 아동용 8권 (2027-01-03) · 유아용 Yum, Yum, Fruit! + 아동용 9권 (2027-01-10) · 이후 아동용 10~20권과 컬러링북 대기열이 주 2권 한도를 나눠 씀",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 72,
+  "pinterest_impressions_24h": 71,
   "storybooks_in_review": 0,
   "storybooks_live": 4,
   "storybooks_total": 25,
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-11 15:15 KST",
+  "as_of": "2026-12-11 16:25 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -2952,7 +2952,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/11 15:05 KST, '채널 전환' 클릭 전환·'내 채널 J STUDIO Stories' + Pippin's Snowy Morning Bakery / Pip and the Cozy Forest Blanket / Goodnight, Little Cozy Room / Milo & Coco's Cozy Day 제목 대조) · 구독자 0 · 28일 조회 3 · 시청 0.1h · 전체 기간 누적 3(2025.9.3~2026.12.9) · 28일 썸네일 노출 6 · CTR 16.7% · 48시간 6 · 예상 수익 '데이터 처리 중' → 기존 유지 · 수익 창출 미신청",
+     "note": "J STUDIO Stories(12/11 16:06~16:09 KST, '채널 전환' 클릭 전환·'내 채널 J STUDIO Stories' + 검증 제목 4개 대조) · 구독자 0 · 28일 조회 3 · 시청 0.1h · 전체 기간 누적 3(2025.9.3~2026.12.9) · 28일 썸네일 노출 6 · CTR 16.7% · 48시간은 영상별 2회 표시라 기존 총계 유지 · 예상 수익 미표시 → 기존 유지 · 수익 창출 미신청 · 12/11 공개된 Goodnight, Sleepy Bunny(ZPInpmk4eZ4)·Pip and the Cozy Forest Blanket(FSKbRjxYDH4) 각 조회 2",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3037,7 +3037,11 @@
        "views": 0
       },
       "title": "Pip and the Cozy Forest Blanket",
-      "vol": 1
+      "vol": 1,
+      "video_id": "FSKbRjxYDH4",
+      "date": "2026-12-11",
+      "views": 2,
+      "status": "공개"
      },
      {
       "book_status": "KDP Live",
@@ -3110,7 +3114,11 @@
        "views": 0
       },
       "title": "Goodnight, Sleepy Bunny",
-      "vol": 23
+      "vol": 23,
+      "video_id": "ZPInpmk4eZ4",
+      "date": "2026-12-11",
+      "views": 2,
+      "status": "공개"
      }
     ]
    },
@@ -3152,7 +3160,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/11 15:09 KST, '채널 전환' 클릭 전환·'내 채널 오늘의 로켓특가' + 6편 제목 전부 대조) · 구독자 0 · 28일 조회 832 · 시청 0.9h · 누적 조회는 화면에서 직접 확인 못함(기존 832 유지) · 28일 노출·예상 수익 확인 불가(기존 유지) · 쟁여템 평균 조회율 54~55% · 콘텐츠 목록 조회수가 기존보다 낮게 나온 4건(69<73·169<170·78<79·397<402)은 인사이트 28일 집계값과 달라 기존값 유지",
+     "note": "오늘의 로켓특가(12/11 16:11~16:17 KST, '채널 전환' 클릭 전환·'내 채널 오늘의 로켓특가' + 6편 제목 전부 대조) · 구독자 0 · 누적 832·28일 832(기존과 동일) · 시청 0.9h · 28일 노출 46 · 예상 수익 미표시(기존 유지) · 수익 창출 '다음 목표 수익 창출 시작하기'(미가입) · 콘텐츠 목록 조회수가 기존보다 낮게 나온 4건(69<73·169<170·78<79·397<402)은 인사이트 28일 집계값과 달라 기존값 유지 · 12/11 생활 쟁여템 130회",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3233,7 +3241,8 @@
       "status": "공개",
       "subject": "세탁세제·물티슈·치약·청소티슈·매직펑펑",
       "title": "생활 쟁여템 5종｜세탁세제·물티슈·치약·청소티슈·매직펑펑",
-      "views": 130
+      "views": 130,
+      "video_id": "_3JSgoz39Qs"
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -3278,7 +3287,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/11 15:13 KST, '채널 전환' 클릭 전환·'내 채널 주방살림 픽' + 밀폐용기/도시락통/설거지 제목 대조) · 구독자 0 · 28일 조회 1.9천 축약, 고급 모드 합계 1,901 유지 · 시청 2.8h · 28일 썸네일 노출 254(직전 253에서 +1) · CTR 2.4% · 48시간 661 · 예상 수익 '—' → 기존 유지 · 누적 조회는 화면에서 1,901로 읽혔으나 기존 1,963보다 적어 기간 기준 차이로 보고 기존 유지 · 콘텐츠 목록 조회수가 기존보다 낮은 2건(1,186<1,191·551<560)은 기존값 유지",
+     "note": "주방살림 픽(12/11 16:21 KST, '채널 전환' 클릭 전환·'내 채널 주방살림 픽' + 밀폐용기/도시락통/설거지 제목 대조) · 구독자 0 · 28일 1.9천 축약, 고급 모드 합계 1,901 유지 · 시청 2.8h · 28일 노출 254 · CTR 2.4% · 예상 수익 미표시 → 기존 유지 · 누적 조회는 화면에서 1,901로 읽혔으나 기존 1,963보다 적고 고급 모드 기간이 12.9까지라 기존 유지 · 48시간 653(기존 1,183보다 낮아 기존 유지) · 콘텐츠 목록 조회수가 기존보다 낮은 2건(1,186<1,191·551<560)은 기존값 유지 · 공개 쇼츠 4편",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3323,7 +3332,7 @@
       "subject": "설거지·싱크대 살림 꿀템 5종",
       "title": "설거지·싱크대 살림 꿀템 5종 총정리 | 3.6만원 세팅",
       "url": "",
-      "video_id": "",
+      "video_id": "IwZ1hA-2_CU",
       "views": 560
      },
      {
@@ -3334,7 +3343,7 @@
       "note": "12/11 13:10 KST 최신 Shorts 실적 카드 61회 · 평균 조회율 67.9% · 좋아요 0",
       "status": "공개",
       "title": "프라이팬·냄비 살림 4종 총정리 | 5.6만원 세팅",
-      "video_id": "",
+      "video_id": "JEpJmbDNyZM",
       "views": 61
      },
      {
@@ -3342,7 +3351,7 @@
       "note": "12/9 22:10 KST 콘텐츠 목록 · 예약 공개 2026-12-11 · 조회수 0",
       "status": "예약됨",
       "title": "도마 위생 4종 총정리 | 4.6만원이면 끝",
-      "video_id": "",
+      "video_id": "ApxczEpXLi0",
       "views": 0
      },
      {
@@ -3350,7 +3359,7 @@
       "note": "12/9 22:10 KST 콘텐츠 목록 · 예약 공개 2026-12-12 · 조회수 0",
       "status": "예약됨",
       "title": "냉장고 정리 수납 4종 | 2.8만원 정리 세팅",
-      "video_id": "",
+      "video_id": "aUsNCdc2NCc",
       "views": 0
      },
      {
@@ -3358,7 +3367,7 @@
       "note": "12/9 22:10 KST 콘텐츠 목록 · 예약 공개 2026-12-13 · 조회수 0",
       "status": "예약됨",
       "title": "주방 수납·행주걸이 4종 | 3.1만원 수납 꿀템",
-      "video_id": "",
+      "video_id": "lHNBuOj0pAc",
       "views": 0
      },
      {
@@ -3366,7 +3375,7 @@
       "note": "12/9 22:10 KST 콘텐츠 목록 · 예약 공개 2026-12-14 · 조회수 0",
       "status": "예약됨",
       "title": "에어프라이어 조리 보조템 4종 | 설거지 줄이는 법",
-      "video_id": "",
+      "video_id": "MCps85Q3rbE",
       "views": 0
      },
      {
@@ -3374,7 +3383,8 @@
       "note": "12/10 19:0x KST 콘텐츠 목록 · 예약 공개 2026-12-15 · 조회수 0",
       "status": "예약됨",
       "title": "식기건조대 4종 총정리 | 5.7만원이면 설거지 끝",
-      "views": 0
+      "views": 0,
+      "video_id": "oSZuDOwLWYA"
      }
     ],
     "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
