@@ -1779,11 +1779,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-11 22:10 KST",
-  "data_basis": "Firebase jstudio.json(12/11 21:05 기준) + 12/11 21:00~21:10 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · KDP 0/0 유지(로열티 'choose your settings' 잠금) · Gumroad Views 77 동일·유료 0·다운 2·상품 61(게시 55·중지 6) · Pinterest 24시간 노출 73·클릭 0·저장 0(7일 536·30일 609), 프로필 총 핀 수 화면 미표시로 기존 유지 · YouTube 3채널 전환 확인했으나 stories·rocket 지표 화면 판독 실패, kitchen 은 '1.9천' 축약 표기만 확인 → 채널 숫자는 기존값 유지",
+  "as_of": "2026-12-11 22:45 KST",
+  "data_basis": "Firebase jstudio.json(12/11 21:05 기준) + 12/11 21:00~21:10 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측 · KDP 0/0 유지(로열티 'choose your settings' 잠금) · Gumroad Views 77 동일·유료 0·다운 2·상품 61(게시 55·중지 6) · Pinterest 24시간 노출 73·클릭 0·저장 0(7일 536·30일 609), 프로필 총 핀 수 화면 미표시로 기존 유지 · YouTube 3채널 전환 확인했으나 stories·rocket 지표 화면 판독 실패, kitchen 은 '1.9천' 축약 표기만 확인 → 채널 숫자는 기존값 유지 · 12/11 22:38 작은방 무드연구소 3편(zTebsWjr_rY) 업로드·조회수 갱신 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-11T22:12:34+09:00"
+  "updated_at": "2026-12-11T22:45:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2766,7 +2766,7 @@
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-11 22:10 KST",
+  "as_of": "2026-12-11 22:45 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -2866,21 +2866,37 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "작은방 무드연구소(12/10 18:40 KST, YouTube API·Studio 실측) · 구독자 1 · 공개 영상 2편(1편 dGD5iDCcX60 18:17 · 2편 9rOTm8DluSg 18:38) · 누적 조회 0 · 28일 0 · 시청 0.0h · 1단계 표준만 사용 설정(맞춤 썸네일·15분 초과 불가)",
+     "note": "작은방 무드연구소(12/11 22:45 KST, YouTube API·Studio 실측) · 구독자 1 · 공개 영상 3편 (1편 dGD5iDCcX60 26회 · 2편 9rOTm8DluSg 7회 · 3편 zTebsWjr_rY 0회) · 28일 조회 37 · 시청 1.2h · 1단계 표준만 사용 설정(맞춤 썸네일·15분 초과 불가)",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 1,
-     "views_28d": 0,
-     "views_48h": 0,
-     "views_total": 0,
-     "watch_hours": 0.0
+     "views_28d": 37,
+     "views_48h": 38,
+     "views_total": 33,
+     "watch_hours": 1.2
     },
     "name": "작은방 무드연구소",
     "residence": "대한민국",
     "tagline": "비 오는 한옥 처마 아래, 비트 없는 국악 플레이리스트",
-    "upload_cycle": "미정 · 12/10 국악 플레이리스트 2편 공개(1편 14:02 · 2편 14:04)",
+    "upload_cycle": "정기 · 매주 화·금 20:00 · 1~3편 공개(14:02 / 14:04 / 13:58)",
     "url": "https://www.youtube.com/@작은방무드연구소",
     "videos": [
+     {
+      "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 눈밭에 홀로 선 겨울 한복 소녀, 듣다 보면 전생이 떠오르는 애절한 사극풍 국악 연주",
+      "status": "공개",
+      "date": "2026-12-11",
+      "views": 0,
+      "vol": "3",
+      "full": {
+       "status": "공개",
+       "date": "2026-12-11 22:38",
+       "views": 0,
+       "likes": 0,
+       "url": "https://youtu.be/zTebsWjr_rY",
+       "video_id": "zTebsWjr_rY",
+       "note": "13분 58초 · 눈 내리는 겨울 한옥·귀싸개 쓴 한복 소녀 일러스트(카메라 완전 고정) · Suno Premier 사극풍 국악 8곡(가야금·거문고·해금·대금, 드럼·피아노 제외) 3.5초 크로스페이드 · loudnorm -14 LUFS/TP -1.5/LRA 7.1 · 396.9MB 원본(1920×1080 24fps · 3.5Mbps) YouTube API 업로드 · AI 사용 '예' 설정 · 트랙 00:00/01:44/03:27/05:12/06:57/08:41/10:25/12:09"
+      }
+     },
      {
       "date": "2026-12-10",
       "full": {
@@ -2890,11 +2906,11 @@
        "status": "공개",
        "url": "https://youtu.be/9rOTm8DluSg",
        "video_id": "9rOTm8DluSg",
-       "views": 0
+       "views": 7
       },
       "status": "공개",
       "title": "봄날 한옥 마루에 앉아, 사랑에 빠진 날 듣는 국악 로맨스 연주 [Playlist] | 가야금·대금·피아노",
-      "views": 0,
+      "views": 7,
       "vol": "2"
      },
      {
@@ -2906,11 +2922,11 @@
        "status": "공개",
        "url": "https://youtu.be/dGD5iDCcX60",
        "video_id": "dGD5iDCcX60",
-       "views": 0
+       "views": 26
       },
       "status": "공개",
       "title": "괜히 마음 아련해지는 밤, 비 오는 한옥 처마 아래 듣는 사극풍 국악 연주곡 모음 [Playlist] | 가야금·해금",
-      "views": 0,
+      "views": 26,
       "vol": "1"
      }
     ]
@@ -3409,7 +3425,7 @@
     "url": "https://www.youtube.com/@주방살림픽"
    }
   ],
-  "note": "12/11 21:05~21:10 KST YouTube Studio 3채널 전환 확인(내 채널 이름 대조 완료, 김제이·시즌별 선물창고가 잘못 열린 경우 값 버리고 재시도) · 주방살림 픽만 전 항목 판독: 구독자 0·누적 1.9천·28일 1.9천·시청 2.9h·미수익화(자격 구독자 0/500·업로드 3/3·시청 0/3,000h·Shorts 0/300만) · J STUDIO Stories·오늘의 로켓특가는 구독자 0·미수익화만 확인되고 28일 조회·노출·시청·누적을 화면에서 끝까지 읽지 못해 기존값 유지 · Shorts 목록은 주방살림 픽 10편(공개 5·예약 5) 확인, 조회수가 기존 기록과 1~9회 차이(목록 표 vs 인사이트)여서 기존값 유지",
+  "note": "12/11 22:45 KST 회차: 작은방 무드연구소 3편 '겨울 한복·귀싸개 소녀'(zTebsWjr_rY)를 396.9MB 원본으로 API 업로드(public·AI 사용 예)하고 1·2편 조회수를 실측값으로 갱신. 12/11 21:05~21:10 KST YouTube Studio 3채널 전환 확인(내 채널 이름 대조 완료, 김제이·시즌별 선물창고가 잘못 열린 경우 값 버리고 재시도) · 주방살림 픽만 전 항목 판독: 구독자 0·누적 1.9천·28일 1.9천·시청 2.9h·미수익화(자격 구독자 0/500·업로드 3/3·시청 0/3,000h·Shorts 0/300만) · J STUDIO Stories·오늘의 로켓특가는 구독자 0·미수익화만 확인되고 28일 조회·노출·시청·누적을 화면에서 끝까지 읽지 못해 기존값 유지 · Shorts 목록은 주방살림 픽 10편(공개 5·예약 5) 확인, 조회수가 기존 기록과 1~9회 차이(목록 표 vs 인사이트)여서 기존값 유지",
   "residence_note": "수익 창출 거주 국가를 네 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST · 제이 : 로그 12/9 확인)",
   "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
  }
