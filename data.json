@@ -3345,8 +3345,9 @@
      "subscribers": 0,
      "views_28d": 1003,
      "views_48h": 268,
-     "views_total": 973,
-     "watch_hours": 1.0
+     "views_total": 1003,
+     "watch_hours": 1.0,
+     "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀"
     },
     "name": "오늘의 로켓특가",
     "note": "누적 조회는 28일 값보다 작을 수 없어 28일 값으로 맞춤(전체 기간 화면 미표시).",
@@ -3481,8 +3482,9 @@
      "subscribers": 0,
      "views_28d": 2058,
      "views_48h": 1183,
-     "views_total": 2033,
-     "watch_hours": 2.9
+     "views_total": 2058,
+     "watch_hours": 2.9,
+     "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀"
     },
     "name": "주방살림 픽",
     "note": "2026-12-08 16:52 YouTube Studio 화면 실측(채널 전환으로 진입): 전체 기간 조회수 1.3K · 시청 11.1시간 · 48시간 조회 1,183 · 28일 조회 0 · 구독자 0. 28일 카드와 그래프는 아직 집계 전이라 비어 있다.",
