@@ -976,7 +976,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(2026.11.12~12.12 UTC, 2026-12-12 23:0x KST 읽기) · Views 82 · Sales 1(무료 1건 $0, 유료 0) · Downloads 2 · Total $0 · Balance $0 · 상품 목록 화면 게시 60·미게시 6(총 66, 대시보드 products 배열 70 유지)",
+  "note": "Gumroad Analytics(2026.11.12~12.12, 2026-12-13 00:0x KST 읽기) · Views 82 · Sales 1(무료 1건 $0, 유료 0) · Downloads 표시 2 · Total $0 · Balance $0 · 상품 목록 화면 전체 50(게시 44·미게시 6) — 대시보드 products 배열 70 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -1905,17 +1905,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(This month, 2026-12-12 23:0x KST 읽기) · Processed orders 0 · KENP Pages 0 · 'You have no sales to report.'·'We are unable to detect any sales activity for this time period.' 표시 · Estimated royalties는 'To see today's estimated royalties, choose your settings.' 안내만 떠 미표시(기존값 유지) · 화면 제목은 Top royalty sources (December)/Top marketplaces (December), 별도 날짜 범위 표시 없음 · Bookshelf Live 8·In Review 0·Draft 0·Publishing 0",
+  "reports_note": "KDP Reports(2026-12-13 00:0x KST 읽기) · 기간 2026-12-01~12-12 · Processed orders 0 · KENP Pages 0 · 로열티는 'To see today's estimated royalties, choose your settings.' 안내만 떠 미표시(기존값 유지) · 업데이트 시각 화면 표시 없음 · KENP 월간 수치는 다음 달 15일 무렵 확정 안내",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 검로드 판매중지 완료(12/11) → KDP 전자책 대기. 주간 한도(포맷별 2권, 일요일 09:00 KST 해제)에 맞춰 매주 일요일 09:20 유아용 1권+아동용 1권씩 출간 → Goodnight, Sleepy Bunny(12/13) · Moo, Woof, Hello!(12/20) · Where Is the Red Ball?(12/27) · Beep, Honk, Zoom!(2027-01-03) · Yum, Yum, Fruit!(2027-01-10)",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-12 23:05 KST",
+  "as_of": "2026-12-13 00:08 KST",
   "data_basis": "12/12 21:00~21:35 KST KDP/Gumroad/Pinterest/YouTube Studio 화면 실측(읽기 전용) · KDP Reports(This month/December) Processed orders 0·Pages 0·Estimated royalties 'choose your settings' 안내만 떠 미표시(기존값 유지)·'You have no sales to report.'·Bookshelf Live 8권 · Gumroad Analytics(2026.11.12~12.12) Views 82·Sales 1(무료 $0)·Downloads 2·Total $0·Balance $0·상품 화면 66개(게시 60·미게시 6, 대시보드 상품 배열 70 유지) · Pinterest 24시간(12.11~12.12) 노출 28·핀 클릭 0·아웃바운드 0·저장 0·참여 0(회귀 규칙상 기존값 유지) / 30일 노출 703·핀 클릭 9·참여 9 · 총 핀 수 프로필 미표시(기존값 유지) · YouTube 3채널 '내 채널' 이름 대조 후 실측(Stories 28일 19회·시청 0.3h·노출 37 / 로켓특가 28일 1,003회·시청 1.0h·노출 59 / 주방살림 28일 2,058회·시청 2.9h·노출 308) · 누적 조회수는 전체 기간 화면이 축약(1.0천·2.0천)으로만 표시돼 기존값 유지 · 예상 수익은 3채널 모두 수익 창출 가입 안내만 떠 미표시",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-12T23:06:14+09:00"
+  "updated_at": "2026-12-13T00:09:35+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -1923,7 +1923,7 @@
   "clicks_24h": 0,
   "engagement_24h": 2,
   "impressions_24h": 29,
-  "note": "Pinterest Analytics(2026-12-12 23:0x KST 읽기) · 지난 24시간(12.11~12.12) 노출 29 · 핀 클릭 0 · 아웃바운드 0 · 저장 0 · 참여 0(기존값 유지) / 지난 30일(11.12~12.12) 노출 705 · 핀 클릭 9 · 참여 9 · 총 핀 수는 프로필 화면에 미표시(기존값 유지). 22:00 회차의 24시간 노출 200은 30일 합계(677)에 비해 비현실적으로 커 오독으로 보고 29로 정정",
+  "note": "Pinterest Analytics(2026-12-13 00:0x KST 읽기) · 지난 24시간(12.11~12.12) 노출 29 · 핀 클릭 0 · 아웃바운드 0 · 저장 0 · 참여는 화면 0 이었으나 기존값 유지 / 지난 30일(11.12~12.12) 노출 705 · 핀 클릭 9 · 참여 9 · 총 핀 수는 프로필 화면에 미표시(기존값 유지)",
   "outbound_clicks_24h": 0,
   "pins": 73,
   "saves_24h": 0
@@ -2144,6 +2144,11 @@
   ],
   "today": [
    {
+    "time": "00:09",
+    "title": "00시 점검 — 네 사이트 읽기 완료, 판매·조회 변화 없음",
+    "detail": "KDP 주문 0·KENP 0·로열티 미표시 · Gumroad 조회 82·유료 0·무료 2·$0 · Pinterest 24h 노출 29·클릭 0 / 30일 705·9 · YouTube Stories 구독 0·28일 19·0.3h / 로켓특가 28일 1,003·1.0h·노출 59 / 주방살림 28일 2,058·2.9h·노출 308"
+   },
+   {
     "time": "23:06",
     "title": "23시 점검 — 판매 0 유지, 노출 소폭 변동",
     "detail": "KDP orders 0·KENP 0·$0(Bookshelf Live 8) · Gumroad views 82·유료 0·다운로드 2·$0 · Pinterest 24h 노출 29(30일 705·클릭 9) · YouTube 구독자 0(로켓·주방 28일 조회 1천·2.1천 축약)"
@@ -2337,16 +2342,11 @@
     "detail": "KDP Orders 0·KENP 0 · Gumroad Views 72·Sales 1(무료)·수익 $0·상품 61 · Pinterest 24h 노출 69(직전 39)·핀 68 · YT 구독자 0/0/0 · 28일 조회 Stories 3 / 로켓 832 / 주방 1.9천",
     "time": "11:26",
     "title": "11시 점검 — 네 사이트 실측, 숫자 변동 거의 없음"
-   },
-   {
-    "detail": "KDP 0 units·0 KENP·로열티 화면 미표시 · Gumroad 조회 73·유료 0·다운로드 2·상품 59개(58 게시) · Pinterest 24h 노출 39·클릭 0·저장 0 · YouTube 구독자 0 · 로켓 28일 832 유지·12/11 생활 쟁여템 5종 신규 공개 · 주방 28일 1,901/2.8h · 스토리 28일 3/0.1h",
-    "time": "10:26",
-    "title": "10시 점검 — 판매 0 유지, 로켓특가 신규 쇼츠 1편"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-12 23:05 KST",
+  "as_of": "2026-12-13 00:08 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2898,7 +2898,7 @@
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-12 23:05 KST",
+  "as_of": "2026-12-13 00:08 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3101,7 +3101,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-12 23:0x KST 채널 전환 시도) · 전환 후 '내 채널 J STUDIO Stories' 문구를 확인하지 못해 이번 회차 수치 읽기 보류(기존값 유지)",
+     "note": "J STUDIO Stories(2026-12-13 00:0x KST, '내 채널 J STUDIO Stories' 확인) · 구독자 0 · 28일 조회 19 · 시청 0.3h · 28일 노출 37 · 누적 조회·예상 수익·수익 창출 상태는 화면에서 확인 못 해 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3339,7 +3339,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-12 23:0x KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 28일 조회 '1천' 축약·시청 1.0h · 12/12 자취 장보기 5종 쇼츠 38회·평균 조회율 128%·좋아요 0 · 누적 조회·28일 노출·예상 수익·수익 창출 상태는 이번 화면에서 확인 못 해 기존값 유지",
+     "note": "오늘의 로켓특가(2026-12-13 00:0x KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 28일 조회 '1천' 축약(상세 합계 1,003, 11.14~12.11) · 시청 1.0h · 28일 노출 59 · 예상 수익 '—' · 수익 창출은 구독자 500명·1,000명 요건 안내 · 누적 조회는 전체 기간 카드가 없어 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3427,11 +3427,11 @@
      {
       "date": "2026-12-12",
       "likes": 0,
-      "note": "12/12 공개 · 14:0x KST 대시보드 조회 34 · 평균 조회율 147.5% · 댓글 1",
+      "note": "2026-12-12 공개 · 2026-12-13 00:0x KST 스튜디오 대시보드 조회 38 · 평균 조회율 129.0% · 좋아요 0",
       "status": "공개",
       "subject": "그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54%",
       "title": "12/12 자취 장보기 5종｜그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54% #shorts #로켓특가 #쿠팡특가",
-      "views": 36
+      "views": 38
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -3476,7 +3476,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-12 23:0x KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 28일 조회 '2.1천' 축약·시청 2.9h · 대시보드 최근 쇼츠(밀폐용기 5종) 11회·평균 조회율 36.2%·좋아요 0(기존 항목 1,193회와 기준이 달라 갱신하지 않음) · 누적 조회·28일 노출·예상 수익·수익 창출 상태는 이번 화면에서 확인 못 해 기존값 유지",
+     "note": "주방살림 픽(2026-12-13 00:0x KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 28일 조회 '2.1천' 축약(상세 합계 2,058, 11.14~12.11) · 시청 2.9h · 28일 노출 308 · 예상 수익 표시 없음 · 수익 창출 상태 미확인 · 누적 조회는 전체 기간 카드가 없어 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3551,11 +3551,11 @@
      {
       "date": "2026-12-12",
       "likes": 0,
-      "note": "12/9 22:10 KST 콘텐츠 목록 · 예약 공개 2026-12-12 · 조회수 0 · 2026-12-12 공개 확인(19:07 KST 콘텐츠 목록 공개 행, 조회 4)",
+      "note": "2026-12-12 공개 · 2026-12-13 00:0x KST 스튜디오 최신 Shorts 실적 카드 조회 12 · 평균 조회율 36% · 좋아요 0",
       "status": "공개",
       "title": "냉장고 정리 수납 4종 | 2.8만원 정리 세팅",
       "video_id": "aUsNCdc2NCc",
-      "views": 4
+      "views": 12
      },
      {
       "date": "2026-12-13",
