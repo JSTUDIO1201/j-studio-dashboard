@@ -976,7 +976,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(2026.11.12~12.12 UTC, 2026-12-13 06:00 KST 읽기) · Views 82 · Sales 1(무료 상품 $0 기록) · Downloads 2 · Total $0 · 상품 목록 화면 41개(Published 35·Unpublished 6) → products_count 는 기존 목록 길이 유지",
+  "note": "Gumroad Analytics(2026.11.12~12.12 UTC, 2026-12-13 07:01 KST 읽기) · Views 82 · Sales 1(Total $0 · 무료 상품 기록) · Downloads 2 · Total $0 · 잔액 $0 · 상품 목록 66개(Published 60·Unpublished 6) → products_count 는 기존 목록 길이 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -1911,11 +1911,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-13 06:10 KST",
+  "as_of": "2026-12-13 07:16 KST",
   "data_basis": "12/13 00:59~01:02 KST 브라우저 실측(읽기 전용) · KDP Reports This month 주문 0·KENP 0·'You have no sales to report.'(Estimated royalties·기간·Bookshelf Live 권수 미확인 → 기존값 유지) · Gumroad Analytics(2026-11-12~12-12) Views 82·Sales 1·Downloads 2·Total $0·Balance 미확인·유료/무료 구분 미확인(기존값 유지)·상품 수 미확인(기존값 유지) · Pinterest 지난 24시간 지표가 ','·'-' 와 '표시할 데이터가 충분하지 않습니다' 로 나와 숫자 없음(기존값 유지)·30일·총 핀 수 미확인 · YouTube 3채널 '내 채널' 이름 대조 후 실측(Stories 구독자 0·28일 19회·시청 0.3h / 로켓특가 구독자 0·28일 '1천' 축약·시청 1.0h·최신 쇼츠 38회 / 주방살림픽 구독자 0·28일 '2.1천' 축약·시청 2.9h·최신 쇼츠 13회·평균 조회율 36.2%) · 28일 노출수·예상 수익·수익 창출 상태는 이번에 확인 못 해 기존값 유지 · 12/13 작은방 무드연구소 4편(mYspVO1Y9OU) 예약 업로드·조회수 갱신 반영 · 12/13 작은방 무드연구소 5편(ehwyEPxz-9c) 예약 업로드·조회수 갱신 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-13T06:09:04+09:00"
+  "updated_at": "2026-12-13T07:16:16+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -1923,7 +1923,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 30,
-  "note": "Pinterest Analytics(지난 24시간 2026.12.11~12.12, 2026-12-13 06:01 KST 읽기) · 노출 30 · 핀 클릭 0 · 아웃바운드 0 · 저장 0 · 참여 0 · 프로필 총 핀 수 화면 미표시 → 기존값 유지",
+  "note": "Pinterest Analytics(지난 24시간 2026.12.11–12.12, 2026-12-13 07:02 KST 읽기) · 노출 30 · 핀 클릭 0 · 아웃바운드 0 · 저장 0 · 참여 0 · 프로필 화면 본문이 비어 총 핀 수 미확인 → 기존값 유지",
   "outbound_clicks_24h": 0,
   "pins": 73,
   "saves_24h": 0
@@ -2144,6 +2144,11 @@
   ],
   "today": [
    {
+    "time": "07:16",
+    "title": "07시 점검 — 네 사이트 실측 갱신",
+    "detail": "KDP 주문 0·KENP 0 / Gumroad Views 82·Sales 1·$0·상품 66(게시 60) / Pinterest 24시간 노출 30·클릭 0 / YouTube 28일 조회 Stories 19·로켓 997·주방 2,058"
+   },
+   {
     "time": "06:09",
     "title": "06시 점검 — 네 사이트 숫자 갱신",
     "detail": "KDP 주문 0·KENP 0·로열티 미표시 / Gumroad 82뷰·유료 0·다운 2 / Pinterest 24시간 노출 30·클릭 0 / YouTube 28일 조회 Stories 19·Rocket 1,003·Kitchen 2,058"
@@ -2337,16 +2342,11 @@
     "detail": "KDP Units 0·KENP 0·로열티 잠금 / Gumroad Views 77·무료 2·유료 0·상품 61(게시 55) / Pinterest 24시간 지표 전부 '—' / YouTube 스토리즈·로켓·주방살림 숫자 변동 없음(주방살림 28일 1,901·시청 2.8h·노출 254)",
     "time": "17:14",
     "title": "17시 점검 — 네 사이트 모두 읽음, 숫자 변동 없음"
-   },
-   {
-    "detail": "KDP 0 units·0 KENP·$0(로열티 잠금) · Gumroad 조회 77·유료 0·무료 2·상품 61(게시 55) · Pinterest 핀 68·24h 노출 71·클릭 0 · YouTube Stories 구독 0/누적 3 · 로켓특가 832 · 주방살림 28일 1,901",
-    "time": "16:22",
-    "title": "16시 점검 — 네 사이트 숫자 변동 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-13 06:10 KST",
+  "as_of": "2026-12-13 07:16 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2898,7 +2898,7 @@
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-13 06:10 KST",
+  "as_of": "2026-12-13 07:16 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3133,7 +3133,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio '내 채널 J STUDIO Stories' 확인(2026-12-13 06:07 KST) · 구독자 0 · 28일 조회 19 · 28일 시청 0.3h · 28일 노출 37 · 28일 예상 수익 미표시 · 누적 조회는 이번 화면에서 확인 못 함(기존값 유지)",
+     "note": "YouTube Studio '내 채널 J STUDIO Stories' 확인(2026-12-13 07:06 KST) · 구독자 0 · 전체 기간 조회 19 · 28일 조회 19 · 28일 시청 0.3h · 28일 노출 37 · 28일 예상 수익 —(표시 없음) · 수익 창출 '시작하기' 단계",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3371,11 +3371,11 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio '내 채널 오늘의 로켓특가' 확인(2026-12-13 06:07 KST) · 구독자 0 · 28일 조회 1,003(화면 축약 '1천') · 28일 시청 1.0h · 28일 노출 59 · 28일 예상 수익 미표시 · 누적 조회·수익 창출 상태는 이번 화면에서 확인 못 함(기존값 유지)",
+     "note": "YouTube Studio '내 채널 오늘의 로켓특가' 확인(2026-12-13 07:10 KST) · 구독자 0 · 전체 기간 조회 997 · 28일 조회 997 · 28일 시청 1.0h · 28일 노출 59 · 28일 예상 수익 표시 없음 · 수익 창출 시작 전",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
-     "views_28d": 1003,
+     "views_28d": 997,
      "views_48h": 268,
      "views_total": 1003,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
@@ -3389,7 +3389,7 @@
       "avg_view_pct": 37.8,
       "date": "2026-12-09",
       "likes": 1,
-      "note": "12/12 00:11 KST API 실측 69회 · 좋아요 0",
+      "note": "12/13 07:10 KST Shorts 콘텐츠 목록 69회 · 좋아요 미확인",
       "status": "공개",
       "subject": "화장지·물티슈·유연제·오트밀·밥용기 최대 52%",
       "title": "12/9 골드박스 실속 5종",
@@ -3401,7 +3401,7 @@
       "avg_view_pct": 67.0,
       "date": "2026-12-08",
       "likes": 1,
-      "note": "12/12 00:11 KST API 실측 169회 · 좋아요 1",
+      "note": "12/13 07:10 KST Shorts 콘텐츠 목록 169회 · 좋아요 미확인",
       "status": "공개",
       "subject": "가전 특가 5종",
       "title": "가전특가 5종 한 번에! 로켓특가 총정리",
@@ -3438,7 +3438,7 @@
       "avg_view_rate": 83.0,
       "date": "2026-12-10",
       "likes": 0,
-      "note": "12/12 00:11 KST API 실측 117회 · 좋아요 0",
+      "note": "12/13 07:10 KST Shorts 콘텐츠 목록 118회 · 좋아요 0",
       "status": "공개",
       "subject": "가습기·다우니·장갑·핸드솝·앰플 최대 69%",
       "title": "12/10 골드박스 겨울 케어 5종",
@@ -3449,7 +3449,7 @@
       "avg_view_pct": 55.0,
       "date": "2026-12-11",
       "likes": 0,
-      "note": "12/12 00:11 KST API 실측 130회 · 좋아요 0",
+      "note": "12/13 07:10 KST Shorts 콘텐츠 목록 127회 · 좋아요 0",
       "status": "공개",
       "subject": "세탁세제·물티슈·치약·청소티슈·매직펑펑",
       "title": "생활 쟁여템 5종｜세탁세제·물티슈·치약·청소티슈·매직펑펑",
@@ -3460,11 +3460,11 @@
       "avg_view_pct": 128.0,
       "date": "2026-12-12",
       "likes": 0,
-      "note": "12/13 03:04 KST 콘텐츠 목록 실측 40회 · 평균 조회율 128%(통계 화면 표기) · 좋아요 0",
+      "note": "12/13 07:10 KST Shorts 콘텐츠 목록 44회 · 좋아요 0 · 대시보드 평균 조회율 128%",
       "status": "공개",
       "subject": "그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54%",
       "title": "12/12 자취 장보기 5종｜그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54% #shorts #로켓특가 #쿠팡특가",
-      "views": 40
+      "views": 44
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -3505,11 +3505,11 @@
      "monetization": {
       "residence": "대한민국",
       "shorts_views_required": 10000000,
-      "state": "미수익화",
+      "state": "미수익화(수익 창출 시작 전)",
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio '내 채널 주방살림 픽' 확인(2026-12-13 06:07 KST) · 28일 조회 2,058 · 28일 시청 2.9h · 28일 노출 309 · 28일 예상 수익 미표시 · 구독자·누적 조회·수익 창출 상태는 이번 화면에서 확인 못 함(기존값 유지)",
+     "note": "YouTube Studio '내 채널 주방살림 픽' 확인(2026-12-13 07:15 KST) · 구독자 0 · 28일 조회 2,058 · 28일 시청 2.9h · 28일 노출 309 · 28일 예상 수익 표시 없음 · 전체 기간 카드는 '2.0천' 축약이라 정확값 미확인 → 기존값 유지 · 수익 창출 시작 전",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3527,7 +3527,7 @@
       "avg_view_pct": 42.9,
       "date": "2026-12-07",
       "likes": 2,
-      "note": "12/12 12:1x KST 콘텐츠 목록 1,186 · 28일 표 1,193 · 기간 기준이 달라 큰 값 유지",
+      "note": "12/13 07:15 KST Shorts 콘텐츠 목록 1,187회 · 좋아요·평균 조회율 미표시",
       "status": "공개",
       "subject": "유리 · 트라이탄 · 스텐 · 김치통 · 냉동밥",
       "title": "자취·주부 밀폐용기 추천 5종",
@@ -3551,7 +3551,7 @@
       "avg_view_pct": 37.0,
       "date": "2026-12-09",
       "likes": 0,
-      "note": "12/12 12:1x KST 콘텐츠 목록 조회수 551(누적) · 28일 표 560은 48시간 값이라 누적 551로 정정",
+      "note": "12/13 07:15 KST Shorts 콘텐츠 목록 550회 · 좋아요·평균 조회율 미표시",
       "status": "공개",
       "subject": "설거지·싱크대 살림 꿀템 5종",
       "title": "설거지·싱크대 살림 꿀템 5종 총정리 | 3.6만원 세팅",
@@ -3564,7 +3564,7 @@
       "avg_view_rate": 8.3,
       "date": "2026-12-10",
       "likes": 0,
-      "note": "12/13 03:04 KST Shorts 콘텐츠 목록 조회수 61 · 평균 조회율·좋아요는 목록에 표시 없음",
+      "note": "12/13 07:15 KST Shorts 콘텐츠 목록 61회 · 좋아요·평균 조회율 미표시",
       "status": "공개",
       "title": "프라이팬·냄비 살림 4종 총정리 | 5.6만원 세팅",
       "video_id": "JEpJmbDNyZM",
@@ -3574,7 +3574,7 @@
       "avg_view_pct": 51.0,
       "date": "2026-12-11",
       "likes": 0,
-      "note": "12/13 03:04 KST Shorts 콘텐츠 목록 조회수 87 · 평균 조회율·좋아요는 목록에 표시 없음",
+      "note": "12/13 07:15 KST Shorts 콘텐츠 목록 87회 · 좋아요·평균 조회율 미표시",
       "published": "2026-12-11",
       "status": "공개",
       "title": "도마 위생 4종 총정리 | 4.6만원이면 끝",
@@ -3585,11 +3585,11 @@
       "avg_view_pct": 36.2,
       "date": "2026-12-12",
       "likes": 0,
-      "note": "12/13 03:04 KST Shorts 콘텐츠 목록 조회수 13 · 평균 조회율·좋아요는 목록에 표시 없음",
+      "note": "12/13 07:15 KST 목록 20회 · 인사이트 24회 · 좋아요 0 · 시청 지속 시간 '데이터 불충분' → 큰 값 24 유지",
       "status": "공개",
       "title": "냉장고 정리 수납 4종 | 2.8만원 정리 세팅",
       "video_id": "aUsNCdc2NCc",
-      "views": 15
+      "views": 24
      },
      {
       "date": "2026-12-13",
