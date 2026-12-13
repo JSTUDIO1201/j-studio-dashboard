@@ -101,19 +101,20 @@
   },
   {
    "isbn": "979-8-15-164226-2",
-   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "link": "https://www.amazon.com/dp/B0HVWL8KX1",
    "name": "Cozy Forest Vol. 2 (페이퍼백)",
-   "note": "KDP 제출 12/13 09:29 KST → In review · ISBN 979-8-15-164226-2 · 시리즈 cozy forest & animal friends #02 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.5MB) · Previewer 이슈 0건",
+   "note": "Live(12/13 13:18 Bookshelf·아마존 확인) · ASIN B0HVWL8KX1 · 아마존 페이지 In Stock·Add to Cart/Buy Now($9.99) · 아마존 발행일 2026-12-13 · 92p · ISBN 979-8-15-164226-2 · 시리즈 cozy forest & animal friends #02 · 12/13 13:23 핀터레스트 아마존 페이퍼백 핀 게시(Cozy Forest 보드 7핀)",
    "platform": "Amazon KDP",
    "price": "$9.99",
    "sales": 0,
-   "status": "In review"
+   "status": "Live",
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626303484/"
   },
   {
    "isbn": "979-8-15-165311-4",
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "name": "Cozy Forest Vol. 3 (페이퍼백)",
-   "note": "KDP 제출 12/13 09:35 KST → In review · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.9MB) · Previewer 이슈 0건",
+   "note": "KDP 제출 12/13 09:35 KST → In review(13:18 Bookshelf 재확인 시점까지 In review) · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.9MB) · Previewer 이슈 0건",
    "platform": "Amazon KDP",
    "price": "$9.99",
    "sales": 0,
@@ -2026,19 +2027,20 @@
    },
    {
     "isbn": "979-8-15-164226-2",
-    "link": "https://kdp.amazon.com/en_US/bookshelf",
+    "link": "https://www.amazon.com/dp/B0HVWL8KX1",
     "name": "Cozy Forest Vol. 2 (페이퍼백)",
-    "note": "KDP 제출 12/13 09:29 KST → In review · ISBN 979-8-15-164226-2 · 시리즈 cozy forest & animal friends #02 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.5MB) · Previewer 이슈 0건",
+    "note": "Live(12/13 13:18 Bookshelf·아마존 확인) · ASIN B0HVWL8KX1 · 아마존 페이지 In Stock·Add to Cart/Buy Now($9.99) · 아마존 발행일 2026-12-13 · 92p · ISBN 979-8-15-164226-2 · 시리즈 cozy forest & animal friends #02 · 12/13 13:23 핀터레스트 아마존 페이퍼백 핀 게시(Cozy Forest 보드 7핀)",
     "platform": "Amazon KDP",
     "price": "$9.99",
     "sales": 0,
-    "status": "In review"
+    "status": "Live",
+    "pinterest_pin": "https://kr.pinterest.com/pin/678917712626303484/"
    },
    {
     "isbn": "979-8-15-165311-4",
     "link": "https://kdp.amazon.com/en_US/bookshelf",
     "name": "Cozy Forest Vol. 3 (페이퍼백)",
-    "note": "KDP 제출 12/13 09:35 KST → In review · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.9MB) · Previewer 이슈 0건",
+    "note": "KDP 제출 12/13 09:35 KST → In review(13:18 Bookshelf 재확인 시점까지 In review) · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.9MB) · Previewer 이슈 0건",
     "platform": "Amazon KDP",
     "price": "$9.99",
     "sales": 0,
@@ -2063,11 +2065,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-13 13:00 KST",
-  "data_basis": "Firebase 클라우드 /jstudio.json(12/13 11:05 KST) 기준 + 12/13 12:00 회차 KDP·Gumroad·Pinterest·YouTube(스토리·로켓·주방) 화면 실측",
+  "as_of": "2026-12-13 13:35 KST",
+  "data_basis": "GitHub j-studio-dashboard data.json(13:08 KST) 기준 + 12/13 13:18 KDP Bookshelf·아마존 상세페이지 실측(Forest Vol.2 Live·Forest Vol.3 In review·Sea Turtle Live·Sleepy Bunny Live) + 13:23~13:33 핀터레스트 3핀 게시",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-13T13:08:01+09:00"
+  "updated_at": "2026-12-13T13:35:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2075,9 +2077,9 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 35,
-  "note": "Pinterest Analytics(지난 24시간, 2026-12-13 13:00 KST 읽기) · 화면에 '표시할 데이터가 충분하지 않습니다' 안내가 떠 24시간 값 확정 불가(노출 201 은 24시간 값으로 확정 못 함) → 기존값 유지 · 총 핀 수 프로필 화면 미표시(기존값 유지)",
+  "note": "Pinterest Analytics(지난 24시간, 2026-12-13 13:00 KST 읽기) · 화면에 '표시할 데이터가 충분하지 않습니다' 안내로 24시간 값 확정 불가(기존값 유지) · 12/13 13:35 프로필 핀 81개 실측 · 이번 반영 3핀: Cozy Forest Vol.2 아마존 페이퍼백(pin/678917712626303484 · 보드 7핀) · Sea Turtle Kindle(pin/678917712626303517 · Bedtime Stories 보드 3핀) · Sleepy Bunny Kindle(pin/678917712626303536 · Picture Books 보드 6핀), 모두 AI 수정 표시",
   "outbound_clicks_24h": 0,
-  "pins": 78,
+  "pins": 81,
   "saves_24h": 0
  },
  "schedule": {
@@ -2674,18 +2676,19 @@
    "concept": "달빛 길을 따라 바다로 들어간 아기 거북",
    "format": "Kindle eBook · 16p",
    "kenp": 0,
-   "link": "https://kdp.amazon.com/en_US/bookshelf",
-   "note": "시리즈 j studio picture book series Book 5 연결 확인 · 12/13 09:47 KDP 제출 → In review · 카테고리 2(Animals > Fish & Marine Life > Fiction / Literature & Fiction > Bedtime & Dreaming) · Reading age 2–7 · Previewer 0 spelling / 0 image",
+   "link": "https://www.amazon.com/dp/B0HV18KZ7T",
+   "note": "KDP Title ID A2BX11UID2JD1R → 아마존 ASIN B0HV18KZ7T · Live(12/13 13:18 Bookshelf 확인) · 상세페이지 공개(미국 발행일 12/13이라 현재 Pre-order 1-Click) · $3.99 · 70% · KDP Select · 시리즈 j studio picture book series Book 5 · 12/13 13:28 핀터레스트 Kindle 핀 게시(Bedtime Stories 보드 3핀)",
    "price_usd": 3.99,
    "reg_date": "2026-12-13",
    "royalty_pct": 70,
    "royalty_per_copy_usd": 2.35,
    "sales": 0,
-   "status": "심사 중",
-   "status_label": "12/13 09:47 제출 · In review (A2BX11UID2JD1R · Book 5)",
+   "status": "Live",
+   "status_label": "Live · 판매 중 (12/13 13:18 확인)",
    "title": "The Little Sea Turtle’s Starlight Swim",
-   "title_id": "A2BX11UID2JD1R",
-   "vol": 5
+   "title_id": "B0HV18KZ7T",
+   "vol": 5,
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626303517/"
   },
   {
    "concept": "비 오는 날 길을 잃은 개구리가 찾은 버섯집",
@@ -2972,19 +2975,19 @@
    "format": "Kindle eBook · 12p · Ages 1–3",
    "gumroad": "",
    "kenp": 0,
-   "link": "https://kdp.amazon.com/en_US/bookshelf",
-   "note": "검로드 판매중지(2026-12-11, KDP Select 독점 준수) → KDP 전자책 제출 대기 · 주간 한도 해제 12/13 09:00 KST · 12/11 17:40 원고(EPUB/PDF)에 새 유튜브 QR 반영 완료 — 3쪽(저작권) 안내 박스 + 맨 뒷장 QR(https://youtu.be/2gq02Lq3rIo) · 12/13 등록 때 이 원고 그대로 제출 · 12/13 09:53 KDP 등록 완료(In review, Title ID A2M9PIFE5QE00C · 신규 시리즈 First Words & Toddler Stories(PXDS0EHADFC) Book 3, QR판 EPUB 업로드)",
-   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626246618/",
+   "link": "https://www.amazon.com/dp/B0HTKBY9H5",
+   "note": "KDP Title ID A2M9PIFE5QE00C → 아마존 ASIN B0HTKBY9H5 · Live(12/13 13:18 Bookshelf 확인) · 상세페이지 공개(미국 발행일 12/13이라 현재 Pre-order 1-Click) · 시리즈 First Words & Toddler Stories Book 3 · QR판 EPUB · $3.99 · 70% · KDP Select · 12/13 13:33 핀터레스트 Kindle 핀 게시(Picture Books 보드 6핀) · 아마존 시리즈 표기는 Book 1 of 1로 보임(전파 지연 추정, Edit book order 재확인 필요)",
+   "pinterest_pin": "https://kr.pinterest.com/pin/678917712626303536/",
    "price_usd": 3.99,
    "reg_date": "2026-12-13",
    "royalty_pct": 70,
    "royalty_per_copy_usd": 2.35,
    "sales": 0,
    "series": "First Words & Toddler Stories (Ages 1–3)",
-   "status": "심사 중",
-   "status_label": "12/13 09:53 제출 · In review (A2M9PIFE5QE00C · Book 3)",
+   "status": "Live",
+   "status_label": "Live · 판매 중 (12/13 13:18 확인)",
    "title": "Goodnight, Sleepy Bunny",
-   "title_id": "A2M9PIFE5QE00C",
+   "title_id": "B0HTKBY9H5",
    "vol": 23
   },
   {
@@ -3029,8 +3032,8 @@
   }
  ],
  "summary": {
-  "coloring_in_review": 2,
-  "coloring_live": 68,
+  "coloring_in_review": 1,
+  "coloring_live": 69,
   "coloring_titles": 86,
   "coloring_waiting": 16,
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
@@ -3042,11 +3045,11 @@
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
-  "next_kdp_items": "12/13 완료 — 아동 5권 The Little Sea Turtle’s Starlight Swim(A2BX11UID2JD1R) · 유아 3권 Goodnight, Sleepy Bunny(A2M9PIFE5QE00C), 둘 다 In review · 다음 12/20: 유아용 Moo, Woof, Hello! + 아동용 6권 The Little Rainy-Day Mushroom House · 이후 매주 같은 방식으로 유아 3·4·5번 + 아동 7~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 (2027-03-14 이후 대기열)",
+  "next_kdp_items": "12/13 완료 — 아동 5권 The Little Sea Turtle’s Starlight Swim(ASIN B0HV18KZ7T)·유아 3권 Goodnight, Sleepy Bunny(ASIN B0HTKBY9H5) 둘 다 Live(13:18 확인) · 다음 12/20: 유아용 Moo, Woof, Hello! + 아동용 6권 The Little Rainy-Day Mushroom House · 이후 매주 같은 방식으로 유아 3·4·5번 + 아동 7~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 (2027-03-14 이후 대기열)",
   "pinterest_clicks_24h": 0,
   "pinterest_impressions_24h": 35,
-  "storybooks_in_review": 2,
-  "storybooks_live": 4,
+  "storybooks_in_review": 0,
+  "storybooks_live": 6,
   "storybooks_total": 25,
   "storybooks_waiting": 19
  },
