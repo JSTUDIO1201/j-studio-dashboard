@@ -2061,15 +2061,15 @@
   "kenp_pages": 0,
   "reports_note": "KDP Reports(12/13 14:00 KST) · Orders 2026-12-01~12-13 Units 0 · KENP 0 · MTD 'no sales to report' · 예상 로열티는 'settings' 안내만 있어 기존값 유지 · Bookshelf: Kindle 6권 Live $3.99(B0HTKBY9H5·B0HV18KZ7T·B0HTKFL6Q8·B0HTKLF26T·B0HTZTGZLR·B0HTKDLFQ2) · Cozy Forest Vol.1 B0HTZX1KC7·Vol.2 B0HVWL8KX1 Live · Vol.3 In review(ASIN 미표시) · Cozy Rooms Vol.2 B0HV1FL9RK·Vol.3 B0HTZSQSWL Live · 페이퍼백 $9.99",
   "royalty_usd": 0,
-  "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 In review(12/13 09:47, A2BX11UID2JD1R) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny In review(12/13 09:53, A2M9PIFE5QE00C, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
+  "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-13 14:10 KST",
-  "data_basis": "Firebase 클라우드 /jstudio.json(13:35 KST) 기준 + 12/13 14:00~14:07 KDP·Gumroad·Pinterest·YouTube 3채널 실측",
+  "as_of": "2026-12-13 14:25 KST",
+  "data_basis": "Firebase 클라우드 /jstudio.json(13:35 KST) 기준 + 12/13 14:00~14:07 KDP·Gumroad·Pinterest·YouTube 3채널 실측 · 12/13 14:20 Pinterest 유아 3권 옛 검로드용 핀 1개 삭제·핀 80 확인",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-13T14:08:31+09:00"
+  "updated_at": "2026-12-13T14:25:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2077,9 +2077,9 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 51,
-  "note": "Pinterest Analytics(12/13 14:02 KST) · 지난 30일: 노출 678 · 클릭 0 · 저장 0 · 참여 9 · 24시간: 노출 51 · 클릭 0 · 저장 0 · 참여 0 · 전체 핀 개수는 프로필 화면이 비어 확인 못 해 기존값 81 유지",
+  "note": "Pinterest Analytics(12/13 14:02 KST) · 지난 30일: 노출 678 · 클릭 0 · 저장 0 · 참여 9 · 24시간: 노출 51 · 클릭 0 · 저장 0 · 참여 0 · 12/13 14:20 옛 검로드용 핀 https://kr.pinterest.com/pin/678917712626246618/(INSTANT PDF 이미지·kejinny.gumroad.com/l/goodnight-sleepy-bunny 링크) 삭제 → 핀 81에서 80(프로필 __PWS_DATA__ pin_count 80 실측) · First Words & Toddler Stories · Picture Books 보드 6→5핀 · 아마존 Kindle 핀(https://kr.pinterest.com/pin/678917712626303536/)은 유지",
   "outbound_clicks_24h": 0,
-  "pins": 81,
+  "pins": 80,
   "saves_24h": 0
  },
  "schedule": {
@@ -2297,6 +2297,11 @@
    }
   ],
   "today": [
+   {
+    "time": "14:20",
+    "title": "🧹 Pinterest 유아 3권 옛 검로드 핀 삭제",
+    "detail": "Goodnight, Sleepy Bunny 검로드용 핀(pin/678917712626246618) 삭제 → 프로필 핀 81→80, Picture Books 보드 6→5핀. 아마존 Kindle 핀(pin/678917712626303536)만 유지. 유아 1·2·4·5권 검로드 핀은 KDP 전이라 그대로 둠."
+   },
    {
     "time": "14:08",
     "title": "14시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 실측",
@@ -2966,7 +2971,7 @@
    "gumroad": "",
    "kenp": 0,
    "link": "https://www.amazon.com/dp/B0HTKBY9H5",
-   "note": "KDP Title ID A2M9PIFE5QE00C → 아마존 ASIN B0HTKBY9H5 · Live(12/13 13:18 Bookshelf 확인) · 상세페이지 공개(미국 발행일 12/13이라 현재 Pre-order 1-Click) · 시리즈 First Words & Toddler Stories Book 3 · QR판 EPUB · $3.99 · 70% · KDP Select · 12/13 13:33 핀터레스트 Kindle 핀 게시(Picture Books 보드 6핀) · 아마존 시리즈 표기는 Book 1 of 1로 보임(전파 지연 추정, Edit book order 재확인 필요)",
+   "note": "KDP Title ID A2M9PIFE5QE00C → 아마존 ASIN B0HTKBY9H5 · Live(12/13 13:18 Bookshelf 확인) · 상세페이지 공개(미국 발행일 12/13이라 현재 Pre-order 1-Click) · 시리즈 First Words & Toddler Stories Book 3 · QR판 EPUB · $3.99 · 70% · KDP Select · 12/13 13:33 핀터레스트 Kindle 핀 게시(Picture Books 보드 6핀) · 아마존 시리즈 표기는 Book 1 of 1로 보임(전파 지연 추정, Edit book order 재확인 필요) · 12/13 14:20 옛 검로드용 핀(pin/678917712626246618) 삭제 — 아마존 Kindle 핀만 유지(Picture Books 보드 6→5핀, 프로필 핀 80)",
    "pinterest_pin": "https://kr.pinterest.com/pin/678917712626303536/",
    "price_usd": 3.99,
    "reg_date": "2026-12-13",
