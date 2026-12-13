@@ -1043,7 +1043,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(2026.11.13~12.13 UTC, 12/14 02:59 KST) · Views 87 · Sales 1(무료 샘플 $0 주문 → paid_sales 0) · Downloads 2 · Total $0 · Products 화면 71개(Published 65 · Unpublished 6) — 개수 키는 은진 님 목록 기준 기존값 유지",
+  "note": "Gumroad Analytics(2026.11.13~12.13 UTC, 12/14 04:00 KST) · Views 87 · Sales 1(무료 샘플 $0 주문 → paid_sales 0) · Downloads 2 · Total $0 · Products 화면 71개(Published 65 · Unpublished 6) — 개수 키는 은진 님 목록 기준 기존값 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -2059,25 +2059,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/14 03:03 KST) · 보고서 기간 Dec 1 - 14, 2026 · Orders Units Processed 0 · Units Refunded 항목 화면에 없음 · KENP Pages Read 0 · Estimated Royalties $0.00 · 화면에 기준 시각(as of) 표시 없음 · Bookshelf 확인: Goodnight, Sleepy Bunny Kindle Live·Paperback In review / Milo & Coco's Cozy Day Kindle Live / The Little Sea Turtle's Starlight Swim Kindle Live·Paperback Live / Cozy Rooms Vol.1 Paperback Live",
+  "reports_note": "KDP Reports(12/14 03:59 KST) · 보고서 기간 'This month'(화면에 구체적 날짜 범위 미표시) · Orders Units Processed 0 · KENP Pages Read 0 · Estimated Royalties $0.00 · 화면에 기준 시각(as of) 표시 없음",
   "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-14 03:05 KST",
+  "as_of": "2026-12-14 04:06 KST",
   "data_basis": "Firebase 클라우드 /jstudio.json(12/14 00:00 KST) 기준 + 12/14 01:00 KDP·Gumroad·Pinterest·YouTube 3채널 실측",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-14T03:08:47+09:00"
+  "updated_at": "2026-12-14T04:06:20+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring",
-  "clicks_24h": 0,
+  "clicks_24h": 1,
   "engagement_24h": 1,
-  "impressions_24h": 93,
-  "note": "Pinterest Analytics(지난 24시간, 2026.12.12–12.13 UTC · 12/14 03:04 KST) · 노출 93 · 참여도 1 · 저장 0 · 아웃바운드 클릭 0 · 핀 클릭 1 · 프로필에 총 핀 수 표시 없어 기존값 유지",
+  "impressions_24h": 94,
+  "note": "Pinterest Analytics(지난 24시간, 2026.12.12–12.13 UTC · 12/14 04:01 KST) · 노출 94 · 참여도 1 · 저장 0 · 아웃바운드 클릭 0 · 핀 클릭 1 · 프로필에 총 핀 수 표시 없어 기존값 유지",
   "outbound_clicks_24h": 0,
   "pins": 80,
   "saves_24h": 0
@@ -2298,6 +2298,11 @@
   ],
   "today": [
    {
+    "time": "04:06",
+    "title": "04시 점검 — 네 사이트 숫자 그대로, 새 유료 판매 없음",
+    "detail": "KDP units 0 · KENP 0 · 로열티 $0.00 / Gumroad views 87 · 유료 0 · 다운로드 2 / Pinterest 24시간 노출 94 · 클릭 1 · 저장 0 / YouTube 구독자 0·0·0, 28일 조회 Stories 19 · 로켓특가 1.0천 · 주방살림 2.1천"
+   },
+   {
     "time": "03:08",
     "title": "03시 점검 — 네 사이트 숫자 그대로",
     "detail": "KDP 0 units·0 KENP·$0.00 · Gumroad views 87·판매 0·다운로드 2 · Pinterest 24h 노출 93(참여 1·저장 0) · Stories 28일 19회·시청 0.3h · 로켓특가 28일 1천(축약)·시청 1.1h · 주방살림 28일 2.0천(축약)·누적 2,088·시청 3.0h"
@@ -2491,16 +2496,11 @@
     "detail": "KDP 판매 0·KENP 0 / Gumroad 30일 조회 82·다운로드 2·매출 $0·상품 66(게시 60) / Pinterest 24시간 노출 29→33·클릭 0 / YouTube 28일 Stories 9·로켓 968·주방 1.9천(1,969), 구독자 모두 0",
     "time": "15:09",
     "title": "15시 점검 — 네 사이트 실측, 숫자 거의 그대로"
-   },
-   {
-    "detail": "KDP 0 units·0 KENP·로열티 미표시(8권 Live) · Gumroad Views 82·Sales 1(무료 $0)·Downloads 2·$0·상품 66 · Pinterest 24h 노출 29·클릭 0·저장 0 / 30일 노출 688·클릭 9 · YouTube Stories 28일 9회·0.2h / 로켓특가 968회·0.9h / 주방살림 1.9천회·2.8h · 구독자 3채널 모두 0",
-    "time": "14:06",
-    "title": "14시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 실측, 유의미한 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-14 03:05 KST",
+  "as_of": "2026-12-14 04:06 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3047,14 +3047,14 @@
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
   "next_kdp_items": "12/13 완료 — 아동 5권 The Little Sea Turtle’s Starlight Swim(ASIN B0HV18KZ7T)·유아 3권 Goodnight, Sleepy Bunny(ASIN B0HTKBY9H5) 둘 다 Live(13:18 확인) · 다음 12/20: 유아용 Moo, Woof, Hello! + 아동용 6권 The Little Rainy-Day Mushroom House · 이후 매주 같은 방식으로 유아 3·4·5번 + 아동 7~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 (2027-03-14 이후 대기열)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 93,
+  "pinterest_impressions_24h": 94,
   "storybooks_in_review": 0,
   "storybooks_live": 6,
   "storybooks_total": 25,
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-14 03:05 KST",
+  "as_of": "2026-12-14 04:06 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3289,7 +3289,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio J STUDIO Stories(12/14 03:07 KST, '내 채널 J STUDIO Stories' 확인) · 구독자 0 · 28일 조회 19 · 시청 0.3h · 전체 기간 조회 카드·28일 노출·예상 수익·수익 창출 상태는 화면에서 확인 못 해 기존값 유지",
+     "note": "YouTube Studio J STUDIO Stories(12/14 04:03 KST, '내 채널 J STUDIO Stories' 확인 · 고유 영상 제목 Pip and the Cozy Forest Blanket 확인) · 구독자·누적 조회 카드·28일 노출·예상 수익·수익 창출 상태는 화면에서 확인 못 해 기존값 유지 · 28일 조회 19 · 시청 0.3h",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3543,7 +3543,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio 오늘의 로켓특가(12/14 03:07 KST) · 구독자 0 · 전체 기간 조회 '1.0천'·28일 '1천' 축약 표기라 정밀값 미확정 → 기존값 유지 · 시청 1.1h · 수익 창출 상태 '다음 목표 수익 창출 시작하기' · 28일 노출·예상 수익은 확인 못 해 기존값 유지",
+     "note": "YouTube Studio 오늘의 로켓특가(12/14 04:04 KST, 채널 ID UCiDBcdWabxEyrCQizjo58hQ 대시보드·12/13 쇼츠 제목 확인) · 구독자 0 · 28일 조회 '1.0천' 축약 표기라 정밀값 미확정 → 기존값 유지 · 시청 1.1h · 누적 조회·28일 노출·예상 수익·수익 창출 상태는 확인 못 해 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3640,14 +3640,14 @@
      },
      {
       "date": "2026-12-13",
-      "note": "12/13 21:07 KST Shorts 콘텐츠 목록 23회 · 대시보드 최근 실적 평균 조회율 54%·좋아요 0",
+      "note": "12/14 04:04 KST 대시보드 최근 실적 카드 · 조회 27 · 평균 조회율 54.3% · 좋아요 0",
       "status": "공개",
       "subject": "샴푸·로션·팩트·욕실클리너·핫팩 최대 57%",
       "title": "12/13 겨울 셀프케어 5종｜샴푸·로션·팩트·욕실클리너·핫팩 최대 57% #shorts #로켓특가 #쿠팡특가",
-      "views": 24,
+      "views": 27,
       "likes": 0,
       "retention": "62%",
-      "avg_view_pct": 54
+      "avg_view_pct": 54.3
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -3692,7 +3692,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio 주방살림 픽(12/14 03:07 KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 누적 조회 2,088 · 28일 '2.0천' 축약이라 정밀값 미확정 → 기존값 유지 · 시청 3.0h · 28일 노출·예상 수익·수익 창출 상태는 확인 못 해 기존값 유지",
+     "note": "YouTube Studio 주방살림 픽(12/14 04:05 KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 28일 조회 '2.1천' 축약이라 정밀값 미확정 → 기존값 유지 · 시청 3.0h · 28일 노출 '—' 표시 없음 · 예상 수익·수익 창출 상태 확인 못 해 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3777,12 +3777,13 @@
      },
      {
       "date": "2026-12-13",
-      "note": "12/13 21:10 KST · 콘텐츠 목록은 예약됨으로 표시됐으나 대시보드 최근 실적 카드에 게시 2시간 40분·조회 170회 → 공개로 판단(예약 시각 12/13 경과)",
+      "note": "12/13 21:10 KST · 콘텐츠 목록은 예약됨으로 표시됐으나 대시보드 최근 실적 카드에 게시 2시간 40분·조회 170회 → 공개로 판단(예약 시각 12/13 경과) · 12/14 04:05 KST 대시보드 최근 실적 조회 169·평균 조회율 38.1%·좋아요 0",
       "status": "공개",
       "title": "주방 수납·행주걸이 4종 | 3.1만원 수납 꿀템",
       "video_id": "lHNBuOj0pAc",
       "views": 170,
-      "likes": 1
+      "likes": 1,
+      "avg_view_pct": 38.1
      },
      {
       "date": "2026-12-14",
