@@ -100,24 +100,24 @@
    "status": "Live"
   },
   {
-   "isbn": "발급 예정",
+   "isbn": "979-8-15-164226-2",
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "name": "Cozy Forest Vol. 2 (페이퍼백)",
-   "note": "PDF 완성 · 12/6(일) 2순위 등록",
+   "note": "KDP 제출 12/13 09:29 KST → In review · ISBN 979-8-15-164226-2 · 시리즈 cozy forest & animal friends #02 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.5MB) · Previewer 이슈 0건",
    "platform": "Amazon KDP",
    "price": "$9.99",
    "sales": 0,
-   "status": "등록 대기"
+   "status": "In review"
   },
   {
-   "isbn": "발급 예정",
+   "isbn": "979-8-15-165311-4",
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "name": "Cozy Forest Vol. 3 (페이퍼백)",
-   "note": "PDF 완성 · 12/13(일) 등록 예정",
+   "note": "KDP 제출 12/13 09:35 KST → In review · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.9MB) · Previewer 이슈 0건",
    "platform": "Amazon KDP",
    "price": "$9.99",
    "sales": 0,
-   "status": "등록 대기"
+   "status": "In review"
   },
   {
    "isbn": "",
@@ -1902,6 +1902,26 @@
     "sales": 0,
     "status": "KDP 등록 대기",
     "views": 0
+   },
+   {
+    "isbn": "979-8-15-164226-2",
+    "link": "https://kdp.amazon.com/en_US/bookshelf",
+    "name": "Cozy Forest Vol. 2 (페이퍼백)",
+    "note": "KDP 제출 12/13 09:29 KST → In review · ISBN 979-8-15-164226-2 · 시리즈 cozy forest & animal friends #02 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.5MB) · Previewer 이슈 0건",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "In review"
+   },
+   {
+    "isbn": "979-8-15-165311-4",
+    "link": "https://kdp.amazon.com/en_US/bookshelf",
+    "name": "Cozy Forest Vol. 3 (페이퍼백)",
+    "note": "KDP 제출 12/13 09:35 KST → In review · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.9MB) · Previewer 이슈 0건",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "In review"
    }
   ],
   "kenp_pages": 0,
@@ -1911,11 +1931,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-13 09:08 KST",
-  "data_basis": "12/13 08:58~09:08 KST 브라우저 실측(읽기 전용) · KDP Reports This month 주문 0·KENP 0·\"You have no sales to report\"·예상 로열티 화면 미표시(기존값 유지) · Gumroad Analytics(2026.11.12~12.12 UTC) Views 82·Sales 1(Total $0)·Total $0·잔액 $0·상품 화면 Published 60+Unpublished 6=66(products_count 는 기존 목록 길이 유지)·paid/free 구분 미확인(기존값 유지) · Pinterest 지난 24시간 노출 27·클릭 0·아웃바운드 0·저장 0·참여 0·총 핀 수 미확인(기존값 유지) · YouTube 3채널 내 채널 이름 대조 후 대시보드 요약 실측(Stories 구독자 0·28일 19회·시청 0.3h / 로켓특가 구독자 0·28일 997회·시청 1.0h / 주방살림픽 구독자 0·28일 2.1천 축약·시청 2.9h) · 전체 기간 조회수·28일 노출수·예상 수익·수익 창출 상태는 미확인이라 기존값 유지",
+  "as_of": "2026-12-13 09:42 KST",
+  "data_basis": "12/13 08:58~09:08 KST 브라우저 실측(읽기 전용) · KDP Reports This month 주문 0·KENP 0·\"You have no sales to report\"·예상 로열티 화면 미표시(기존값 유지) · Gumroad Analytics(2026.11.12~12.12 UTC) Views 82·Sales 1(Total $0)·Total $0·잔액 $0·상품 화면 Published 60+Unpublished 6=66(products_count 는 기존 목록 길이 유지)·paid/free 구분 미확인(기존값 유지) · Pinterest 지난 24시간 노출 27·클릭 0·아웃바운드 0·저장 0·참여 0·총 핀 수 미확인(기존값 유지) · YouTube 3채널 내 채널 이름 대조 후 대시보드 요약 실측(Stories 구독자 0·28일 19회·시청 0.3h / 로켓특가 구독자 0·28일 997회·시청 1.0h / 주방살림픽 구독자 0·28일 2.1천 축약·시청 2.9h) · 전체 기간 조회수·28일 노출수·예상 수익·수익 창출 상태는 미확인이라 기존값 유지 · 12/13 09:29·09:35 KST KDP Forest Vol.2·3 페이퍼백 Publish 제출→In review (coloring 80: Live 63·In review 2·대기 15)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-13T09:08:34+09:00"
+  "updated_at": "2026-12-13T09:42:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2143,6 +2163,11 @@
    }
   ],
   "today": [
+   {
+    "time": "09:36",
+    "title": "KDP 주간 한도 리셋 — 포근한 숲속 Vol.2·Vol.3 페이퍼백 등록·출간",
+    "detail": "Vol.2 09:29·Vol.3 09:35 KST Publish 제출 → 둘 다 Bookshelf `In review` $9.99. ISBN 979-8-15-164226-2 / 979-8-15-165311-4, 시리즈 cozy forest & animal friends #02·#03, 92p·8.5×11·No bleed·Matte·AI 고지 Yes, 내지 4비트 재포장본(10.5·10.9MB) 업로드, Previewer 이슈 0건 → Approve. 정산표 37·38행 `In review`+ISBN 갱신(Drive v484)"
+   },
    {
     "time": "09:08",
     "title": "09시 점검 — 네 곳 모두 읽음, 숫자 변화 없음",
@@ -2876,10 +2901,10 @@
   }
  ],
  "summary": {
-  "coloring_in_review": 0,
+  "coloring_in_review": 2,
   "coloring_live": 63,
   "coloring_titles": 80,
-  "coloring_waiting": 17,
+  "coloring_waiting": 15,
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
@@ -2889,7 +2914,7 @@
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-13 (일) 09:20 KST",
-  "next_kdp_items": "유아용 Goodnight, Sleepy Bunny + 아동용 5권 The Little Sea Turtle’s Starlight Swim (12/13) · 유아용 Moo, Woof, Hello! + 아동용 6권 (12/20) · 유아용 Where Is the Red Ball? + 아동용 7권 (12/27) · 유아용 Beep, Honk, Zoom! + 아동용 8권 (2027-01-03) · 유아용 Yum, Yum, Fruit! + 아동용 9권 (2027-01-10) · 이후 아동용 10~20권과 컬러링북 대기열이 주 2권 한도를 나눠 씀 · Cozy Space Adventure Vol.1 (2027-03-21) · Vol.2·3 (03-28)",
+  "next_kdp_items": "유아용 Goodnight, Sleepy Bunny + 아동용 5권 The Little Sea Turtle’s Starlight Swim (12/13) · 유아용 Moo, Woof, Hello! + 아동용 6권 (12/20) · 유아용 Where Is the Red Ball? + 아동용 7권 (12/27) · 유아용 Beep, Honk, Zoom! + 아동용 8권 (2027-01-03) · 유아용 Yum, Yum, Fruit! + 아동용 9권 (2027-01-10) · 이후 아동용 10~20권과 컬러링북 대기열이 주 2권 한도를 나눠 씀 · 컬러링북은 12/13 Forest Vol.2·3 완료 → 12/20 고양이·강아지 Vol.1·2 → 12/27 Vol.3·빵집1 → 2027-01-03 빵집2·3 · Cozy Space Adventure Vol.1 (2027-03-21) · Vol.2·3 (03-28)",
   "pinterest_clicks_24h": 0,
   "pinterest_impressions_24h": 27,
   "storybooks_in_review": 0,
