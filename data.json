@@ -1043,7 +1043,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(11.12~12.12 UTC, 12/13 15:0x KST) · Views 87 · Sales 1(Total $0) · Downloads 2 · Balance $0 · Total earnings $0 · 상품 목록 71(Published 65 + Unpublished 6) — products 배열(75)과 다른 집계라 개수 키는 기존값 유지",
+  "note": "Gumroad Analytics(11.12~12.12 UTC, 12/13 16:0x KST) · Views 87 · Sales 1(Total $0) · Downloads 2 · Balance $0 · Total earnings $0 · 상품 목록 70(Published 64 + Unpublished 6) — products 배열(75)과 다른 집계라 개수 키는 기존값 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -2059,25 +2059,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/13 15:0x KST) · Dec 1 - 13, 2026 · All 11 books Units 0 · KENP 0 · 'You have no sales to report' · 예상 로열티는 'choose your settings' 안내만 있어 기존값 유지 · Bookshelf 12권(Kindle Live 6 · In review 0 · Kindle 항목 미표시 6 · Paperback Live 5 · In review 1 = Cozy Forest Vol.3)",
+  "reports_note": "KDP Reports(12/13 16:0x KST) · Dec 1 - 13, 2026 · Units Processed 0 · KENP Pages 0 · 'You have no sales to report' · 예상 로열티는 'To see today's estimated royalties, choose your settings' 안내만 있어 기존값 유지 · Bookshelf 12권(Kindle eBook Live 6 · In review 0 · Paperback Live 5 · In review 1 = Cozy Forest Vol.3)",
   "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-13 15:14 KST",
+  "as_of": "2026-12-13 16:09 KST",
   "data_basis": "Firebase 클라우드 /jstudio.json(13:35 KST) 기준 + 12/13 14:00~14:07 KDP·Gumroad·Pinterest·YouTube 3채널 실측 · 12/13 14:20 Pinterest 유아 3권 옛 검로드용 핀 1개 삭제·핀 80 확인",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-13T15:14:38+09:00"
+  "updated_at": "2026-12-13T16:10:24+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 0,
-  "impressions_24h": 90,
-  "note": "Pinterest Analytics(12/13 15:0x KST) · 지난 30일(11.13~12.13): 노출 785 · 클릭 9 · 저장 0 · 참여 9 · 지난 24시간(12.12~12.13): 노출 90 · 클릭 0 · 저장 0 · 참여 0 · 총 핀 수는 프로필 화면이 비어 확인 못 함(기존값 유지)",
+  "impressions_24h": 91,
+  "note": "Pinterest Analytics(12/13 16:0x KST) · 지난 30일(11.13~12.13): 노출 786 · 클릭 9 · 저장 0 · 참여 9 · 지난 24시간(12.12~12.13): 노출 91 · 클릭 0 · 저장 0 · 참여 0 · 총 핀 수는 프로필 화면이 비어 확인 못 함(기존값 유지)",
   "outbound_clicks_24h": 0,
   "pins": 80,
   "saves_24h": 0
@@ -2298,6 +2298,11 @@
   ],
   "today": [
    {
+    "time": "16:10",
+    "title": "16시 점검 — 네 사이트 실측, 숫자 변동 없음",
+    "detail": "KDP Units 0·KENP 0 / Gumroad Views 87·Sales 1($0)·DL 2 / Pinterest 24h 노출 91·클릭 0 / YouTube 28일 조회 Stories 19·로켓 997·주방 2.1천"
+   },
+   {
     "time": "15:14",
     "title": "15시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 실측",
     "detail": "KDP Units 0·KENP 0 / Gumroad Views 87·Sales 1($0)·Downloads 2 / Pinterest 24h 노출 90·30일 785 / 로켓 28일 997·시청 1.0h / 주방 28일 2,058·시청 2.9h / Stories 28일 19"
@@ -2491,16 +2496,11 @@
     "detail": "KDP units 0·KENP 0·로열티 잠금 / Gumroad Views 77·유료 0·다운 2·$0·상품 61(게시 55+중지 6) / Pinterest 24h 노출 64·클릭 0·저장 0 / YT 28일 조회 stories 9·rocket 973, kitchen 미확인",
     "time": "02:13",
     "title": "02시 점검 — 네 사이트 숫자 그대로"
-   },
-   {
-    "detail": "KDP units 0·KENP 0(로열티 잠금) · Gumroad Views 77·유료 0·다운 2·상품 61(게시 55·중지 6) · Pinterest 24h 노출 66·클릭 0·저장 0(7일 537·30일 668) · YouTube 3채널 전환 확인, 숫자는 기존값 유지",
-    "time": "01:07",
-    "title": "01시 점검 — KDP·Gumroad·Pinterest·YouTube 실측 완료"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-13 15:14 KST",
+  "as_of": "2026-12-13 16:09 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3047,14 +3047,14 @@
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
   "next_kdp_items": "12/13 완료 — 아동 5권 The Little Sea Turtle’s Starlight Swim(ASIN B0HV18KZ7T)·유아 3권 Goodnight, Sleepy Bunny(ASIN B0HTKBY9H5) 둘 다 Live(13:18 확인) · 다음 12/20: 유아용 Moo, Woof, Hello! + 아동용 6권 The Little Rainy-Day Mushroom House · 이후 매주 같은 방식으로 유아 3·4·5번 + 아동 7~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 (2027-03-14 이후 대기열)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 90,
+  "pinterest_impressions_24h": 91,
   "storybooks_in_review": 0,
   "storybooks_live": 6,
   "storybooks_total": 25,
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-13 15:14 KST",
+  "as_of": "2026-12-13 16:09 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3289,7 +3289,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/13 15:0x KST Studio, 내 채널 확인) · 구독자 0 · 누적 19 · 28일 19 · 시청 0.3h · 28일 노출 37 · 예상 수익·수익창출 상태 문구 미확인(기존값 유지) · Shorts 조회 0/0/2/0",
+     "note": "J STUDIO Stories(12/13 16:0x KST Studio, 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 조회 19 · 시청 0.3h · 누적 조회·28일 노출·예상 수익·수익창출 상태는 이번 화면에서 못 읽어 기존값 유지 · 공개 영상 2편 조회 8·4(제목·공개일·좋아요 미확인)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3527,7 +3527,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/13 15:0x KST Studio, 내 채널 확인) · 구독자 0 · 28일 조회 997 · 시청 1.0h · 28일 노출 56 · 누적 조회·예상 수익 미확인(기존값 유지) · Shorts 8편 조회 갱신(최신 12/13 18회·평균 조회율 62.4%)",
+     "note": "오늘의 로켓특가(12/13 16:0x KST Studio, 내 채널 오늘의 로켓특가 확인) · 28일 조회 997 · 시청 1.0h · 구독자·누적 조회·28일 노출·예상 수익은 이번 화면에서 못 읽어 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3535,7 +3535,7 @@
      "views_48h": 268,
      "views_total": 1003,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
-     "watch_hours": 1.0
+     "watch_hours": 1
     },
     "name": "오늘의 로켓특가",
     "note": "누적 조회는 28일 값보다 작을 수 없어 28일 값으로 맞춤(전체 기간 화면 미표시).",
@@ -3673,7 +3673,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/13 15:0x KST Studio, 내 채널 확인) · 구독자 0 · 28일 조회 2,058(화면 '2.1천', 고급 모드 표 합계) · 시청 2.9h · 28일 노출 302 · 누적 조회·예상 수익 미확인(기존값 유지) · Shorts 11편 중 최신 10편 갱신, 12/17 칼·주방가위편 추가",
+     "note": "주방살림 픽(12/13 16:0x KST Studio, 내 채널 주방살림 픽 확인) · 구독자 0 · 시청 2.9h · 28일 조회는 화면 '2.1천' 축약이라 정확한 수 미확인(기존 2,058 유지) · 누적 조회·28일 노출·예상 수익 못 읽어 기존값 유지 · Shorts 는 조회수만 일부 보여 video_id 확인이 안 돼 이번 회차 항목 갱신 생략",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
