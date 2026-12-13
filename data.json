@@ -1043,7 +1043,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(11.13~12.13 UTC, 12/13 17:0x KST) · Views 87 · Sales 1(Total $0) · Downloads 2 · Balance $0 · Total earnings $0 · 상품 목록 71(Published 65 + Unpublished 6) — products 배열(75)과 다른 집계라 개수 키는 기존값 유지",
+  "note": "Gumroad Analytics(11.13~12.13 UTC, 12/13 18:0x KST) · Views 87 · Sales 1(Total $0) · Downloads 2(cozy-rooms-free-sample-5p) · Balance $0 · Total earnings $0 · 상품 71(게시 65 + 미게시 6) — products 배열(75)과 다른 집계라 개수 키는 기존값 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -2059,17 +2059,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/13 17:0x KST) · This month/Current month · Units Processed 0 · KENP Pages 0 · 'You have no sales to report.' / 'We are unable to detect any sales activity for this time period.' · 예상 로열티는 화면에 값이 없어 기존값 유지 · Bookshelf 12권(Live 11 · In review 1 = Cozy Forest Vol.3) · 정확한 날짜 범위 표기는 화면에 없음",
+  "reports_note": "KDP Reports(12/13 18:0x KST, This month/Current month · 12/01~12/13) · Units Processed 0 · KENP Pages 0 · MTD 'You have no sales to report.' · 예상 로열티는 화면에 값 없음(Royalties Estimator 안내 화면만) → 기존값 유지",
   "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-13 17:12 KST",
+  "as_of": "2026-12-13 18:10 KST",
   "data_basis": "Firebase 클라우드 /jstudio.json(13:35 KST) 기준 + 12/13 14:00~14:07 KDP·Gumroad·Pinterest·YouTube 3채널 실측 · 12/13 14:20 Pinterest 유아 3권 옛 검로드용 핀 1개 삭제·핀 80 확인",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-13T17:12:26+09:00"
+  "updated_at": "2026-12-13T18:09:25+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2077,7 +2077,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 91,
-  "note": "Pinterest Analytics(12/13 17:0x KST) · 지난 30일(11.11~12.11): 노출 678 · 아웃바운드 클릭 0 · 저장 0 · 참여 9 · 지난 24시간(12.12~12.13): 노출 91 · 클릭 0 · 저장 0 · 참여 0 · 총 핀 수는 프로필 화면이 비어 확인 못 함(기존값 유지)",
+  "note": "Pinterest Analytics(12/13 18:0x KST) · 지난 24시간(12.12~12.13) 노출 91 · 아웃바운드 클릭 0 · 저장 0 · 참여 1(전체 참여도 표시) · 지난 30일 노출 678 · 총 핀 수는 프로필 화면에 표시 없어 확인 못 함(기존값 유지)",
   "outbound_clicks_24h": 0,
   "pins": 80,
   "saves_24h": 0
@@ -2298,6 +2298,11 @@
   ],
   "today": [
    {
+    "time": "18:09",
+    "title": "18시 점검 — 네 사이트 모두 조회 완료",
+    "detail": "KDP units 0 · KENP 0 / Gumroad views 87 · sales 1($0) · free 2 / Pinterest 24h 노출 91 · 클릭 0 · 저장 0 / YT Stories 누적 19 · rocket 28일 997 · kitchen 28일 2,058"
+   },
+   {
     "time": "17:09",
     "title": "17시 점검 — 네 사이트 실측, 숫자 변동 없음",
     "detail": "KDP Units 0·KENP 0·$0 / Gumroad Views 87·Sales 1($0)·DL 2 / Pinterest 24h 노출 91·클릭 0·저장 0 / YouTube 28일 조회 Stories 19·로켓 997·주방 2,058(축약 2.1천)·시청 0.3h·1.0h·2.9h"
@@ -2491,16 +2496,11 @@
     "detail": "KDP units 0·KENP 0·로열티 표시 없음 · Gumroad Views 77·유료 0·다운 2·$0·사이트 집계 61(게시 55) · Pinterest 24시간 노출 65·클릭 0·저장 0 · YouTube 28일 stories 9회 / rocket 973회 / kitchen 1,976회(화면값)",
     "time": "04:18",
     "title": "04시 점검 — 판매·노출 숫자 변화 없음"
-   },
-   {
-    "detail": "KDP units 0·KENP 0 · Gumroad Views 77·유료 0·다운 2·$0·상품 61(게시 55) · Pinterest 24시간 노출 64·클릭 0·저장 0 · YouTube stories 28일 9회 / rocket 973회 / kitchen 1,976회",
-    "time": "03:15",
-    "title": "03시 점검 — 판매·노출 모두 0, 숫자 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-13 17:12 KST",
+  "as_of": "2026-12-13 18:10 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3054,7 +3054,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-13 17:12 KST",
+  "as_of": "2026-12-13 18:10 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3289,7 +3289,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/13 17:0x KST Studio, 내 채널 J STUDIO Stories 확인) · 구독자 0 · 누적 조회 19 · 28일 조회 19 · 시청 0.3h · 28일 노출 37 · 28일 예상 수익은 '—' 데이터 불충분이라 기존값 유지 · 수익 창출 '다음 목표 수익 창출 시작하기' · 공개 영상 2편(12/11 Goodnight, Sleepy Bunny 8회 · Pip and the Cozy Forest Blanket 4회)",
+     "note": "J STUDIO Stories(12/13 18:0x KST Studio, 내 채널 확인 · UCD8cOj8ycX8Zgq2jxq75-Yw) · 구독자 0 · 누적 19(2025.9.3~2026.12.11) · 28일 19(11.14~12.11) · 시청 0.3h · 노출 37 · 28일 예상 수익 없음 · 수익 창출 자격 미충족 · 공개 2편(Goodnight, Sleepy Bunny 8 · Pip and the Cozy Forest Blanket 4)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3527,7 +3527,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/13 17:0x KST Studio, 내 채널 오늘의 로켓특가 확인) · 구독자 0 · 누적 조회 997 · 28일 조회 997 · 시청 1.0h · 28일 노출 56 · 28일 예상 수익 '—' 데이터 불충분(기존값 유지) · 수익 창출 '다음 목표 수익 창출 시작하기' · 최근 쇼츠 12/13 20회 · 12/12 50회 · 12/11 127회 · 12/10 118회 · 12/9 69회",
+     "note": "오늘의 로켓특가(12/13 18:0x KST Studio, 내 채널 확인 · UCiDBcdWabxEyrCQizjo58hQ) · 구독자 0 · 28일 조회 997(11.14~12.11) · 시청 1.0h · 노출 56 · 28일 예상 수익 없음 · 수익 창출 자격 미충족(기준일 12/8) · 누적 조회는 전체 기간 카드에 기간 표시 불일치(12.6~12.11)로 확정 못 함 → 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3629,7 +3629,8 @@
       "subject": "샴푸·로션·팩트·욕실클리너·핫팩 최대 57%",
       "title": "12/13 겨울 셀프케어 5종｜샴푸·로션·팩트·욕실클리너·핫팩 최대 57% #shorts #로켓특가 #쿠팡특가",
       "views": 20,
-      "likes": 0
+      "likes": 0,
+      "retention": "62%"
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -3674,7 +3675,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/13 17:1x KST Studio, 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2,058 · 시청 2.9h · 28일 노출 302 · 누적 조회는 '2.0천' 축약이라 기존 2,058 유지 · 28일 예상 수익 못 읽어 기존값 유지 · 수익 창출 '다음 목표 수익 창출 시작하기' · 최근 쇼츠 12/12 27회 · 12/11 87회 · 12/10 61회 · 12/9 550회 · 12/7 1,189회(좋아요는 목록에 열이 없어 미확인)",
+     "note": "주방살림 픽(12/13 18:0x KST Studio, 내 채널 확인 · UC-WTS7uPqr3Rt74XSDssXyQ) · 구독자 0 · 28일 조회 2,058(11.14~12.11) · 시청 2.9h · 노출 302 · 28일 예상 수익 없음 · 수익 창출 자격 미충족(기준일 12/8) · 누적 조회는 전체 기간 카드 기간 표시 불일치(12.6~12.11)로 확정 못 함 → 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3754,7 +3755,8 @@
       "status": "공개",
       "title": "냉장고 정리 수납 4종 | 2.8만원 정리 세팅",
       "video_id": "aUsNCdc2NCc",
-      "views": 27
+      "views": 27,
+      "retention": "45%"
      },
      {
       "date": "2026-12-13",
