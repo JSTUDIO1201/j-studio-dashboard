@@ -976,7 +976,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(2026.11.12~12.12 UTC, 2026-12-13 09:08 KST 읽기) · Views 82 · Sales 1(Total $0 · 무료 상품 기록) · Total $0 · 잔액 $0 · 상품 목록 화면 Published 60 + Unpublished 6 = 66 → products_count 는 기존 목록 길이 유지",
+  "note": "Gumroad Analytics(2026.11.12~12.12 UTC, 2026-12-13 10:01 KST 읽기) · Views 82 · Sales 1(Total $0 · 무료 상품 기록) · Total $0 · 잔액 $0 · Downloads 2 · 상품 화면 Published 60 + Unpublished 6 = 66 → products_count 는 기존 목록 길이 유지 · paid/free 구분 미확인(기존값 유지)",
   "paid_sales": 0,
   "products": [
    {
@@ -1925,17 +1925,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(2026-12-13 09:08 KST 읽기, This month 2026년 12월) · processed orders 0 · KENP 0 · 'You have no sales to report' · 예상 로열티는 화면 설정 안내만 있어 미표시(기존값 유지)",
+  "reports_note": "KDP Reports(2026-12-13 10:00 KST 읽기) · Month-to-Date 'You have no sales to report.' / 'We are unable to detect any sales activity for this time period.' · Orders(Dec 1-13, 2026, All 8 books) 0 units · KENP Pages 0 · 예상 로열티는 'To see today's estimated royalties, choose your settings.' 안내만 있어 미표시(기존값 유지)",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 In review(12/13 09:47, A2BX11UID2JD1R) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny In review(12/13 09:53, A2M9PIFE5QE00C, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-13 10:05 KST",
-  "data_basis": "12/13 08:58~09:08 KST 브라우저 실측(읽기 전용) · KDP Reports This month 주문 0·KENP 0·\"You have no sales to report\"·예상 로열티 화면 미표시(기존값 유지) · Gumroad Analytics(2026.11.12~12.12 UTC) Views 82·Sales 1(Total $0)·Total $0·잔액 $0·상품 화면 Published 60+Unpublished 6=66(products_count 는 기존 목록 길이 유지)·paid/free 구분 미확인(기존값 유지) · Pinterest 지난 24시간 노출 27·클릭 0·아웃바운드 0·저장 0·참여 0·총 핀 수 미확인(기존값 유지) · YouTube 3채널 내 채널 이름 대조 후 대시보드 요약 실측(Stories 구독자 0·28일 19회·시청 0.3h / 로켓특가 구독자 0·28일 997회·시청 1.0h / 주방살림픽 구독자 0·28일 2.1천 축약·시청 2.9h) · 전체 기간 조회수·28일 노출수·예상 수익·수익 창출 상태는 미확인이라 기존값 유지 · 12/13 09:29·09:35 KST KDP Forest Vol.2·3 페이퍼백 Publish 제출→In review (coloring 80: Live 63·In review 2·대기 15) · 12/13 09:47~09:53 KDP 동화책 2권 제출(In review) 반영",
+  "as_of": "2026-12-13 10:08 KST",
+  "data_basis": "12/13 10:00~10:06 KST 브라우저 실측(읽기 전용) · KDP Reports MTD 판매 없음·Orders 0 units·KENP 0·예상 로열티 화면 미표시(기존값 유지) · Gumroad Analytics(2026.11.12~12.12 UTC) Views 82·Sales 1(Total $0)·Downloads 2·잔액 $0·상품 Published 60+Unpublished 6=66(products_count 기존 목록 길이 유지) · Pinterest 지난 24시간 노출 27·클릭 0·아웃바운드 0·저장 0·참여 0·총 핀 수 미확인(기존값 유지) · YouTube 3채널 채널 전환 후 실측(Stories 구독자·28일 미확정 → 기존값 유지 / 로켓특가 구독자 0·28일 997회·시청 1.0h / 주방살림픽 구독자 0·28일 2.1천 축약·시청 2.9h) · 전체 기간 조회수·28일 노출수·예상 수익은 미확인이라 기존값 유지 · 쇼츠 조회수는 콘텐츠 목록 실측값으로 갱신",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-13T10:05:00+09:00"
+  "updated_at": "2026-12-13T10:06:56+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -1943,7 +1943,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 27,
-  "note": "Pinterest Analytics(지난 24시간, 2026.12.12~12.13, 2026-12-13 09:08 KST 읽기) · 노출 27 · 핀 클릭 0 · 아웃바운드 0 · 저장 0 · 참여 0 · 총 핀 수 미확인(기존값 유지)",
+  "note": "Pinterest Analytics(지난 24시간, 2026.12.12~12.13, 2026-12-13 10:02 KST 읽기) · 노출 27 · 핀 클릭 0 · 아웃바운드 0 · 저장 0 · 참여 0 · 총 핀 수 미확인(기존값 유지)",
   "outbound_clicks_24h": 0,
   "pins": 73,
   "saves_24h": 0
@@ -2164,19 +2164,24 @@
   ],
   "today": [
    {
+    "time": "10:06",
+    "title": "10시 점검 — 판매 0 유지, 28일 조회 소폭",
+    "detail": "KDP 0 units·KENP 0 · Gumroad Views 82/Sales 1($0)/Downloads 2 · Pinterest 노출 27·클릭 0 · YouTube 로켓 28일 997회·시청 1.0h / 주방 2.1천(축약)·2.9h / Stories 지표 미확정"
+   },
+   {
+    "detail": "09:20 정기 실행. The Little Sea Turtle’s Starlight Swim → A2BX11UID2JD1R(시리즈 5번), Goodnight, Sleepy Bunny → A2M9PIFE5QE00C(신규 시리즈 First Words & Toddler Stories Book 3, QR판 EPUB). 둘 다 $3.99·70%·KDP Select·DRM No·AI 고지 완료, Previewer 0/0, Bookshelf In review. 브라우저 09:58 닫음. 정산표 상세 14·57행 / 목록 19·115행 갱신.",
     "time": "09:57",
-    "title": "📖 KDP 동화책 2권 등록 — 아동 5권 + 유아 3권",
-    "detail": "09:20 정기 실행. The Little Sea Turtle’s Starlight Swim → A2BX11UID2JD1R(시리즈 5번), Goodnight, Sleepy Bunny → A2M9PIFE5QE00C(신규 시리즈 First Words & Toddler Stories Book 3, QR판 EPUB). 둘 다 $3.99·70%·KDP Select·DRM No·AI 고지 완료, Previewer 0/0, Bookshelf In review. 브라우저 09:58 닫음. 정산표 상세 14·57행 / 목록 19·115행 갱신."
+    "title": "📖 KDP 동화책 2권 등록 — 아동 5권 + 유아 3권"
    },
    {
+    "detail": "Vol.2 09:29·Vol.3 09:35 KST Publish 제출 → 둘 다 Bookshelf `In review` $9.99. ISBN 979-8-15-164226-2 / 979-8-15-165311-4, 시리즈 cozy forest & animal friends #02·#03, 92p·8.5×11·No bleed·Matte·AI 고지 Yes, 내지 4비트 재포장본(10.5·10.9MB) 업로드, Previewer 이슈 0건 → Approve. 정산표 37·38행 `In review`+ISBN 갱신(Drive v484)",
     "time": "09:36",
-    "title": "KDP 주간 한도 리셋 — 포근한 숲속 Vol.2·Vol.3 페이퍼백 등록·출간",
-    "detail": "Vol.2 09:29·Vol.3 09:35 KST Publish 제출 → 둘 다 Bookshelf `In review` $9.99. ISBN 979-8-15-164226-2 / 979-8-15-165311-4, 시리즈 cozy forest & animal friends #02·#03, 92p·8.5×11·No bleed·Matte·AI 고지 Yes, 내지 4비트 재포장본(10.5·10.9MB) 업로드, Previewer 이슈 0건 → Approve. 정산표 37·38행 `In review`+ISBN 갱신(Drive v484)"
+    "title": "KDP 주간 한도 리셋 — 포근한 숲속 Vol.2·Vol.3 페이퍼백 등록·출간"
    },
    {
+    "detail": "KDP 주문 0·KENP 0 · Gumroad Views 82·Sales 1($0) · Pinterest 24시간 노출 31→27 · YouTube 구독자 0/0/0 · 28일 19/997/2.1천 · 시청 0.3/1.0/2.9h",
     "time": "09:08",
-    "title": "09시 점검 — 네 곳 모두 읽음, 숫자 변화 없음",
-    "detail": "KDP 주문 0·KENP 0 · Gumroad Views 82·Sales 1($0) · Pinterest 24시간 노출 31→27 · YouTube 구독자 0/0/0 · 28일 19/997/2.1천 · 시청 0.3/1.0/2.9h"
+    "title": "09시 점검 — 네 곳 모두 읽음, 숫자 변화 없음"
    },
    {
     "detail": "KDP 주문 0·KENP 0 / Gumroad Views 82·Sales 1·$0·상품 66(게시 60) / Pinterest 24시간 노출 30·클릭 0 / YouTube 28일 조회 Stories 19·로켓 997·주방 2,058",
@@ -2357,26 +2362,11 @@
     "detail": "KDP units 0·KENP 0·로열티 잠금 / Gumroad Views 77·유료 0·상품 61(게시 55) / Pinterest 24시간 노출 76·클릭 0·저장 0 / YouTube 3채널 구독 0·Stories 28일 9회·Rocket 973·Kitchen 1,976",
     "time": "20:19",
     "title": "20시 점검 — 판매 0 유지, Pinterest 24시간 노출 76·로켓특가 28일 973"
-   },
-   {
-    "detail": "KDP units 0·KENP 0·로열티 잠금 / Gumroad Views 77·유료 0·상품 61(게시 55) / Pinterest 24시간 노출 82·클릭 0·저장 0 / YouTube 구독 0·Rocket 누적 973·Kitchen 시청 2.9h",
-    "time": "19:15",
-    "title": "19시 점검 — 판매 0 유지, Pinterest 노출 82·로켓특가 누적 973"
-   },
-   {
-    "detail": "KDP Units 0·KENP 0·로열티 잠금 / Gumroad Views 77·무료 2·유료 0·상품 61(게시 55) / Pinterest 24시간 노출 71·클릭 0·저장 0 / YouTube Stories 구독 0·누적 3·28일 3·0.1h · 로켓특가 832·0.9h·노출 46 · 주방살림 28일 1,901·2.8h",
-    "time": "18:17",
-    "title": "18시 점검 — 네 사이트 모두 읽음, 숫자 변동 없음"
-   },
-   {
-    "detail": "유아 1편 1:35 공개(https://youtu.be/2gq02Lq3rIo) · 2화 4:53 12/18 예약(https://youtu.be/Qfpz-Eo-lNc) · 쇼츠 2편 12/16·12/19 예약 · 한/영 자막·AI '예'·재생목록 · 옛 버전 3편 삭제 · 2권 EPUB/PDF QR 새 URL로 교체해 KDP 심사 제출(Updates in review) · 유아 1권 원고 QR도 반영(12/13 등록 대비) · Drive 교체",
-    "time": "17:35",
-    "title": "2화(Gabby)·1~3세 1편 유튜브 업로드 + 두 책 전자책 QR 교체"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-13 09:08 KST",
+  "as_of": "2026-12-13 10:08 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -2553,6 +2543,7 @@
    "format": "Kindle eBook · 16p",
    "kenp": 0,
    "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "note": "시리즈 j studio picture book series Book 5 연결 확인 · 12/13 09:47 KDP 제출 → In review · 카테고리 2(Animals > Fish & Marine Life > Fiction / Literature & Fiction > Bedtime & Dreaming) · Reading age 2–7 · Previewer 0 spelling / 0 image",
    "price_usd": 3.99,
    "reg_date": "2026-12-13",
    "royalty_pct": 70,
@@ -2562,8 +2553,7 @@
    "status_label": "12/13 09:47 제출 · In review (A2BX11UID2JD1R · Book 5)",
    "title": "The Little Sea Turtle’s Starlight Swim",
    "title_id": "A2BX11UID2JD1R",
-   "vol": 5,
-   "note": "시리즈 j studio picture book series Book 5 연결 확인 · 12/13 09:47 KDP 제출 → In review · 카테고리 2(Animals > Fish & Marine Life > Fiction / Literature & Fiction > Bedtime & Dreaming) · Reading age 2–7 · Previewer 0 spelling / 0 image"
+   "vol": 5
   },
   {
    "concept": "비 오는 날 길을 잃은 개구리가 찾은 버섯집",
@@ -2929,7 +2919,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-13 09:08 KST",
+  "as_of": "2026-12-13 10:08 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3164,7 +3154,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-13 09:08 KST, 내 채널 이름 대조 후 Studio 대시보드 실측) · 구독자 0 · 28일 19회 · 시청 0.3h · 28일 노출·수익 창출 문구 대시보드 첫 화면 미표시(기존값 유지)",
+     "note": "J STUDIO Stories(2026-12-13 10:06 KST, 채널 전환 목록에서 이름·핸들 대조 후 진입) · 구독자·누적·28일 지표·콘텐츠 목록은 이번 회차 화면에서 확정하지 못해 기존값 유지 · 수익 창출 '시작하기' 단계 문구 확인",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3402,7 +3392,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-13 09:08 KST, 내 채널 이름 대조 후 Studio 대시보드 실측) · 구독자 0 · 28일 997회 · 시청 1.0h · 48시간 인기 콘텐츠 51·7·1회 · 28일 노출·수익 창출 문구 대시보드 첫 화면 미표시(기존값 유지)",
+     "note": "오늘의 로켓특가(2026-12-13 10:06 KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 28일 997회 · 시청 1.0h · 전체 기간 조회수·28일 노출수·예상 수익은 대시보드 첫 화면 미표시(기존값 유지) · 수익 창출 '시작하기' 단계",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3495,7 +3485,7 @@
       "status": "공개",
       "subject": "그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54%",
       "title": "12/12 자취 장보기 5종｜그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54% #shorts #로켓특가 #쿠팡특가",
-      "views": 48
+      "views": 50
      },
      {
       "date": "2026-12-13",
@@ -3503,7 +3493,7 @@
       "status": "공개",
       "subject": "샴푸·로션·팩트·욕실클리너·핫팩 최대 57%",
       "title": "12/13 겨울 셀프케어 5종｜샴푸·로션·팩트·욕실클리너·핫팩 최대 57% #shorts #로켓특가 #쿠팡특가",
-      "views": 4
+      "views": 11
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -3548,7 +3538,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-13 09:08 KST, 내 채널 이름 대조 후 Studio 대시보드 실측) · 구독자 0 · 28일 화면 '2.1천'(축약) → 기존 정밀값 2058 유지 · 시청 2.9h · 48시간 인기 콘텐츠 88·25회",
+     "note": "주방살림 픽(2026-12-13 10:06 KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 28일 화면 '2.1천'(축약) → 기존 정밀값 유지 · 시청 2.9h · 누적 조회수·28일 노출수·예상 수익·수익 창출 상태는 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0.0,
      "subscribers": 0,
@@ -3628,7 +3618,7 @@
       "status": "공개",
       "title": "냉장고 정리 수납 4종 | 2.8만원 정리 세팅",
       "video_id": "aUsNCdc2NCc",
-      "views": 24
+      "views": 25
      },
      {
       "date": "2026-12-13",
