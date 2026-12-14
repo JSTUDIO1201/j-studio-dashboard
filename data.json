@@ -1109,7 +1109,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics(12/14 17:01 KST 실측 · 기간 2026.11.14~12.14 UTC) · Views 93 · Sales 1(화면에서 유료/무료 구분 표시 없음 → 기존 무료 2 유지) · Total $0 · Products Published 64 · Unpublished 6 (products_count 는 배열 길이 80 유지)",
+  "note": "Gumroad Analytics(12/14 18:00 KST 실측 · 기간 2026.11.14~12.14 UTC) · Views 93 · Sales 1(유료/무료 구분 화면 표시 없음 → 기존 무료 2 유지) · Total $0 · Products 목록 2페이지 합계 76개(Published 70 · Unpublished 6, 사이트 표시값 · products_count 는 배열 길이 80 유지)",
   "paid_sales": 0,
   "products": [
    {
@@ -2191,17 +2191,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/14 16:59 KST 실측 · This month · Across all formats and marketplaces) · Orders 0 Processed orders · KENP 0 pages · Estimated royalties $0.00 USD · 'You have no sales to report.' · 화면에 'As of' 기준일 표시 없음 · Units 별도 표시 없어 기존 0 유지 · Bookshelf 상단 권수 요약 미표시(10 Per Page 첫 페이지만 확인: Cozy Forest Vol.3 Paperback In review, 나머지 Live)",
+  "reports_note": "KDP Reports(12/14 17:59 KST 실측 · 기간 Dec 1–14, 2026) · Orders 0 units processed · KENP 0 pages · Approximated Royalties $0.00 USD · 화면에 'As of' 기준일 표시 없음",
   "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-14 17:10 KST",
+  "as_of": "2026-12-14 18:05 KST",
   "data_basis": "Firebase 클라우드 /jstudio.json(12/14 10:15 KST) 기준 + 12/14 09:30~11:05 컬러링북 신간 제작·업로드 실측",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-14T17:09:50+09:00"
+  "updated_at": "2026-12-14T18:06:00+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2209,7 +2209,7 @@
   "clicks_24h": 0,
   "engagement_24h": 1,
   "impressions_24h": 28,
-  "note": "Pinterest Analytics(12/14 17:02 KST 실측 · 지난 24시간 2026.12.13~12.14 · '지표가 실시간으로 업데이트되었습니다') · 노출 28 · 핀 클릭 0 · 저장 0 · 아웃바운드 클릭 0 · 전체 핀 수 화면 미표시(기존값 유지)",
+  "note": "Pinterest Analytics(12/14 18:01 KST 실측 · 지난 24시간 2026.12.13~12.14 UTC) · 노출 28 · 핀 클릭 0 · 저장 0 · 아웃바운드 클릭 0 · 총 핀 수는 프로필 화면에 표시되지 않아 미확인(기존값 유지)",
   "outbound_clicks_24h": 0,
   "pins": 85,
   "saves_24h": 0
@@ -2430,6 +2430,11 @@
   ],
   "today": [
    {
+    "time": "18:06",
+    "title": "18시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 읽음",
+    "detail": "KDP 0 units · KENP 0p · $0.00 / Gumroad views 93 · 유료 0 · 무료 2 · $0 · 상품 76(게시 70) / Pinterest 24h 노출 28 · 클릭 0 · 저장 0 · 아웃바운드 0 / YouTube 구독 0·0·0 · 28일 조회 19 / 약 1.0천 / 약 2.1천 · 시청 0.3·1.1·3.0h"
+   },
+   {
     "time": "17:09",
     "title": "17시 점검 — 네 사이트 숫자 그대로",
     "detail": "KDP Units 0·KENP 0·로열티 $0.00('no sales to report') · Gumroad Views 93·매출 $0·Published 64·Unpublished 6 · Pinterest 24시간 노출 28·핀 클릭 0·저장 0·아웃바운드 0 · YouTube 28일 조회 stories 19 / rocket 1,034 / kitchen 약 2.0천 (시청 0.3h·1.1h·3.0h)"
@@ -2623,16 +2628,11 @@
     "detail": "KDP 주문 0·KENP 0 / Gumroad 조회 82·유료 0·다운 2 / Pinterest 24h 노출 28·클릭 0 / YouTube 28일 조회 Stories 19·로켓 1천·주방 2,058",
     "time": "05:09",
     "title": "05시 점검 — 네 사이트 읽기 완료, 숫자 거의 그대로"
-   },
-   {
-    "detail": "KDP 0/0·Live 8권 · Gumroad views 82·Sales 1(무료)·$0 · Pinterest 24h 노출 28·클릭 0 · YT stories 28일 19 / rocket 1,003 / kitchen 2.1천(축약 유지)",
-    "time": "04:08",
-    "title": "04시 점검 — 네 사이트 모두 숫자 그대로"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-14 17:10 KST",
+  "as_of": "2026-12-14 18:05 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3186,7 +3186,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-14 17:10 KST",
+  "as_of": "2026-12-14 18:05 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3421,7 +3421,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio J STUDIO Stories(12/14 17:04~17:10 KST, '내 채널 J STUDIO Stories' 확인) · 구독자 0 · 28일 조회 19 · 시청 0.3h · 전체 기간 조회·28일 노출·예상 수익 미확인(기존값 유지)",
+     "note": "YouTube Studio J STUDIO Stories(12/14 18:05 KST, '내 채널 J STUDIO Stories' 확인) · 구독자 0 · 28일 조회 19 · 시청 시간·누적 조회·28일 노출·예상 수익 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3682,7 +3682,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio 오늘의 로켓특가(12/14 17:04~17:10 KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 28일 조회 1,034 · 시청 1.1h · 누적 조회는 화면 축약 '약 1.0천'(기존값 유지) · 28일 노출·예상 수익 미확인(기존값 유지)",
+     "note": "YouTube Studio 오늘의 로켓특가(12/14 18:05 KST, '내 채널 오늘의 로켓특가' 확인) · 구독자 0 · 28일 조회 화면 축약 '약 1.0천' · 시청 1.1h · 누적 조회·28일 노출·예상 수익·수익 창출 상태 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3838,7 +3838,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio 주방살림 픽(12/14 17:04~17:10 KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 시청 3.0h · 28일 조회는 화면 축약 '약 2.0천'이라 정확한 수 미확인(기존 2,078 유지) · 28일 노출·예상 수익 미확인(기존값 유지)",
+     "note": "YouTube Studio 주방살림 픽(12/14 18:05 KST, '내 채널 주방살림 픽' 확인) · 구독자 0 · 28일 조회 화면 축약 '약 2.1천' · 시청 3.0h · 누적 조회·28일 노출·예상 수익·수익 창출 상태 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
