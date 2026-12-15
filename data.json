@@ -1175,7 +1175,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics (2026-12-15 17:05 KST 확인) · 기간 2026-11-15~12-15 UTC · views 98 · Sales 1건(무료 샘플 $0) · 유료 판매 0 · Total $0 · 무료 다운로드 2 · Products 81개(게시 81 · 미게시 0, 대시보드 products_count 는 은진 님 목록 배열 길이 85 유지)",
+  "note": "Gumroad Analytics (2026-12-15 18:02 KST 확인) · 기간 2026-11-15~12-15 UTC · views 98 · Sales 1건(무료 샘플 $0) · 유료 판매 0 · Total $0 · 무료 다운로드 2 · products_count 는 은진 님 목록 배열 길이 85 유지(사이트 게시/미게시 카운터는 페이지네이션 때문에 못 믿음)",
   "paid_sales": 0,
   "products": [
    {
@@ -2115,7 +2115,7 @@
    }
   ],
   "products_count": 85,
-  "revenue_usd": 0.0,
+  "revenue_usd": 0,
   "views": 98
  },
  "instagram": {
@@ -2456,8 +2456,8 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports (2026-12-15 17:00 KST 확인) · 기간 2026-12-01~12-15 · Units 0 · KENP 0 · 로열티 $0.00 · 화면 'You have no sales to report.'",
-  "royalty_usd": 0.0,
+  "reports_note": "KDP Reports (2026-12-15 18:00 KST 확인) · 기간 2026-12-01~12-15 · Units 0 · KENP 0 · 로열티 $0.00 (Orders/KENP 화면에 판매 없음)",
+  "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
@@ -2466,7 +2466,7 @@
   "data_basis": "GitHub j-studio-dashboard data.json(12/15 11:10 KST) 기준 + 12/15 09:30 컬러링북 회차 Cozy Farm & Barnyard Friends 5종 검로드 게시·핀터레스트 5핀 결과(12/15 11:5x KST) · 12/15 12/15 13:36 KST YouTube Studio 5채널 실측으로 youtube 블록 갱신(구독자·28일 조회·시청 시간·48시간·영상별 조회수·예약 상태) · 12/15 14:0x KST 인스타 @today.pick.note_ 프로필·게시물 인사이트 실측으로 instagram 블록 갱신(게시물 11편·릴스 11편·조회수 합 451회) · 12/15 18:05 KST KDP Bookshelf·Amazon에서 Cozy Forest Vol.3 페이퍼백 Live(ASIN B0HW631RCK·$9.99·In Stock) 확인 → coloring·summary 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-15T18:05:58+09:00"
+  "updated_at": "2026-12-15T18:08:07+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2474,7 +2474,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 12,
-  "note": "Pinterest Analytics (2026-12-15 17:06 KST 확인) · 지난 24시간(12/14–12/15) 노출 12 · 핀 클릭 0 · 저장 0 · 아웃바운드 0 · 참여도 0 · 프로필 총 핀 수 화면 미표시(기존값 유지)",
+  "note": "Pinterest Analytics (2026-12-15 18:01 KST 확인) · 지난 24시간(12/14–12/15) KPI '표시할 데이터가 충분하지 않습니다' 로 값 없음 → 기존값 유지 · 프로필 총 핀 수 화면 미표시 → 기존값 유지",
   "outbound_clicks_24h": 0,
   "pins": 90,
   "saves_24h": 0
@@ -2695,6 +2695,11 @@
   ],
   "today": [
    {
+    "time": "18:08",
+    "title": "18시 점검 — 네 사이트 읽기 완료, 숫자 변화 없음",
+    "detail": "KDP 0 units·$0.00 (12/1–12/15) / Gumroad views 98·유료 0·무료 2 / Pinterest 24h 값 표시 없음(기존 유지) / YouTube 28일 조회 stories 19·rocket 1.1천·kitchen 2.3천(변화 없음)"
+   },
+   {
     "detail": "KDP 발행 메일(15:05) → Bookshelf·아마존 확인: Cozy Forest Vol.3 페이퍼백 Live · ASIN B0HW631RCK · $9.99 · In Stock·Add to Cart 열림 · 아마존 발행일 12/13 · 시리즈 #03 · 정산표·대시보드 3곳+미니앱 반영",
     "time": "18:05",
     "title": "Cozy Forest Vol.3 페이퍼백 KDP Live — 아마존 판매 개시"
@@ -2888,21 +2893,11 @@
     "detail": "KDP 0 units·0 KENP · Gumroad views 87·판매 0·다운로드 2 · Pinterest 24h 노출 93(참여 1) · Stories 28일 19회·시청 0.3h · 로켓특가 28일 1천(축약)·시청 1.1h · 주방살림 28일 2.1천(축약)·시청 3.0h",
     "time": "02:05",
     "title": "02시 점검 — 판매·조회 변화 없음"
-   },
-   {
-    "detail": "KDP 0 units·0 KENP · Gumroad views 87·판매 0·다운로드 2 · Pinterest 24h 노출 93(참여 1) · Stories 28일 19회 · 로켓특가 28일 1,036회·노출 77 · 주방살림 28일 2,088회·시청 3.0h·노출 340",
-    "time": "01:08",
-    "title": "01시 점검 — 판매·조회 변화 없음"
-   },
-   {
-    "detail": "KDP 0 units·0 KENP · Gumroad views 87·판매 0·다운로드 2 · Pinterest 24h 노출 91(참여 1) · Stories 28일 19회 · 로켓특가 공개 8편 · 주방살림 28일 2.1천·시청 3.0h",
-    "time": "00:06",
-    "title": "00시 점검 — 판매·조회 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-15 17:05 KST",
+  "as_of": "2026-12-15 18:05 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3441,9 +3436,9 @@
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0.0,
+  "gumroad_revenue_usd": 0,
   "gumroad_views": 98,
-  "kdp_royalty_usd": 0.0,
+  "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
@@ -3456,7 +3451,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-15 17:05 KST",
+  "as_of": "2026-12-15 18:05 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3692,7 +3687,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-15 16:06 KST Studio 실측) · 구독자 0 · 28일 조회 19 · 시청 0.3h · 누적 조회 카드 이번 회차 미확인(기존값 유지) · '다음 목표 수익 창출 시작하기' 표시",
+     "note": "J STUDIO Stories(2026-12-15 18:07 KST Studio 실측) · `내 채널 J STUDIO Stories` 확인 · 구독자 0 · 28일 조회 19 · 시청 0.3h(기존값 유지) · 누적 조회 카드·노출·예상 수익·수익 창출 상태 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3941,7 +3936,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-15 16:06 KST Studio 실측) · 구독자 0 · 28일 조회 '1.1천'(축약값, 정확 자릿수 못 읽어 기존값 유지) · 시청 1.1h · 누적 조회 카드 미확인(기존값 유지) · '다음 목표 수익 창출 시작하기' 표시",
+     "note": "오늘의 로켓특가(2026-12-15 18:07 KST Studio 실측) · `내 채널 오늘의 로켓특가` 확인 · 구독자 0 · 28일 조회 '1.1천'/'1.0천' 축약값(정확 자릿수 못 읽어 기존값 유지) · 시청 1.1h · 누적 조회·노출·예상 수익 미확인(기존값 유지) · '다음 목표 수익 창출 시작하기' 표시(유효 Shorts 조회 112회)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4070,7 +4065,7 @@
       "note": "2026-12-15 13:02 KST Studio 콘텐츠 목록 8회(분석 카드 9회)·평균 조회율 53%·좋아요 0",
       "status": "공개",
       "title": "12/15 한파 대비 겨울 보온 5종｜극세사 담요·털러그·전기요·단열커튼·털슬리퍼 최대 76% #shorts #로켓특가 #쿠팡특가",
-      "views": 8
+      "views": 10
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -4115,7 +4110,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-15 16:06 KST Studio 실측) · 구독자 0 · 28일 조회 '2.3천'(축약값, 기존값 유지) · 시청 3.3h · 누적 조회 카드·수익 창출 상태 미확인(기존값 유지)",
+     "note": "주방살림 픽(2026-12-15 18:07 KST Studio 실측) · `내 채널 주방살림 픽` 확인 · 구독자 0 · 28일 조회 '2.3천' 축약값(기존값 유지) · 시청 3.3h · 누적 조회·노출·예상 수익 미확인(기존값 유지) · '다음 목표 수익 창출 시작하기' 표시(유효 Shorts 조회 375회)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4139,7 +4134,7 @@
       "title": "자취·주부 밀폐용기 추천 5종",
       "url": "https://youtube.com/shorts/WvKZWFHnxOo",
       "video_id": "WvKZWFHnxOo",
-      "views": 1189
+      "views": 1190
      },
      {
       "avg_view_pct": 4.6,
