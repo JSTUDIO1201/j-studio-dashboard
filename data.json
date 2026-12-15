@@ -1175,7 +1175,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics (2026-12-15 14:0x KST 확인) · 기간 2026-11-14~12-14 UTC · views 97 · Sales 1건(무료 샘플 Cozy Rooms Sample Pack $0) · 유료 판매 0 · Total earnings $0 · 무료 다운로드 2 · Products 목록 게시 75 + 미게시 6(대시보드 products_count 는 은진 님 목록 배열 길이 85 유지)",
+  "note": "Gumroad Analytics (2026-12-15 15:02 KST 확인) · 기간 2026-11-14~12-14 UTC · views 98 · Sales 1건(무료 샘플 $0) · 유료 판매 0 · Total $0 · 무료 다운로드 2 · Products 81개(게시 75 · 미게시 6, 대시보드 products_count 는 은진 님 목록 배열 길이 85 유지)",
   "paid_sales": 0,
   "products": [
    {
@@ -2116,7 +2116,7 @@
   ],
   "products_count": 85,
   "revenue_usd": 0,
-  "views": 97
+  "views": 98
  },
  "instagram": {
   "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
@@ -2456,17 +2456,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports (2026-12-15 14:0x KST 확인) · 기간 2026-12-01~12-15 · Units 0 · KENP 0 · 로열티 $0.00 · 화면 'You have no sales to report.'",
+  "reports_note": "KDP Reports (2026-12-15 15:00 KST 확인) · 기간 2026-12-01~12-15 · Units 0 · KENP 0 · 로열티 $0.00 · 화면 'You have no sales to report.' · Bookshelf: Cozy Forest Vol.3 페이퍼백 'Publishing'(In review 아님) · 나머지 11권 Live",
   "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-15 14:00 KST",
+  "as_of": "2026-12-15 15:10 KST",
   "data_basis": "GitHub j-studio-dashboard data.json(12/15 11:10 KST) 기준 + 12/15 09:30 컬러링북 회차 Cozy Farm & Barnyard Friends 5종 검로드 게시·핀터레스트 5핀 결과(12/15 11:5x KST) · 12/15 12/15 13:36 KST YouTube Studio 5채널 실측으로 youtube 블록 갱신(구독자·28일 조회·시청 시간·48시간·영상별 조회수·예약 상태) · 12/15 14:0x KST 인스타 @today.pick.note_ 프로필·게시물 인사이트 실측으로 instagram 블록 갱신(게시물 11편·릴스 11편·조회수 합 451회)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-15T14:06:19+09:00"
+  "updated_at": "2026-12-15T15:14:54+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2474,7 +2474,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 12,
-  "note": "Pinterest Analytics (2026-12-15 14:0x KST 확인) · 지난 24시간(12/14–12/15 UTC) 노출 12 · 핀 클릭 0 · 저장 0 · 아웃바운드 0 · 참여도 0 · '표시할 데이터가 충분하지 않습니다' 표시 · 프로필 총 핀 수 미표시(기존값 유지)",
+  "note": "Pinterest Analytics (2026-12-15 15:03 KST 확인) · 지난 24시간(12/14–12/15) 노출 12 · 핀 클릭 0 · 저장 0 · 아웃바운드 0 · 참여도 0 · '표시할 데이터가 충분하지 않습니다' 표시 · 프로필 총 핀 수 미표시(기존값 유지)",
   "outbound_clicks_24h": 0,
   "pins": 90,
   "saves_24h": 0
@@ -2695,6 +2695,11 @@
   ],
   "today": [
    {
+    "time": "15:14",
+    "title": "15시 점검 — 숫자 변화 없음, KDP Cozy Forest Vol.3 'Publishing' 전환",
+    "detail": "KDP Units 0·$0.00 / Gumroad views 98·유료 0·무료 2 / Pinterest 24시간 노출 12·클릭 0 / YouTube stories 19·rocket 1.1천·kitchen 2.2천(변동 없음)"
+   },
+   {
     "time": "14:06",
     "title": "14시 점검 — 네 사이트 읽기 완료, 숫자 변화 없음",
     "detail": "KDP 0 units·0 KENP·$0.00 (12/1–12/15) · Gumroad views 97·무료 2·유료 0·$0 (11/14–12/14 UTC) · Pinterest 24h 노출 12·클릭 0·저장 0 · YouTube 28일 조회 stories 19·rocket 1.1천·kitchen 2.3천 · 구독자 0"
@@ -2888,16 +2893,11 @@
     "detail": "KDP units 0 · KENP 0 / Gumroad views 87 · 유료판매 0 · 무료 2 / Pinterest 24h 노출 87 · 참여 1 / YT Stories 19·로켓 1,036·주방 2,088(28일) · 구독자 모두 0",
     "time": "22:21",
     "title": "22시 점검 — 네 곳 모두 실측, 판매 변화 없음"
-   },
-   {
-    "detail": "KDP 0/0 · Gumroad views 87·sales 1($0)·downloads 2 · Pinterest 24h 노출 85·참여 1 · YouTube stories 28일 19 / rocket 1,036 / kitchen 2,088",
-    "time": "21:13",
-    "title": "21시 점검 — 네 사이트 값 거의 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-15 14:00 KST",
+  "as_of": "2026-12-15 15:10 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3437,7 +3437,7 @@
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
   "gumroad_revenue_usd": 0,
-  "gumroad_views": 97,
+  "gumroad_views": 98,
   "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
@@ -3451,7 +3451,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-15 14:00 KST",
+  "as_of": "2026-12-15 15:10 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3687,7 +3687,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-15 13:36 KST Studio 실측) · 구독자 0 · 28일 조회 19 · 시청 0.3h · 48시간 0회(인사이트 48시간 조회수 0·인기 콘텐츠 목록 비어 있음) · 인기 콘텐츠 28일: Goodnight, Sleepy Bunny 8회·Pip and the Cozy Forest Blanket 4회 · The First Snowflake 쇼츠 0회 · 예약 8편(12/16 Sleepy Bunny 쇼츠 → 2027-01-02) · 영상별 합 15회(누적 19회와 4회 차이는 Shorts 피드 집계) · 노출은 12/15 13:02 값 유지",
+     "note": "J STUDIO Stories(2026-12-15 15:09 KST Studio 실측) · 구독자 0 · 28일 조회 19 · 누적 19 · 시청 0.3h · 수익 창출 자격 미충족 · 노출·예상 수익은 화면에 없어 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3936,7 +3936,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-15 13:36 KST Studio 실측) · 구독자 0 · 28일 조회 1.1천(영상별 합 1,074) · 시청 1.1h · 48시간 46회(상위 3편 28·9·9 합) · 공개 10편(12/7~12/15 매일) · 예약 없음 · 12/15 한파 대비 8회·평균 조회율 53% · 12/14 원룸 수납 28·12/13 셀프케어 28·12/12 자취 장보기 53·12/11 쟁여템 126 · 노출은 12/14 값 유지",
+     "note": "오늘의 로켓특가(2026-12-15 15:09 KST Studio 실측) · 구독자 0 · 28일 조회 '1.1천'(축약값, 정확 자릿수 못 읽어 기존 1,074 유지) · 시청 1.1h · 노출·예상 수익·누적 조회수 이번 회차 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4110,7 +4110,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-15 13:36 KST Studio 실측) · 구독자 0 · 28일 조회 2.3천(영상별 합 2,335) · 시청 3.3h · 48시간 258회(상위 3편 169·72·17) · 공개 8편(12/7~12/14) + 예약 5편(식기건조대 12/15·실리콘 12/16·칼·주방가위 12/17·가스·후드 12/18·양념통 12/19) · 12/14 에어프라이어 72·평균 조회율 41.2% · 밀폐용기 1,189·설거지 550·행주걸이 169·냉장고 44(직전 165는 48시간 값이 누적 자리에 들어간 오기) · 노출은 12/14 값 유지",
+     "note": "주방살림 픽(2026-12-15 15:09 KST Studio 실측) · 구독자 0 · 28일 조회 '2.2천'(축약값) · 시청 3.3h · 상세 표 합계 2,264·노출 347 은 기간 표기가 전체 기간인지 확인되지 않아 누적/28일 값으로 쓰지 않음(기존값 유지) · 수익 창출 자격 미충족(유효 Shorts 369회) · 동영상 탭 '콘텐츠 없음'(Shorts 만 운영)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4181,7 +4181,7 @@
       "status": "공개",
       "title": "도마 위생 4종 총정리 | 4.6만원이면 끝",
       "video_id": "ApxczEpXLi0",
-      "views": 87,
+      "views": 88,
       "url": "https://youtube.com/shorts/ApxczEpXLi0"
      },
      {
