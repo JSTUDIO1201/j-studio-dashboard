@@ -112,13 +112,13 @@
   },
   {
    "isbn": "979-8-15-165311-4",
-   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "link": "https://www.amazon.com/dp/B0HW631RCK",
    "name": "Cozy Forest Vol. 3 (페이퍼백)",
-   "note": "KDP 제출 12/13 09:35 KST → In review(13:18 Bookshelf 재확인 시점까지 In review) · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.9MB) · Previewer 이슈 0건",
+   "note": "Live(12/15 15:05 KDP 발행 메일 · 12/15 18:05 Bookshelf·아마존 확인) · ASIN B0HW631RCK · 아마존 페이지 In Stock·Add to Cart/Buy Now($9.99) · 아마존 발행일 2026-12-13 · 92p · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03",
    "platform": "Amazon KDP",
    "price": "$9.99",
    "sales": 0,
-   "status": "In review"
+   "status": "Live"
   },
   {
    "isbn": "",
@@ -2413,13 +2413,13 @@
    },
    {
     "isbn": "979-8-15-165311-4",
-    "link": "https://kdp.amazon.com/en_US/bookshelf",
+    "link": "https://www.amazon.com/dp/B0HW631RCK",
     "name": "Cozy Forest Vol. 3 (페이퍼백)",
-    "note": "KDP 제출 12/13 09:35 KST → In review(13:18 Bookshelf 재확인 시점까지 In review) · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03 · $9.99(60% 로열티 $3.15) · 92p · 내지 4비트 재포장본(10.9MB) · Previewer 이슈 0건",
+    "note": "Live(12/15 15:05 KDP 발행 메일 · 12/15 18:05 Bookshelf·아마존 확인) · ASIN B0HW631RCK · 아마존 페이지 In Stock·Add to Cart/Buy Now($9.99) · 아마존 발행일 2026-12-13 · 92p · ISBN 979-8-15-165311-4 · 시리즈 cozy forest & animal friends #03",
     "platform": "Amazon KDP",
     "price": "$9.99",
     "sales": 0,
-    "status": "In review"
+    "status": "Live"
    },
    {
     "isbn": "발급 예정",
@@ -2462,11 +2462,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-15 17:05 KST",
-  "data_basis": "GitHub j-studio-dashboard data.json(12/15 11:10 KST) 기준 + 12/15 09:30 컬러링북 회차 Cozy Farm & Barnyard Friends 5종 검로드 게시·핀터레스트 5핀 결과(12/15 11:5x KST) · 12/15 12/15 13:36 KST YouTube Studio 5채널 실측으로 youtube 블록 갱신(구독자·28일 조회·시청 시간·48시간·영상별 조회수·예약 상태) · 12/15 14:0x KST 인스타 @today.pick.note_ 프로필·게시물 인사이트 실측으로 instagram 블록 갱신(게시물 11편·릴스 11편·조회수 합 451회)",
+  "as_of": "2026-12-15 18:05 KST",
+  "data_basis": "GitHub j-studio-dashboard data.json(12/15 11:10 KST) 기준 + 12/15 09:30 컬러링북 회차 Cozy Farm & Barnyard Friends 5종 검로드 게시·핀터레스트 5핀 결과(12/15 11:5x KST) · 12/15 12/15 13:36 KST YouTube Studio 5채널 실측으로 youtube 블록 갱신(구독자·28일 조회·시청 시간·48시간·영상별 조회수·예약 상태) · 12/15 14:0x KST 인스타 @today.pick.note_ 프로필·게시물 인사이트 실측으로 instagram 블록 갱신(게시물 11편·릴스 11편·조회수 합 451회) · 12/15 18:05 KST KDP Bookshelf·Amazon에서 Cozy Forest Vol.3 페이퍼백 Live(ASIN B0HW631RCK·$9.99·In Stock) 확인 → coloring·summary 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-15T17:07:48+09:00"
+  "updated_at": "2026-12-15T18:05:58+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2694,6 +2694,11 @@
    }
   ],
   "today": [
+   {
+    "detail": "KDP 발행 메일(15:05) → Bookshelf·아마존 확인: Cozy Forest Vol.3 페이퍼백 Live · ASIN B0HW631RCK · $9.99 · In Stock·Add to Cart 열림 · 아마존 발행일 12/13 · 시리즈 #03 · 정산표·대시보드 3곳+미니앱 반영",
+    "time": "18:05",
+    "title": "Cozy Forest Vol.3 페이퍼백 KDP Live — 아마존 판매 개시"
+   },
    {
     "time": "17:07",
     "title": "17시 점검 — 네 사이트 숫자 변화 없음",
@@ -3429,8 +3434,8 @@
   }
  ],
  "summary": {
-  "coloring_in_review": 1,
-  "coloring_live": 79,
+  "coloring_in_review": 0,
+  "coloring_live": 80,
   "coloring_titles": 98,
   "coloring_waiting": 18,
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
