@@ -2457,17 +2457,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports (2026-12-16 02:02 KST 확인) · Reports Dashboard 기간 'This month' · Units Processed 0 · KENP Pages Read 0 · 예상 로열티 $0.00 USD · 보고서 기간 표시 Dec 1 - 16, 2026 · Bookshelf 상단 요약 카운트 화면 미표시",
+  "reports_note": "KDP Reports (2026-12-16 03:00 KST 확인) · Reports Dashboard 기간 'This month' · Units Processed 0 · KENP Pages Read 0 · 예상 로열티 $0.00 USD · 보고서 기간 표시 Dec 1 - 16, 2026 · 'You have no sales to report.' · Bookshelf 상단 요약 카운트 화면 미표시(Orders 'All 12 books')",
   "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-16 02:15 KST",
+  "as_of": "2026-12-16 03:05 KST",
   "data_basis": "GitHub j-studio-dashboard data.json(12/15 11:10 KST) 기준 + 12/15 09:30 컬러링북 회차 Cozy Farm & Barnyard Friends 5종 검로드 게시·핀터레스트 5핀 결과(12/15 11:5x KST) · 12/15 12/15 13:36 KST YouTube Studio 5채널 실측으로 youtube 블록 갱신(구독자·28일 조회·시청 시간·48시간·영상별 조회수·예약 상태) · 12/15 14:0x KST 인스타 @today.pick.note_ 프로필·게시물 인사이트 실측으로 instagram 블록 갱신(게시물 11편·릴스 11편·조회수 합 451회) · 12/15 18:05 KST KDP Bookshelf·Amazon에서 Cozy Forest Vol.3 페이퍼백 Live(ASIN B0HW631RCK·$9.99·In Stock) 확인 → coloring·summary 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-16T02:18:12+09:00"
+  "updated_at": "2026-12-16T03:13:23+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2696,6 +2696,11 @@
   ],
   "today": [
    {
+    "time": "03:13",
+    "title": "03시 점검 — 변화 없음",
+    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출29/클릭0 · YT Stories 28일19회·로켓1,079회·주방2,337회"
+   },
+   {
     "time": "02:18",
     "title": "02시 점검 — 숫자 변화 없음 (KDP 0·Gumroad 유료 0·Pinterest 24h 노출 29)",
     "detail": "KDP units 0·KENP 0·로열티 $0.00 / Gumroad Views 98·유료 0·무료 2·Downloads 2 / Pinterest 24h 노출 29·클릭 0 / Stories 28일 19회·0.3h·노출 61 / 로켓특가 1,079회·1.1h·노출 91 / 주방살림 2,337회·3.3h·노출 356"
@@ -2889,16 +2894,11 @@
     "detail": "KDP units 0 · Gumroad views 88→93 · Pinterest 24시간 노출 90→70 · stories 19 · rocket 1,034 · kitchen 2,078",
     "time": "13:11",
     "title": "13시 점검 — 네 사이트 숫자 그대로, 유료 판매·KDP 판매 변화 없음"
-   },
-   {
-    "detail": "KDP units 0·KENP 0·$0.00(12/01–12/14) · Gumroad views 88·sales 1($0)·downloads 2·$0 · Pinterest 24h 노출 90·핀클릭 1·참여 1 / 30일 노출 815·참여 10 · YouTube stories 28일 19·0.3h / rocket '1천'·1.1h / kitchen '2.1천'·3.0h (3채널 '내 채널' 확인)",
-    "time": "12:04",
-    "title": "12시 점검 — 네 사이트 전부 읽음, 숫자 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-16 02:15 KST",
+  "as_of": "2026-12-16 03:05 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3452,7 +3452,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-16 02:15 KST",
+  "as_of": "2026-12-16 03:05 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3688,7 +3688,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-16 02:10 KST Studio 실측 · 내 채널 J STUDIO Stories 확인, 콘텐츠 제목 Pippin's Snowy Morning Bakery·The First Snowflake 대조) · 구독자 0 · 28일 조회 19 · 28일 시청 0.3h · 28일 노출 61 · 누적 조회·예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
+     "note": "J STUDIO Stories(2026-12-16 03:09 KST Studio 실측 · 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 조회 19 · 28일 시청 0.3h · 28일 노출 61 · 누적 조회·예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3938,7 +3938,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-16 02:14 KST Studio 실측 · 내 채널 오늘의 로켓특가 확인, 12/15·12/14 제목 대조) · 구독자 0 · 28일 조회 1,079(분석 상세 합계, 대시보드 1.1천) · 누적 1,079(전체 기간 합계) · 28일 시청 1.1h · 28일 노출 91 · 예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
+     "note": "오늘의 로켓특가(2026-12-16 03:09 KST Studio 실측 · 내 채널 오늘의 로켓특가 확인) · 구독자 0 · 28일 조회 1,079 · 28일 시청 1.1h · 28일 노출 91 · 예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4122,7 +4122,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-16 02:17 KST Studio 실측 · 내 채널 주방살림 픽 확인, 밀폐용기·도시락통 제목 대조) · 구독자 0 · 28일 조회 2,337(분석 상세 합계, 대시보드 2.3천) · 누적 2,337(전체 기간 합계) · 28일 시청 3.3h · 28일 노출 356 · 예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
+     "note": "주방살림 픽(2026-12-16 03:09 KST Studio 실측 · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2,337 · 28일 시청 3.3h · 28일 노출 356 · 예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
