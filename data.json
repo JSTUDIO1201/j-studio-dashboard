@@ -1175,7 +1175,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics (2026-12-15 16:01 KST 확인) · 기간 2026-11-14~12-14 UTC · views 98 · Sales 1건(무료 샘플 $0) · 유료 판매 0 · Total $0 · 무료 다운로드 2 · Products 81개(게시 75 · 미게시 6, 대시보드 products_count 는 은진 님 목록 배열 길이 85 유지)",
+  "note": "Gumroad Analytics (2026-12-15 17:05 KST 확인) · 기간 2026-11-15~12-15 UTC · views 98 · Sales 1건(무료 샘플 $0) · 유료 판매 0 · Total $0 · 무료 다운로드 2 · Products 81개(게시 81 · 미게시 0, 대시보드 products_count 는 은진 님 목록 배열 길이 85 유지)",
   "paid_sales": 0,
   "products": [
    {
@@ -2115,7 +2115,7 @@
    }
   ],
   "products_count": 85,
-  "revenue_usd": 0,
+  "revenue_usd": 0.0,
   "views": 98
  },
  "instagram": {
@@ -2151,180 +2151,180 @@
   "posts": 11,
   "reels": [
    {
-    "title": "한파엔 이것만 사면 돼요 ❄️ 자취꿀템·쿠팡추천템 5종",
-    "shortcode": "Dg8m1V0MIIR",
-    "url": "https://www.instagram.com/reel/Dg8m1V0MIIR/",
-    "date": "2026-12-15 08:13",
-    "views": 1,
-    "likes": 0,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "hashtags": 5,
     "caption": "12/15 겨울 보온 5종(온더프 양면 극세사 대형 담요 8,500원 · PPEAT 극세사 털러그 카페트 18,800원 · 한일의료기 탄소열선 전기요 S 24,900원 · 코멧 홈 단열 암막 커튼 2개입 14,990원 · 프로월드컵 방한 털슬리퍼 11,490원) · 정가 225,000원 → 78,680원 · 프로필 링크 안내 + 실사 연출 컷 문구 + 공정위 문구 + 해시태그 5개",
-    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "comments": 1,
+    "date": "2026-12-15 08:13",
+    "hashtags": 5,
+    "likes": 0,
     "note": "커버 cover_1215.png · 캡션 실제 줄바꿈 30줄 · AI 레이블 켜짐('AI 콘텐츠' 배지) · 첫 댓글 상단 고정 완료 · 실제 재생 338×601(비율 0.562, 원본 720×1280) · 12/15 13:5x 인사이트 조회수 1",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "주방꿀템 · 자취꿀템 · 에어프라이어 조리 보조템 4종이에요",
-    "shortcode": "Dg7KosBsG6f",
-    "url": "https://www.instagram.com/reel/Dg7KosBsG6f/",
-    "date": "2026-12-14",
-    "views": null,
-    "likes": 0,
-    "comments": 1,
+    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
     "saves": 0,
     "shares": 0,
-    "hashtags": 5,
+    "shortcode": "Dg8m1V0MIIR",
+    "title": "한파엔 이것만 사면 돼요 ❄️ 자취꿀템·쿠팡추천템 5종",
+    "url": "https://www.instagram.com/reel/Dg8m1V0MIIR/",
+    "views": 1
+   },
+   {
     "caption": "에어프라이어 조리 보조템 4종(유니트리 무표백 종이호일 100개입 6,700원 · 인콕 실리콘 에어프라이어 용기 14,400원 · 바겐슈타이거 실리콘 에어바스켓 8,440원 · 발룬피니 내열강화유리 찜기 1L 6,900원) · 합계 36,440원 · 프로필 링크 안내 + 공정위 문구 + 해시태그 5개",
-    "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
-    "note": "커버 cover_airfryer4_1214.png · 캡션 줄바꿈 정상 저장 · AI 레이블 켜짐 · 첫 댓글 상단 고정 완료 · 실제 재생 720×1280(9:16) · 12/15 13:5x 인사이트 조회수 '--'(집계 전)",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "자취꿀템 로켓특가｜원룸 수납 5종으로 좁은 방 넓게 쓰는 법 🧺",
-    "shortcode": "Dg6AsKOM-wd",
-    "url": "https://www.instagram.com/reel/Dg6AsKOM-wd/",
+    "comments": 1,
     "date": "2026-12-14",
-    "views": 147,
+    "hashtags": 5,
     "likes": 0,
-    "comments": 1,
+    "note": "커버 cover_airfryer4_1214.png · 캡션 줄바꿈 정상 저장 · AI 레이블 켜짐 · 첫 댓글 상단 고정 완료 · 실제 재생 720×1280(9:16) · 12/15 13:5x 인사이트 조회수 '--'(집계 전)",
+    "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
     "saves": 0,
     "shares": 0,
-    "hashtags": 5,
+    "shortcode": "Dg7KosBsG6f",
+    "title": "주방꿀템 · 자취꿀템 · 에어프라이어 조리 보조템 4종이에요",
+    "url": "https://www.instagram.com/reel/Dg7KosBsG6f/",
+    "views": null
+   },
+   {
     "caption": "12/14 원룸 수납 5종(코멧 슬림서랍장 5단 20,970원 · 코멧 팬트리 정리함 L 4개 13,890원 · 틸하우스 틈새 정리함 10개 5,190원 · 이즈리빙 오픈 바스켓 4개 12,150원 · 뷰리어스 이불 압축팩 세트 20,000원) · 정가 126,090원 → 72,200원 · 프로필 링크 안내 + 기준일·공정위 문구 + 해시태그 5개",
-    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "comments": 1,
+    "date": "2026-12-14",
+    "hashtags": 5,
+    "likes": 0,
     "note": "커버 cover_1214.png · 캡션 실제 줄바꿈 20줄 · AI 레이블 켜짐 · 첫 댓글 상단 고정 완료 · 실제 재생 505×897(비율 0.563, 원본 720×1280) · 12/15 13:5x 인사이트 조회수 147(도달 140) — 인스타 11편 중 최고",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "행주 걸 자리가 없어 고민일 땐, 이런 수납 어떠세요?",
-    "shortcode": "Dg4nhZosYxw",
-    "url": "https://www.instagram.com/reel/Dg4nhZosYxw/",
-    "date": "2026-12-13",
-    "views": 109,
-    "likes": 0,
-    "comments": 1,
+    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
     "saves": 0,
     "shares": 0,
-    "hashtags": 5,
+    "shortcode": "Dg6AsKOM-wd",
+    "title": "자취꿀템 로켓특가｜원룸 수납 5종으로 좁은 방 넓게 쓰는 법 🧺",
+    "url": "https://www.instagram.com/reel/Dg6AsKOM-wd/",
+    "views": 147
+   },
+   {
     "caption": "주방 수납·행주걸이 4종(코멧 홈 2단 슬라이딩 메쉬 주방선반 13,180원 · 마지온 싱크대 무타공 스텐 행주걸이 8,600원 · 디심플 하부장 슬라이딩 팬 정리대 4,990원 · 코멧 상부장 키친타올 걸이 4,400원) · 합계 31,170원 · 프로필 링크 안내 + 공정위 문구 + 해시태그 5개",
-    "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
-    "note": "커버 cover_storage4_1213.png · 캡션 실제 줄바꿈 · AI 레이블 켜짐 · 첫 댓글 상단 고정 완료 · 실제 재생 505×897(0.563, 원본 720×1280) · 12/15 13:5x 인사이트 조회수 109",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "자취꿀템 5종, 오늘만 최대 57% 빠졌어요! 🛁",
-    "shortcode": "Dg3bmu_M50v",
-    "url": "https://www.instagram.com/reel/Dg3bmu_M50v/",
+    "comments": 1,
     "date": "2026-12-13",
-    "views": 4,
+    "hashtags": 5,
     "likes": 0,
-    "comments": 1,
+    "note": "커버 cover_storage4_1213.png · 캡션 실제 줄바꿈 · AI 레이블 켜짐 · 첫 댓글 상단 고정 완료 · 실제 재생 505×897(0.563, 원본 720×1280) · 12/15 13:5x 인사이트 조회수 109",
+    "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
     "saves": 0,
     "shares": 0,
-    "hashtags": 5,
+    "shortcode": "Dg4nhZosYxw",
+    "title": "행주 걸 자리가 없어 고민일 땐, 이런 수납 어떠세요?",
+    "url": "https://www.instagram.com/reel/Dg4nhZosYxw/",
+    "views": 109
+   },
+   {
     "caption": "12/13 겨울 셀프케어 5종(일리윤 세라마이드 아토 로션 508ml 12,620원 · 헤드앤숄더 딥클린 샴푸 1.2L 11,900원 · 에이지투웨니스 시그니처 팩트 21호 23,700원 · 홈스타 핑크파워 욕실 클리너 750ml×2 9,300원 · 코멧 포켓형 손난로 핫팩 100g×30 7,990원) · 정가 108,690원 → 65,510원 · 프로필 링크 안내 + 기준일·공정위 문구 + 해시태그 5개",
-    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "comments": 1,
+    "date": "2026-12-13",
+    "hashtags": 5,
+    "likes": 0,
     "note": "커버 cover_1213.png · 캡션 실제 줄바꿈 22줄 · AI 레이블 켜짐 · 첫 댓글 상단 고정 완료 · 실제 재생 505×897(0.563, 원본 720×1280) · 12/15 13:5x 인사이트 조회수 4",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "주방꿀템 · 자취꿀템 · 냉장고정리",
-    "shortcode": "Dg2BqgCMR5m",
-    "url": "https://www.instagram.com/reel/Dg2BqgCMR5m/",
-    "date": "2026-12-12",
-    "views": 44,
-    "likes": 0,
-    "comments": 1,
+    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
     "saves": 0,
     "shares": 0,
-    "hashtags": 5,
+    "shortcode": "Dg3bmu_M50v",
+    "title": "자취꿀템 5종, 오늘만 최대 57% 빠졌어요! 🛁",
+    "url": "https://www.instagram.com/reel/Dg3bmu_M50v/",
+    "views": 4
+   },
+   {
     "caption": "냉장고 정리 수납 4종(데이모노 도어포켓 10개 6,980원 · 고즈닝 4P 다용도 투명 정리함 8,800원 · 코멧 정리 트레이 10개 6,310원 · 코멧 키친 서랍형 에그트레이 32구 6,590원) · 합계 28,680원 · 프로필 링크 안내 + 기준일·공정위 문구 + 해시태그 5개",
-    "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
-    "note": "커버 cover_fridge4_1212.png · AI 레이블 켜짐 · 실제 재생 505×897(0.563, 원본 720×1280) · 12/15 13:5x 인사이트 조회수 44",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "자취꿀템·쿠팡추천템·로켓특가·가성비살림 모아봤어요 🛒",
-    "shortcode": "Dg02VDAsVIv",
-    "url": "https://www.instagram.com/reel/Dg02VDAsVIv/",
+    "comments": 1,
     "date": "2026-12-12",
-    "views": 92,
+    "hashtags": 5,
     "likes": 0,
-    "comments": 1,
+    "note": "커버 cover_fridge4_1212.png · AI 레이블 켜짐 · 실제 재생 505×897(0.563, 원본 720×1280) · 12/15 13:5x 인사이트 조회수 44",
+    "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
     "saves": 0,
     "shares": 0,
-    "hashtags": 5,
+    "shortcode": "Dg2BqgCMR5m",
+    "title": "주방꿀템 · 자취꿀템 · 냉장고정리",
+    "url": "https://www.instagram.com/reel/Dg2BqgCMR5m/",
+    "views": 44
+   },
+   {
     "caption": "12/12 골드박스 자취 장보기 5종(그래놀라 2봉 8,160원 · 제육용 목전지 1kg 10,790원 · 훈제오리 600g 10,180원 · 묵은지 1.5kg 11,090원 · 참기름 350ml 7,990원) · 합계 48,210원(정가 80,280원) · 프로필 링크 안내 + 기준일·공정위 문구 + 해시태그 5개",
-    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "comments": 1,
+    "date": "2026-12-12",
+    "hashtags": 5,
+    "likes": 0,
     "note": "커버 cover_1212.png · `자르기 선택 → 원본` 후 게시 · AI 레이블 켜짐 · 첫 댓글 상단 고정 완료 · 실제 재생 505×897(0.563, 원본 720×1280) · 12/15 13:5x 인사이트 조회수 92",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "주방꿀템 · 자취꿀템 · 도마추천",
-    "shortcode": "Dgzcif6MzYC",
-    "url": "https://www.instagram.com/reel/Dgzcif6MzYC/",
-    "date": "2026-12-11",
-    "views": 7,
-    "likes": 0,
-    "comments": 1,
+    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
     "saves": 0,
     "shares": 0,
-    "hashtags": 5,
+    "shortcode": "Dg02VDAsVIv",
+    "title": "자취꿀템·쿠팡추천템·로켓특가·가성비살림 모아봤어요 🛒",
+    "url": "https://www.instagram.com/reel/Dg02VDAsVIv/",
+    "views": 92
+   },
+   {
     "caption": "도마 위생 4종(락앤락 향균 마블 도마 8,700원 · 코멧 BPA FREE 양면 도마 8,490원 · 도블레 항균도마 10,950원 · 허니앤코 항균 3P 세트 17,900원) · 합계 4.6만원 · 프로필 링크 안내 + 공정위 문구 + 해시태그 5개",
-    "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "comments": 1,
+    "date": "2026-12-11",
+    "hashtags": 5,
+    "likes": 0,
     "note": "커버 cover_board4_1211.png · 12/11 캡션은 `｜` 구분자로 한 줄(줄바꿈 미적용) · AI 레이블 켜짐 · 첫 댓글 상단 고정 완료 · 실제 재생 720×1280(9:16) · 12/15 13:5x 인사이트 조회수 7",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "자취꿀템 쟁여템 5종, 오늘만 최대 71% 할인 중이에요 🔥",
-    "shortcode": "DgyTeh3s2YR",
-    "url": "https://www.instagram.com/reel/DgyTeh3s2YR/",
-    "date": "2026-12-11 08:10",
-    "views": 16,
-    "likes": 0,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "hashtags": 5,
-    "caption": "12/11 생활 쟁여템 5종(피지 모락셀라 세탁세제 2.1L 12,300원 · 코멧 시그니처 아기물티슈 100매×10개 9,990원 · 2080 퓨어치약 150g×6개 5,850원 · 스카트 유리·거울 세정티슈 4개 6,770원 · 홈스타 매직펑펑 2L×2통 7,100원) · 프로필 링크 안내 + 기준일·공정위 문구 + 해시태그 5개",
-    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
-    "note": "12/11 07:25 정사각형(720×720)으로 잘려 올라간 것을 12/11 08:1x 삭제 후 9:16 원본(1080×1920)으로 재업로드 · 커버 cover_1211.png · 첫 댓글 상단 고정 완료 · 실제 재생 720×1280 확인 · 12/15 13:5x 인사이트 조회수 16",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "프라이팬·냄비 살림템 4종, 5.6만원이면 주방 기본 세팅 끝나요 🍳",
-    "shortcode": "DgyS-xkMUPD",
-    "url": "https://www.instagram.com/reel/DgyS-xkMUPD/",
-    "date": "2026-12-11 08:06",
-    "views": 23,
-    "likes": 0,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "hashtags": 5,
-    "caption": "프라이팬·냄비 4종(코멧 키친 티타늄코팅 후라이팬 28cm 12,790원 · 키친아트 뉴 티타늄 28cm 12,800원 · 탐사 세라믹 편수 냄비 18cm 15,640원 · 코멧 키친 세라믹 한손 냄비 18cm 14,990원) · 합계 56,220원 · 프로필 링크 안내 + 공정위 문구 + 해시태그 5개",
     "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
-    "note": "12/10 18:30 정사각형(1080×1080)으로 잘려 올라간 것을 12/11 08:12 삭제 후 9:16 원본(1080×1920)으로 재업로드 · 커버 1.8초 인트로 프레임 · 첫 댓글 상단 고정 완료 · 실제 재생 720×1280 확인 · 12/15 13:5x 인사이트 조회수 23",
-    "resolution": "720×1280 (9:16)"
-   },
-   {
-    "title": "겨울 자취방 필수템, 오늘만 최대 69% 특가 ❄️",
-    "shortcode": "DgwBh3xspXG",
-    "url": "https://www.instagram.com/reel/DgwBh3xspXG/",
-    "date": "2026-12-10 10:56",
-    "views": 8,
-    "likes": 0,
-    "comments": 1,
+    "resolution": "720×1280 (9:16)",
     "saves": 0,
     "shares": 0,
-    "hashtags": 12,
-    "caption": "첫 릴스 · 겨울 자취방 5종(홈플래닛 초음파 가습기 4L 21,780원 · 다우니 퍼퓸 쥬얼 향기부스터 2개 22,900원 · 코멧 니트릴장갑 200매 11,490원 · 아이깨끗해 항균 폼 핸드솝 3개 11,880원 · 웰라쥬 히알루로닉 블루 앰플 100ml 14,830원) · 프로필 링크 안내 + 기준일·공정위 문구 + 해시태그 12개",
+    "shortcode": "Dgzcif6MzYC",
+    "title": "주방꿀템 · 자취꿀템 · 도마추천",
+    "url": "https://www.instagram.com/reel/Dgzcif6MzYC/",
+    "views": 7
+   },
+   {
+    "caption": "12/11 생활 쟁여템 5종(피지 모락셀라 세탁세제 2.1L 12,300원 · 코멧 시그니처 아기물티슈 100매×10개 9,990원 · 2080 퓨어치약 150g×6개 5,850원 · 스카트 유리·거울 세정티슈 4개 6,770원 · 홈스타 매직펑펑 2L×2통 7,100원) · 프로필 링크 안내 + 기준일·공정위 문구 + 해시태그 5개",
+    "comments": 1,
+    "date": "2026-12-11 08:10",
+    "hashtags": 5,
+    "likes": 0,
+    "note": "12/11 07:25 정사각형(720×720)으로 잘려 올라간 것을 12/11 08:1x 삭제 후 9:16 원본(1080×1920)으로 재업로드 · 커버 cover_1211.png · 첫 댓글 상단 고정 완료 · 실제 재생 720×1280 확인 · 12/15 13:5x 인사이트 조회수 16",
     "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
+    "saves": 0,
+    "shares": 0,
+    "shortcode": "DgyTeh3s2YR",
+    "title": "자취꿀템 쟁여템 5종, 오늘만 최대 71% 할인 중이에요 🔥",
+    "url": "https://www.instagram.com/reel/DgyTeh3s2YR/",
+    "views": 16
+   },
+   {
+    "caption": "프라이팬·냄비 4종(코멧 키친 티타늄코팅 후라이팬 28cm 12,790원 · 키친아트 뉴 티타늄 28cm 12,800원 · 탐사 세라믹 편수 냄비 18cm 15,640원 · 코멧 키친 세라믹 한손 냄비 18cm 14,990원) · 합계 56,220원 · 프로필 링크 안내 + 공정위 문구 + 해시태그 5개",
+    "comments": 1,
+    "date": "2026-12-11 08:06",
+    "hashtags": 5,
+    "likes": 0,
+    "note": "12/10 18:30 정사각형(1080×1080)으로 잘려 올라간 것을 12/11 08:12 삭제 후 9:16 원본(1080×1920)으로 재업로드 · 커버 1.8초 인트로 프레임 · 첫 댓글 상단 고정 완료 · 실제 재생 720×1280 확인 · 12/15 13:5x 인사이트 조회수 23",
+    "pinned_comment": "👉 영상 속 살림 꿀템 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
+    "saves": 0,
+    "shares": 0,
+    "shortcode": "DgyS-xkMUPD",
+    "title": "프라이팬·냄비 살림템 4종, 5.6만원이면 주방 기본 세팅 끝나요 🍳",
+    "url": "https://www.instagram.com/reel/DgyS-xkMUPD/",
+    "views": 23
+   },
+   {
+    "caption": "첫 릴스 · 겨울 자취방 5종(홈플래닛 초음파 가습기 4L 21,780원 · 다우니 퍼퓸 쥬얼 향기부스터 2개 22,900원 · 코멧 니트릴장갑 200매 11,490원 · 아이깨끗해 항균 폼 핸드솝 3개 11,880원 · 웰라쥬 히알루로닉 블루 앰플 100ml 14,830원) · 프로필 링크 안내 + 기준일·공정위 문구 + 해시태그 12개",
+    "comments": 1,
+    "date": "2026-12-10 10:56",
+    "hashtags": 12,
+    "likes": 0,
     "note": "첫 릴스 · 커버 1.5초 인트로 카드 · 첫 댓글 상단 고정 완료 · 12/15 13:5x 인사이트 조회수 8",
-    "resolution": "720×1280 (9:16)"
+    "pinned_comment": "👉 오늘 특가 상품 링크는 프로필(@today.pick.note_) 링크에서 바로 확인하실 수 있어요! 🔗",
+    "resolution": "720×1280 (9:16)",
+    "saves": 0,
+    "shares": 0,
+    "shortcode": "DgwBh3xspXG",
+    "title": "겨울 자취방 필수템, 오늘만 최대 69% 특가 ❄️",
+    "url": "https://www.instagram.com/reel/DgwBh3xspXG/",
+    "views": 8
    }
   ],
   "reels_count": 11,
@@ -2456,17 +2456,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports (2026-12-15 16:00 KST 확인) · 기간 2026-12-01~12-15 · Units 0 · KENP 0 · 로열티 $0.00 · 화면 'You have no sales to report.'",
-  "royalty_usd": 0,
+  "reports_note": "KDP Reports (2026-12-15 17:00 KST 확인) · 기간 2026-12-01~12-15 · Units 0 · KENP 0 · 로열티 $0.00 · 화면 'You have no sales to report.'",
+  "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-15 16:05 KST",
+  "as_of": "2026-12-15 17:05 KST",
   "data_basis": "GitHub j-studio-dashboard data.json(12/15 11:10 KST) 기준 + 12/15 09:30 컬러링북 회차 Cozy Farm & Barnyard Friends 5종 검로드 게시·핀터레스트 5핀 결과(12/15 11:5x KST) · 12/15 12/15 13:36 KST YouTube Studio 5채널 실측으로 youtube 블록 갱신(구독자·28일 조회·시청 시간·48시간·영상별 조회수·예약 상태) · 12/15 14:0x KST 인스타 @today.pick.note_ 프로필·게시물 인사이트 실측으로 instagram 블록 갱신(게시물 11편·릴스 11편·조회수 합 451회)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-15T16:07:43+09:00"
+  "updated_at": "2026-12-15T17:07:48+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2474,7 +2474,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 12,
-  "note": "Pinterest Analytics (2026-12-15 16:02 KST 확인) · 지난 24시간(12/14–12/15) 노출 12 · 핀 클릭 0 · 저장 0 · 아웃바운드 0 · 참여도 0 · 프로필 총 핀 수 화면 미표시(기존값 유지)",
+  "note": "Pinterest Analytics (2026-12-15 17:06 KST 확인) · 지난 24시간(12/14–12/15) 노출 12 · 핀 클릭 0 · 저장 0 · 아웃바운드 0 · 참여도 0 · 프로필 총 핀 수 화면 미표시(기존값 유지)",
   "outbound_clicks_24h": 0,
   "pins": 90,
   "saves_24h": 0
@@ -2695,6 +2695,11 @@
   ],
   "today": [
    {
+    "time": "17:07",
+    "title": "17시 점검 — 네 사이트 숫자 변화 없음",
+    "detail": "KDP 0 units·$0 · Gumroad views 98·유료 0·무료 2 · Pinterest 24h 노출 12·클릭 0 · YouTube 3채널 값 유지(스튜디오 일부만 확인)"
+   },
+   {
     "time": "16:07",
     "title": "16시 점검 — 네 사이트 읽기 완료, 숫자 변화 없음",
     "detail": "KDP 0 units·0 KENP·$0.00 (12/1–12/15) / Gumroad views 98·유료 0·무료 2 / Pinterest 24h 노출 12·클릭 0 / YouTube 28일 조회 stories 19·rocket 1.1천·kitchen 2.3천"
@@ -2888,16 +2893,11 @@
     "detail": "KDP 0 units·0 KENP · Gumroad views 87·판매 0·다운로드 2 · Pinterest 24h 노출 91(참여 1) · Stories 28일 19회 · 로켓특가 공개 8편 · 주방살림 28일 2.1천·시청 3.0h",
     "time": "00:06",
     "title": "00시 점검 — 판매·조회 변화 없음"
-   },
-   {
-    "detail": "KDP units 0 · Gumroad views 87/무료 2 · Pinterest 24h 노출 89 · YouTube 28일 Stories 19 / 로켓 1,036 / 주방 2,088",
-    "time": "23:09",
-    "title": "23시 점검 — 네 곳 숫자 확인·갱신"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-15 16:05 KST",
+  "as_of": "2026-12-15 17:05 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3436,9 +3436,9 @@
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0,
+  "gumroad_revenue_usd": 0.0,
   "gumroad_views": 98,
-  "kdp_royalty_usd": 0,
+  "kdp_royalty_usd": 0.0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
@@ -3451,7 +3451,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-15 16:05 KST",
+  "as_of": "2026-12-15 17:05 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3557,9 +3557,9 @@
      "subscribers": 1,
      "views_28d": 153,
      "views_48h": 31,
+     "views_partial": true,
      "views_total": 153,
-     "watch_hours": 2.4,
-     "views_partial": true
+     "watch_hours": 2.4
     },
     "name": "작은방 무드연구소",
     "residence": "대한민국",
@@ -3693,9 +3693,9 @@
      "subscribers": 0,
      "views_28d": 19,
      "views_48h": 0,
+     "views_partial": true,
      "views_total": 19,
-     "watch_hours": 0.3,
-     "views_partial": true
+     "watch_hours": 0.3
     },
     "name": "J STUDIO Stories",
     "playlists": [
@@ -3756,14 +3756,14 @@
       "views": 0
      },
      {
+      "date": "2026-12-16 09:30",
+      "note": "예약 공개 2026-12-16 09:30 · 12/15 13:39 KST Studio Shorts 목록 0회",
       "published": "2026-12-16",
       "status": "예약",
       "title": "Sleepy Bunny Goodnight 🐰 | Goodnight, Sleepy Bunny #Shorts #BedtimeStory",
-      "video_id": "RnGClKp-hzc",
-      "views": 0,
-      "date": "2026-12-16 09:30",
       "url": "https://youtu.be/RnGClKp-hzc",
-      "note": "예약 공개 2026-12-16 09:30 · 12/15 13:39 KST Studio Shorts 목록 0회"
+      "video_id": "RnGClKp-hzc",
+      "views": 0
      }
     ],
     "tagline": "동화책 낭독 · 풀영상과 세로 쇼츠",
@@ -4007,9 +4007,9 @@
       "status": "공개",
       "subject": "가습기·다우니·장갑·핸드솝·앰플 최대 69%",
       "title": "12/10 골드박스 겨울 케어 5종",
+      "url": "https://youtube.com/shorts/_MUVx9K4Ttk",
       "video_id": "_MUVx9K4Ttk",
-      "views": 118,
-      "url": "https://youtube.com/shorts/_MUVx9K4Ttk"
+      "views": 118
      },
      {
       "avg_view_pct": 55,
@@ -4019,9 +4019,9 @@
       "status": "공개",
       "subject": "세탁세제·물티슈·치약·청소티슈·매직펑펑",
       "title": "생활 쟁여템 5종｜세탁세제·물티슈·치약·청소티슈·매직펑펑",
+      "url": "https://youtube.com/shorts/_3JSgoz39Qs",
       "video_id": "_3JSgoz39Qs",
-      "views": 126,
-      "url": "https://youtube.com/shorts/_3JSgoz39Qs"
+      "views": 126
      },
      {
       "avg_view_pct": 128,
@@ -4031,9 +4031,9 @@
       "status": "공개",
       "subject": "그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54%",
       "title": "12/12 자취 장보기 5종｜그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54% #shorts #로켓특가 #쿠팡특가",
-      "views": 53,
+      "url": "https://youtube.com/shorts/1UCko7i8-0g",
       "video_id": "1UCko7i8-0g",
-      "url": "https://youtube.com/shorts/1UCko7i8-0g"
+      "views": 53
      },
      {
       "avg_view_pct": 54.3,
@@ -4044,9 +4044,9 @@
       "status": "공개",
       "subject": "샴푸·로션·팩트·욕실클리너·핫팩 최대 57%",
       "title": "12/13 겨울 셀프케어 5종｜샴푸·로션·팩트·욕실클리너·핫팩 최대 57% #shorts #로켓특가 #쿠팡특가",
-      "views": 28,
+      "url": "https://youtube.com/shorts/CJRUDxmc_qg",
       "video_id": "CJRUDxmc_qg",
-      "url": "https://youtube.com/shorts/CJRUDxmc_qg"
+      "views": 28
      },
      {
       "avg_view_pct": 109.3,
@@ -4055,9 +4055,9 @@
       "note": "12/15 13:39 KST Studio 콘텐츠 목록 28회",
       "status": "공개",
       "title": "12/14 원룸 수납 5종｜슬림서랍장·리빙박스·틈새정리함·바스켓·압축팩 최대 53% #shorts #로켓특가 #쿠팡특가",
-      "views": 28,
+      "url": "https://youtube.com/shorts/_sGgmuNMfVc",
       "video_id": "_sGgmuNMfVc",
-      "url": "https://youtube.com/shorts/_sGgmuNMfVc"
+      "views": 28
      },
      {
       "date": "2026-12-15",
@@ -4168,9 +4168,9 @@
       "note": "12/15 13:39 KST Studio 콘텐츠 목록 61회",
       "status": "공개",
       "title": "프라이팬·냄비 살림 4종 총정리 | 5.6만원 세팅",
+      "url": "https://youtube.com/shorts/JEpJmbDNyZM",
       "video_id": "JEpJmbDNyZM",
-      "views": 61,
-      "url": "https://youtube.com/shorts/JEpJmbDNyZM"
+      "views": 61
      },
      {
       "avg_view_pct": 51,
@@ -4180,9 +4180,9 @@
       "published": "2026-12-11",
       "status": "공개",
       "title": "도마 위생 4종 총정리 | 4.6만원이면 끝",
+      "url": "https://youtube.com/shorts/ApxczEpXLi0",
       "video_id": "ApxczEpXLi0",
-      "views": 88,
-      "url": "https://youtube.com/shorts/ApxczEpXLi0"
+      "views": 88
      },
      {
       "avg_view_pct": 36.2,
@@ -4192,9 +4192,9 @@
       "retention": "45%",
       "status": "공개",
       "title": "냉장고 정리 수납 4종 | 2.8만원 정리 세팅",
+      "url": "https://youtube.com/shorts/aUsNCdc2NCc",
       "video_id": "aUsNCdc2NCc",
-      "views": 44,
-      "url": "https://youtube.com/shorts/aUsNCdc2NCc"
+      "views": 44
      },
      {
       "avg_view_pct": 38.1,
@@ -4203,9 +4203,9 @@
       "note": "12/15 13:39 KST Studio 콘텐츠 목록 169회",
       "status": "공개",
       "title": "주방 수납·행주걸이 4종 | 3.1만원 수납 꿀템",
+      "url": "https://youtube.com/shorts/lHNBuOj0pAc",
       "video_id": "lHNBuOj0pAc",
-      "views": 169,
-      "url": "https://youtube.com/shorts/lHNBuOj0pAc"
+      "views": 169
      },
      {
       "avg_view_pct": 41.2,
@@ -4214,55 +4214,55 @@
       "note": "12/15 13:39 KST Studio 콘텐츠 목록 72회",
       "status": "공개",
       "title": "에어프라이어 조리 보조템 4종 | 설거지 줄이는 법",
+      "url": "https://youtube.com/shorts/MCps85Q3rbE",
       "video_id": "MCps85Q3rbE",
-      "views": 72,
-      "url": "https://youtube.com/shorts/MCps85Q3rbE"
+      "views": 72
      },
      {
       "date": "2026-12-15",
       "note": "예약 공개 2026-12-15 · 12/15 13:39 KST Studio 콘텐츠 목록 0회",
       "status": "예약",
       "title": "식기건조대 4종 총정리 | 5.7만원이면 설거지 끝",
+      "url": "https://youtube.com/shorts/oSZuDOwLWYA",
       "video_id": "oSZuDOwLWYA",
-      "views": 0,
-      "url": "https://youtube.com/shorts/oSZuDOwLWYA"
+      "views": 0
      },
      {
       "date": "2026-12-16",
       "note": "예약 공개 2026-12-16 · 12/15 13:39 KST Studio 콘텐츠 목록 0회",
       "status": "예약",
       "title": "실리콘 조리도구 4종 총정리 | 6만원이면 주방 도구 끝",
+      "url": "https://youtube.com/shorts/mPREr6Jz4kw",
       "video_id": "mPREr6Jz4kw",
-      "views": 0,
-      "url": "https://youtube.com/shorts/mPREr6Jz4kw"
+      "views": 0
      },
      {
       "date": "2026-12-17",
       "note": "예약 공개 2026-12-17 · 12/15 13:39 KST Studio 콘텐츠 목록 1회",
       "status": "예약",
       "title": "칼·주방가위 4종 총정리 | 5.7만원이면 주방 도구 끝 #shorts #주방꿀템 #살림템",
-      "views": 1,
+      "url": "https://youtube.com/shorts/i1InxAtb9Ug",
       "video_id": "i1InxAtb9Ug",
-      "url": "https://youtube.com/shorts/i1InxAtb9Ug"
+      "views": 1
      },
      {
+      "date": "2026-12-18",
+      "note": "예약 공개 2026-12-18 · 12/15 13:39 KST Studio 콘텐츠 목록 0회",
       "status": "예약",
       "title": "가스·후드 기름때 청결 4종 | 3.2만원이면 끝 #shorts #주방꿀템 #살림템",
-      "views": 0,
-      "video_id": "K1B95wgS_-8",
       "url": "https://youtube.com/shorts/K1B95wgS_-8",
-      "date": "2026-12-18",
-      "note": "예약 공개 2026-12-18 · 12/15 13:39 KST Studio 콘텐츠 목록 0회"
+      "video_id": "K1B95wgS_-8",
+      "views": 0
      },
      {
       "date": "2026-12-19",
       "likes": 0,
+      "note": "예약 공개 2026-12-19 · 12/15 13:39 KST Studio 콘텐츠 목록 0회",
       "status": "예약",
       "title": "양념통 4종 비교 | 4.1만원이면 조리대 정리 끝 #shorts #주방꿀템 #살림템",
       "url": "https://youtube.com/shorts/inJHqWIEUo4",
       "video_id": "inJHqWIEUo4",
-      "views": 0,
-      "note": "예약 공개 2026-12-19 · 12/15 13:39 KST Studio 콘텐츠 목록 0회"
+      "views": 0
      }
     ],
     "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
