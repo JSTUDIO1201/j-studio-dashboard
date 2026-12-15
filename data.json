@@ -1176,7 +1176,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics (2026-12-16 02:05 KST 확인) · 기간 2026-11-16~12-15 UTC · Views 98 · Sales 1건(무료 $0) · 유료 판매 0 · Total $0 · Downloads 2 · 사이트 Products 81(게시 76+미게시 5)",
+  "note": "Gumroad Analytics (2026-12-16 03:02 KST 확인) · 기간 2026-11-15~12-15 UTC · Views 98 · Sales 1건(무료 $0) · 유료 판매 0(별도 표시 없음) · Total $0 · Downloads 2 · 사이트 Products 81(게시 75+미게시 6)",
   "paid_sales": 0,
   "products": [
    {
@@ -2475,7 +2475,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 29,
-  "note": "Pinterest Analytics (2026-12-16 02:07 KST 확인) · 지난 24시간(2026-12-14–12-15) 노출 29 · 핀 클릭 0 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 프로필 총 핀 수 화면 미표시(기존 91 유지)",
+  "note": "Pinterest Analytics (2026-12-16 03:03 KST 확인) · 지난 24시간(2026-12-14–12-15) 노출 29 · 핀 클릭 0 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 프로필 총 핀 수 화면 미표시(기존 91 유지)",
   "outbound_clicks_24h": 0,
   "pins": 91,
   "saves_24h": 0
