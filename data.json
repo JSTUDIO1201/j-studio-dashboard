@@ -1176,7 +1176,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics (2026-12-16 03:02 KST 확인) · 기간 2026-11-15~12-15 UTC · Views 98 · Sales 1건(무료 $0) · 유료 판매 0(별도 표시 없음) · Total $0 · Downloads 2 · 사이트 Products 81(게시 75+미게시 6)",
+  "note": "Gumroad Analytics (2026-12-16 05:0x KST 확인) · 기간 2026-11-15~12-15 UTC · Views 98 · Sales 1건(무료 $0) · 유료 판매 0 · Total $0 · Downloads 2 · 사이트 Products 100(2페이지·페이지당 50, 상태별 합계 미표시)",
   "paid_sales": 0,
   "products": [
    {
@@ -2116,7 +2116,7 @@
    }
   ],
   "products_count": 85,
-  "revenue_usd": 0.0,
+  "revenue_usd": 0,
   "views": 98
  },
  "instagram": {
@@ -2457,17 +2457,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports (2026-12-16 04:00 KST 확인) · kdpreports.amazon.com/mtd·dashboard · 기간 Current month · 'You have no sales to report.' 표시 · Units Processed·KENP Pages Read 화면 미표시(기존값 유지) · 예상 로열티 $0.00 USD",
-  "royalty_usd": 0.0,
+  "reports_note": "KDP Reports(2026-12-16 05:0x KST 확인 · kdpreports.amazon.com/dashboard) · This month 탭 · Orders 0 · KENP 0 Pages · Estimated royalties $0.00 · 차트 기간 표시 Last 30 days",
+  "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-16 04:12 KST",
+  "as_of": "2026-12-16 05:22 KST",
   "data_basis": "GitHub j-studio-dashboard data.json(12/15 11:10 KST) 기준 + 12/15 09:30 컬러링북 회차 Cozy Farm & Barnyard Friends 5종 검로드 게시·핀터레스트 5핀 결과(12/15 11:5x KST) · 12/15 12/15 13:36 KST YouTube Studio 5채널 실측으로 youtube 블록 갱신(구독자·28일 조회·시청 시간·48시간·영상별 조회수·예약 상태) · 12/15 14:0x KST 인스타 @today.pick.note_ 프로필·게시물 인사이트 실측으로 instagram 블록 갱신(게시물 11편·릴스 11편·조회수 합 451회) · 12/15 18:05 KST KDP Bookshelf·Amazon에서 Cozy Forest Vol.3 페이퍼백 Live(ASIN B0HW631RCK·$9.99·In Stock) 확인 → coloring·summary 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-16T04:11:16+09:00"
+  "updated_at": "2026-12-16T05:20:01+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2475,7 +2475,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 27,
-  "note": "Pinterest Analytics (2026-12-16 04:03 KST 확인) · 지난 24시간(2026-12-14–12-15, UTC 기준 일일 집계) 노출 27 · 핀 클릭 0 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 프로필 총 핀 수 화면 미표시(기존 91 유지)",
+  "note": "Pinterest Analytics (2026-12-16 05:0x KST 확인) · 지난 24시간(2026-12-14–12-15 UTC) 노출 27 · 핀 클릭 0 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 프로필 총 핀 수 화면 미표시(기존 91 유지) · 참고로 지난 30일은 노출 966·핀 클릭 17·저장 0",
   "outbound_clicks_24h": 0,
   "pins": 91,
   "saves_24h": 0
@@ -2696,6 +2696,11 @@
   ],
   "today": [
    {
+    "time": "05:20",
+    "title": "05시 점검 — 변화 없음",
+    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출27/클릭0 · YT Stories 28일19회·로켓1,078회·주방2,336회"
+   },
+   {
     "time": "04:11",
     "title": "04시 점검 — 변화 없음",
     "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출27/클릭0 · YT Stories 28일19회·로켓1,079회·주방2,337회"
@@ -2889,16 +2894,11 @@
     "detail": "KDP Units 0·KENP 0·로열티 $0.00('no sales to report') · Gumroad Views 93·매출 $0·무료 다운로드 2 · Pinterest 24시간 노출 29·저장 0·아웃바운드 0(클릭·핀 수 미확인) · YouTube 28일 조회 stories 19 / rocket 1.0천 / kitchen 2.0~2.1천(축약, 기존 정밀값 유지)",
     "time": "15:05",
     "title": "15시 점검 — KDP·Gumroad 신규 없음"
-   },
-   {
-    "detail": "KDP Units 0·KENP 0·로열티 $0.00(12/1~14) · Gumroad Views 93·매출 $0 · Pinterest 24시간 노출 30·클릭 1·저장 0 · YouTube 28일 조회 stories 19 / rocket 1,034 / kitchen 2,078",
-    "time": "14:11",
-    "title": "14시 점검 — KDP·Gumroad·Pinterest 신규 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-16 04:12 KST",
+  "as_of": "2026-12-16 05:22 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3437,9 +3437,9 @@
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0.0,
+  "gumroad_revenue_usd": 0,
   "gumroad_views": 98,
-  "kdp_royalty_usd": 0.0,
+  "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
@@ -3452,7 +3452,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-16 04:12 KST",
+  "as_of": "2026-12-16 05:22 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3688,7 +3688,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-16 03:09 KST Studio 실측 · 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 조회 19 · 28일 시청 0.3h · 28일 노출 61 · 누적 조회·예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
+     "note": "J STUDIO Stories(2026-12-16 05:0x KST Studio 실측 · 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 노출 61 · 28일 시청 0.3h · 누적 조회·예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3938,11 +3938,11 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-16 03:09 KST Studio 실측 · 내 채널 오늘의 로켓특가 확인) · 구독자 0 · 28일 조회 1,079 · 28일 시청 1.1h · 28일 노출 91 · 예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
+     "note": "오늘의 로켓특가(2026-12-16 05:1x KST Studio 실측 · 내 채널 오늘의 로켓특가 확인) · 구독자 0 · 28일 조회 1,078 · 28일 시청 1.1h · 28일 노출 91 · 예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
-     "views_28d": 1079,
+     "views_28d": 1078,
      "views_48h": 46,
      "views_total": 1079,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
@@ -4122,11 +4122,11 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-16 03:09 KST Studio 실측 · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2,337 · 28일 시청 3.3h · 28일 노출 356 · 예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
+     "note": "주방살림 픽(2026-12-16 05:1x KST Studio 실측 · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2,336 · 28일 시청 3.3h · 28일 노출 356 · 예상 수익 화면 미표시 · 수익 창출 자격요건 미충족",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
-     "views_28d": 2337,
+     "views_28d": 2336,
      "views_48h": 258,
      "views_total": 2337,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
