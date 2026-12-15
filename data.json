@@ -2329,11 +2329,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-15 13:05 KST",
-  "data_basis": "GitHub j-studio-dashboard data.json(12/15 11:10 KST) 기준 + 12/15 09:30 컬러링북 회차 Cozy Farm & Barnyard Friends 5종 검로드 게시·핀터레스트 5핀 결과(12/15 11:5x KST)",
+  "as_of": "2026-12-15 13:36 KST",
+  "data_basis": "GitHub j-studio-dashboard data.json(12/15 11:10 KST) 기준 + 12/15 09:30 컬러링북 회차 Cozy Farm & Barnyard Friends 5종 검로드 게시·핀터레스트 5핀 결과(12/15 11:5x KST) · 12/15 12/15 13:36 KST YouTube Studio 5채널 실측으로 youtube 블록 갱신(구독자·28일 조회·시청 시간·48시간·영상별 조회수·예약 상태)",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-15T13:06:16+09:00"
+  "updated_at": "2026-12-15T13:36:36+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -3318,7 +3318,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-15 13:05 KST",
+  "as_of": "2026-12-15 13:36 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3365,7 +3365,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "제이 : 로그(2026-12-12 00:11 KST, YouTube Data API v3 실측) · 콘텐츠 0편 · 총 구독자 1명 · 조회 0회(영상별 합 0회 = 채널 통계 0회) · 28일 0회 · 48시간 0회(12/9 스튜디오) · 썸네일 노출은 '데이터 불충분'이라 0으로 둠 · 수익 표시 없음",
+     "note": "제이 : 로그(2026-12-15 13:36 KST Studio·API 실측) · 콘텐츠 0편 · 구독자 1 · 28일 조회 0 · 시청 0.0h · 48시간 0회 · 노출은 '데이터 불충분'이라 0 유지 · 수익 표시 없음",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 1,
@@ -3418,19 +3418,20 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "작은방 무드연구소(2026-12-13 03:20 KST, YouTube Data API·Studio 실측) · 구독자 1 · 공개 3편 + 예약 2편(4편 12/15·5편 12/18 20:00) · 1편 dGD5iDCcX60 50회 · 2편 9rOTm8DluSg 11회 · 3편 zTebsWjr_rY 51회 · 영상별 합 112회 · 28일 93회 · 48시간 91회(3편 53·1편 32·2편 6) · 시청 2.0h · 1단계 표준만 사용 설정(맞춤 썸네일·15분 초과 불가)",
+     "note": "작은방 무드연구소(2026-12-15 13:36 KST Studio 실측) · 구독자 1(28일 +1) · 28일 조회 153 · 시청 2.4h · 48시간 31회(3편 20·2편 10·1편 1) · 영상별 조회(Studio 콘텐츠 목록): 3편 63·2편 12·1편 70, 예약 4편 1·5편 1 → 영상별 합 147회(28일 카드 153회와 6회 차이는 Shorts 피드·집계 차이) · 4편은 오늘 20:00 공개 예정, 5편 12/18 20:00 · 1단계 표준만 사용 설정",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 1,
-     "views_28d": 93,
-     "views_48h": 91,
-     "views_total": 112,
-     "watch_hours": 2
+     "views_28d": 153,
+     "views_48h": 31,
+     "views_total": 153,
+     "watch_hours": 2.4,
+     "views_partial": true
     },
     "name": "작은방 무드연구소",
     "residence": "대한민국",
     "tagline": "비 오는 한옥 처마 아래, 비트 없는 국악 플레이리스트",
-    "upload_cycle": "정기 · 매주 화·금 20:00 · 1~3편 공개(14:02 / 14:04 / 13:58) · 4편 예약(12/15 20:00 · 13:58) · 5편 예약(12/18 20:00 · 14:13)",
+    "upload_cycle": "정기 · 매주 화·금 20:00 · 1~3편 공개(14:02 / 14:04 / 13:58) · 4편 오늘(12/15) 20:00 공개 예정 · 5편 예약(12/18 20:00)",
     "url": "https://www.youtube.com/@작은방무드연구소",
     "videos": [
      {
@@ -3442,7 +3443,7 @@
        "status": "예약",
        "url": "https://youtu.be/ehwyEPxz-9c",
        "video_id": "ehwyEPxz-9c",
-       "views": 0
+       "views": 1
       },
       "status": "예약",
       "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 노을 진 돌담에 기대어 서면 그 시절 얼굴이 떠오르는 아련한 사극풍 국악 연주",
@@ -3458,7 +3459,7 @@
        "status": "예약",
        "url": "https://youtu.be/mYspVO1Y9OU",
        "video_id": "mYspVO1Y9OU",
-       "views": 0
+       "views": 1
       },
       "status": "예약",
       "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 달이 뜬 밤, 누각에 홀로 서면 전생의 얼굴이 떠오르는 아련한 사극풍 국악 연주",
@@ -3474,7 +3475,7 @@
        "status": "공개",
        "url": "https://youtu.be/zTebsWjr_rY",
        "video_id": "zTebsWjr_rY",
-       "views": 51
+       "views": 63
       },
       "status": "공개",
       "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 눈밭에 홀로 선 겨울 한복 소녀, 듣다 보면 전생이 떠오르는 애절한 사극풍 국악 연주",
@@ -3490,7 +3491,7 @@
        "status": "공개",
        "url": "https://youtu.be/9rOTm8DluSg",
        "video_id": "9rOTm8DluSg",
-       "views": 11
+       "views": 12
       },
       "status": "공개",
       "title": "봄날 한옥 마루에 앉아, 사랑에 빠진 날 듣는 국악 로맨스 연주 [Playlist] | 가야금·대금·피아노",
@@ -3506,7 +3507,7 @@
        "status": "공개",
        "url": "https://youtu.be/dGD5iDCcX60",
        "video_id": "dGD5iDCcX60",
-       "views": 50
+       "views": 70
       },
       "status": "공개",
       "title": "괜히 마음 아련해지는 밤, 비 오는 한옥 처마 아래 듣는 사극풍 국악 연주곡 모음 [Playlist] | 가야금·해금",
@@ -3553,14 +3554,15 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio J STUDIO Stories (2026-12-15 12:16 KST 확인) · '내 채널 J STUDIO Stories' 표시 확인 · 구독자 0 · 28일 조회 19 · 28일 노출 59 · 시청 0.3h · 누적 조회수 정확값은 이번 화면에서 미확인(기존값 19 유지) · 수익 창출 상태 문구 미확인",
+     "note": "J STUDIO Stories(2026-12-15 13:36 KST Studio 실측) · 구독자 0 · 28일 조회 19 · 시청 0.3h · 48시간 0회(인사이트 48시간 조회수 0·인기 콘텐츠 목록 비어 있음) · 인기 콘텐츠 28일: Goodnight, Sleepy Bunny 8회·Pip and the Cozy Forest Blanket 4회 · The First Snowflake 쇼츠 0회 · 예약 8편(12/16 Sleepy Bunny 쇼츠 → 2027-01-02) · 영상별 합 15회(누적 19회와 4회 차이는 Shorts 피드 집계) · 노출은 12/15 13:02 값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
      "views_28d": 19,
-     "views_48h": 14,
+     "views_48h": 0,
      "views_total": 19,
-     "watch_hours": 0.3
+     "watch_hours": 0.3,
+     "views_partial": true
     },
     "name": "J STUDIO Stories",
     "playlists": [
@@ -3621,38 +3623,17 @@
       "views": 0
      },
      {
-      "date": "2026-12-11",
-      "likes": 0,
-      "note": "12/13 20:06 KST 콘텐츠 목록(동영상) 8회 · 좋아요 0",
-      "status": "공개",
-      "title": "Goodnight, Sleepy Bunny 🌙 Toddler Bedtime Story (Ages 1–3) | Soft Read Aloud",
-      "views": 8,
-      "avg_view_pct": 22.9
-     },
-     {
-      "date": "2026-12-11",
-      "likes": 0,
-      "note": "12/13 20:06 KST 콘텐츠 목록(동영상) 4회 · 좋아요 0",
-      "status": "공개",
-      "title": "Pip and the Cozy Forest Blanket | Cozy Bedtime Story for Kids (Read Aloud)",
-      "views": 4,
-      "avg_view_pct": 26.9
-     },
-     {
       "published": "2026-12-16",
       "status": "예약",
       "title": "Sleepy Bunny Goodnight 🐰 | Goodnight, Sleepy Bunny #Shorts #BedtimeStory",
       "video_id": "RnGClKp-hzc",
-      "views": 0
-     },
-     {
-      "status": "공개",
-      "title": "Pippin's Snowy Morning Bakery | Cozy Bedtime Story for Kids (Read Aloud)",
-      "views": 1
+      "views": 0,
+      "date": "2026-12-16 09:30",
+      "url": "https://youtu.be/RnGClKp-hzc"
      }
     ],
     "tagline": "동화책 낭독 · 풀영상과 세로 쇼츠",
-    "upload_cycle": "주 1회 · 금 09:30 풀영상 / 토 09:30 쇼츠",
+    "upload_cycle": "주 1권 · 공개 2편 · 예약 8편(쇼츠 12/16부터 · 풀영상 12/18 → 2027-01-01)",
     "url": "https://www.youtube.com/@JStudioStories",
     "videos": [
      {
@@ -3665,13 +3646,13 @@
        "status": "공개",
        "url": "https://youtu.be/FSKbRjxYDH4",
        "video_id": "FSKbRjxYDH4",
-       "views": 2
+       "views": 4
       },
       "shorts": {
        "date": "2026-12-12 09:30",
        "likes": 0,
        "note": "The First Snowflake 세로 쇼츠 · 12/11 10:18 KST 공개(API 조회로 확인) · 풀영상 FSKbRjxYDH4 연결",
-       "status": "예약",
+       "status": "공개",
        "url": "https://youtu.be/UkuE3XAD6Ao",
        "video_id": "UkuE3XAD6Ao",
        "views": 0
@@ -3821,13 +3802,13 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio 오늘의 로켓특가 (2026-12-15 13:02 KST 확인) · '내 채널 오늘의 로켓특가' 표시 확인 · 구독자·28일 조회·시청시간·노출·수익 상태는 이번 화면에서 미확인(기존값 유지) · 누적 조회수는 1.0천 축약만 보여 정확값 미확인(기존값 유지) · 12/15 한파 대비 겨울 보온 5종 콘텐츠 목록 8회 / 분석 카드 9회(표기 차이)·평균 조회율 53%·좋아요 0 · 12/14 28회 · 12/13 28회 · 12/12 53회",
+     "note": "오늘의 로켓특가(2026-12-15 13:36 KST Studio 실측) · 구독자 0 · 28일 조회 1.1천(영상별 합 1,074) · 시청 1.1h · 48시간 46회(상위 3편 28·9·9 합) · 공개 10편(12/7~12/15 매일) · 예약 없음 · 12/15 한파 대비 8회·평균 조회율 53% · 12/14 원룸 수납 28·12/13 셀프케어 28·12/12 자취 장보기 53·12/11 쟁여템 126 · 노출은 12/14 값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
-     "views_28d": 1066,
-     "views_48h": 268,
-     "views_total": 1072,
+     "views_28d": 1074,
+     "views_48h": 46,
+     "views_total": 1074,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
      "watch_hours": 1.1
     },
@@ -3845,7 +3826,7 @@
       "title": "12/9 골드박스 실속 5종",
       "url": "https://youtube.com/shorts/53pLgW6x0MI",
       "video_id": "53pLgW6x0MI",
-      "views": 73
+      "views": 69
      },
      {
       "avg_view_pct": 67,
@@ -3857,7 +3838,7 @@
       "title": "가전특가 5종 한 번에! 로켓특가 총정리",
       "url": "https://youtube.com/shorts/OqYqo7TOjVc",
       "video_id": "OqYqo7TOjVc",
-      "views": 170
+      "views": 169
      },
      {
       "avg_view_pct": 22.3,
@@ -3881,7 +3862,7 @@
       "title": "12/7 주방특가 5종",
       "url": "https://youtube.com/shorts/WAC4kCMW6mg",
       "video_id": "WAC4kCMW6mg",
-      "views": 398
+      "views": 397
      },
      {
       "avg_view_pct": 83,
@@ -3893,7 +3874,8 @@
       "subject": "가습기·다우니·장갑·핸드솝·앰플 최대 69%",
       "title": "12/10 골드박스 겨울 케어 5종",
       "video_id": "_MUVx9K4Ttk",
-      "views": 120
+      "views": 118,
+      "url": "https://youtube.com/shorts/_MUVx9K4Ttk"
      },
      {
       "avg_view_pct": 55,
@@ -3904,7 +3886,8 @@
       "subject": "세탁세제·물티슈·치약·청소티슈·매직펑펑",
       "title": "생활 쟁여템 5종｜세탁세제·물티슈·치약·청소티슈·매직펑펑",
       "video_id": "_3JSgoz39Qs",
-      "views": 130
+      "views": 126,
+      "url": "https://youtube.com/shorts/_3JSgoz39Qs"
      },
      {
       "avg_view_pct": 128,
@@ -3914,7 +3897,9 @@
       "status": "공개",
       "subject": "그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54%",
       "title": "12/12 자취 장보기 5종｜그래놀라·제육용 목전지·훈제오리·묵은지·참기름 최대 54% #shorts #로켓특가 #쿠팡특가",
-      "views": 54
+      "views": 53,
+      "video_id": "1UCko7i8-0g",
+      "url": "https://youtube.com/shorts/1UCko7i8-0g"
      },
      {
       "avg_view_pct": 54.3,
@@ -3925,7 +3910,9 @@
       "status": "공개",
       "subject": "샴푸·로션·팩트·욕실클리너·핫팩 최대 57%",
       "title": "12/13 겨울 셀프케어 5종｜샴푸·로션·팩트·욕실클리너·핫팩 최대 57% #shorts #로켓특가 #쿠팡특가",
-      "views": 28
+      "views": 28,
+      "video_id": "CJRUDxmc_qg",
+      "url": "https://youtube.com/shorts/CJRUDxmc_qg"
      },
      {
       "avg_view_pct": 109.3,
@@ -3934,19 +3921,21 @@
       "note": "12/14 13:09 KST Shorts 목록 25회",
       "status": "공개",
       "title": "12/14 원룸 수납 5종｜슬림서랍장·리빙박스·틈새정리함·바스켓·압축팩 최대 53% #shorts #로켓특가 #쿠팡특가",
-      "views": 28
+      "views": 28,
+      "video_id": "_sGgmuNMfVc",
+      "url": "https://youtube.com/shorts/_sGgmuNMfVc"
      },
      {
-      "title": "12/15 한파 대비 겨울 보온 5종｜극세사 담요·털러그·전기요·단열커튼·털슬리퍼 최대 76% #shorts #로켓특가 #쿠팡특가",
       "date": "2026-12-15",
-      "status": "공개",
-      "views": 8,
       "likes": 0,
-      "note": "2026-12-15 13:02 KST Studio 콘텐츠 목록 8회(분석 카드 9회)·평균 조회율 53%·좋아요 0"
+      "note": "2026-12-15 13:02 KST Studio 콘텐츠 목록 8회(분석 카드 9회)·평균 조회율 53%·좋아요 0",
+      "status": "공개",
+      "title": "12/15 한파 대비 겨울 보온 5종｜극세사 담요·털러그·전기요·단열커튼·털슬리퍼 최대 76% #shorts #로켓특가 #쿠팡특가",
+      "views": 8
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
-    "upload_cycle": "매일 07:20 · 당일 로켓특가 5종 쇼츠",
+    "upload_cycle": "매일 · 특가 5종 쇼츠 · 공개 10편(12/7~12/15 연속) · 예약 없음",
     "url": "https://www.youtube.com/@오늘의로켓특가"
    },
    {
@@ -3987,13 +3976,13 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio 주방살림 픽 (2026-12-15 13:03 KST 확인) · '내 채널 주방살림 픽' 표시 확인 · 구독자 0 · 28일 조회 2.3천 축약(정확값 미확인, 기존 2,264 유지) · 시청 3.3h · 누적·노출·수익 상태 미확인(기존값 유지) · 12/14 에어프라이어 72회·평균 조회율 41.2%·좋아요 0 · 대시보드 게시 영상: 주방 수납·행주걸이 169·도마 87·프라이팬 61·냉장고 44회",
+     "note": "주방살림 픽(2026-12-15 13:36 KST Studio 실측) · 구독자 0 · 28일 조회 2.3천(영상별 합 2,335) · 시청 3.3h · 48시간 258회(상위 3편 169·72·17) · 공개 8편(12/7~12/14) + 예약 5편(식기건조대 12/15·실리콘 12/16·칼·주방가위 12/17·가스·후드 12/18·양념통 12/19) · 12/14 에어프라이어 72·평균 조회율 41.2% · 밀폐용기 1,189·설거지 550·행주걸이 169·냉장고 44(직전 165는 48시간 값이 누적 자리에 들어간 오기) · 노출은 12/14 값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
-     "views_28d": 2264,
-     "views_48h": 1183,
-     "views_total": 2264,
+     "views_28d": 2335,
+     "views_48h": 258,
+     "views_total": 2335,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
      "watch_hours": 3.3
     },
@@ -4011,7 +4000,7 @@
       "title": "자취·주부 밀폐용기 추천 5종",
       "url": "https://youtube.com/shorts/WvKZWFHnxOo",
       "video_id": "WvKZWFHnxOo",
-      "views": 1193
+      "views": 1189
      },
      {
       "avg_view_pct": 4.6,
@@ -4033,9 +4022,9 @@
       "status": "공개",
       "subject": "설거지·싱크대 살림 꿀템 5종",
       "title": "설거지·싱크대 살림 꿀템 5종 총정리 | 3.6만원 세팅",
-      "url": "",
+      "url": "https://youtube.com/shorts/IwZ1hA-2_CU",
       "video_id": "IwZ1hA-2_CU",
-      "views": 551
+      "views": 550
      },
      {
       "avg_view_pct": 67.9,
@@ -4046,7 +4035,8 @@
       "status": "공개",
       "title": "프라이팬·냄비 살림 4종 총정리 | 5.6만원 세팅",
       "video_id": "JEpJmbDNyZM",
-      "views": 87
+      "views": 61,
+      "url": "https://youtube.com/shorts/JEpJmbDNyZM"
      },
      {
       "avg_view_pct": 51,
@@ -4057,7 +4047,8 @@
       "status": "공개",
       "title": "도마 위생 4종 총정리 | 4.6만원이면 끝",
       "video_id": "ApxczEpXLi0",
-      "views": 88
+      "views": 87,
+      "url": "https://youtube.com/shorts/ApxczEpXLi0"
      },
      {
       "avg_view_pct": 36.2,
@@ -4068,7 +4059,8 @@
       "status": "공개",
       "title": "냉장고 정리 수납 4종 | 2.8만원 정리 세팅",
       "video_id": "aUsNCdc2NCc",
-      "views": 165
+      "views": 44,
+      "url": "https://youtube.com/shorts/aUsNCdc2NCc"
      },
      {
       "avg_view_pct": 38.1,
@@ -4078,9 +4070,11 @@
       "status": "공개",
       "title": "주방 수납·행주걸이 4종 | 3.1만원 수납 꿀템",
       "video_id": "lHNBuOj0pAc",
-      "views": 170
+      "views": 169,
+      "url": "https://youtube.com/shorts/lHNBuOj0pAc"
      },
      {
+      "avg_view_pct": 41.2,
       "date": "2026-12-14",
       "likes": 1,
       "note": "12/9 22:10 KST 콘텐츠 목록 · 예약 공개 2026-12-14 · 조회수 0",
@@ -4088,45 +4082,62 @@
       "title": "에어프라이어 조리 보조템 4종 | 설거지 줄이는 법",
       "video_id": "MCps85Q3rbE",
       "views": 72,
-      "avg_view_pct": 41.2
+      "url": "https://youtube.com/shorts/MCps85Q3rbE"
      },
      {
       "date": "2026-12-15",
       "note": "12/10 19:0x KST 콘텐츠 목록 · 예약 공개 2026-12-15 · 조회수 0",
-      "status": "예약됨",
+      "status": "예약",
       "title": "식기건조대 4종 총정리 | 5.7만원이면 설거지 끝",
       "video_id": "oSZuDOwLWYA",
-      "views": 0
+      "views": 0,
+      "url": "https://youtube.com/shorts/oSZuDOwLWYA"
      },
      {
       "date": "2026-12-16",
       "note": "12/11 19:10 KST 콘텐츠 목록 · 예약 공개 2026-12-16 · 조회수 0",
-      "status": "예약됨",
+      "status": "예약",
       "title": "실리콘 조리도구 4종 총정리 | 6만원이면 주방 도구 끝",
       "video_id": "mPREr6Jz4kw",
-      "views": 0
+      "views": 0,
+      "url": "https://youtube.com/shorts/mPREr6Jz4kw"
      },
      {
       "date": "2026-12-17",
       "note": "12/13 15:0x KST 콘텐츠 목록(예약) · 조회 1",
       "status": "예약",
       "title": "칼·주방가위 4종 총정리 | 5.7만원이면 주방 도구 끝 #shorts #주방꿀템 #살림템",
-      "views": 1
+      "views": 1,
+      "video_id": "i1InxAtb9Ug",
+      "url": "https://youtube.com/shorts/i1InxAtb9Ug"
      },
      {
       "status": "예약",
       "title": "가스·후드 기름때 청결 4종 | 3.2만원이면 끝 #shorts #주방꿀템 #살림템",
-      "views": 0
+      "views": 0,
+      "video_id": "K1B95wgS_-8",
+      "url": "https://youtube.com/shorts/K1B95wgS_-8",
+      "date": "2026-12-18"
+     },
+     {
+      "date": "2026-12-19",
+      "likes": 0,
+      "status": "예약",
+      "title": "양념통 4종 비교 | 4.1만원이면 조리대 정리 끝 #shorts #주방꿀템 #살림템",
+      "url": "https://youtube.com/shorts/inJHqWIEUo4",
+      "video_id": "inJHqWIEUo4",
+      "views": 0,
+      "note": "12/15 13:36 Studio 콘텐츠 목록 신규 확인 · 예약 공개 2026-12-19"
      }
     ],
     "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
-    "upload_cycle": "매일 18:30 · 주방 꿀템 4~5종 쇼츠",
+    "upload_cycle": "매일 · 살림 아이템 4종 쇼츠 · 공개 8편(12/7~12/14) · 예약 5편(12/15~12/19 매일)",
     "url": "https://www.youtube.com/@주방살림픽"
    }
   ],
-  "note": "12/13 03:20 KST 회차: 작은방 무드연구소 5편 '아련한 사극풍·노을 진 돌담'(ehwyEPxz-9c)을 479.3MB 원본으로 API 예약 업로드(2026-12-18 20:00 KST·AI 사용 예)하고 1~3편 조회수를 실측값으로 갱신. 12/13 01:30 KST 회차: 작은방 무드연구소 4편 '아련한 사극풍·달이 뜬 밤'(mYspVO1Y9OU)을 453.3MB 원본으로 API 예약 업로드(2026-12-15 20:00 KST·AI 사용 예)하고 1~3편 조회수를 실측값으로 갱신. 2026-12-12 10:18~10:19 KST 스튜디오 채널 전환 재확인(3채널 모두 '내 채널' 확인). Stories 는 전체 기간·28일 조회·시청 시간을 화면에서 확정하지 못했고 수익 창출 페이지가 빈 화면이라 상태 미확인 → 기존값 유지. 로켓특가는 전체 기간 968·28일 968 으로 나왔으나 기존 누적 973 보다 작아(누적은 줄지 않음) 오독으로 보고 기존값 유지. 주방살림 픽은 전체 1.9천·28일 1.9천 축약 표기라 정밀값 미확정, 시청 2.8h → 기존값 유지. 예상 수익·노출·클릭률은 세 채널 모두 개요에 미표시. | ⚠️ 2026-12-15 10:04~10:06 KST 회차: studio.youtube.com 이 빈 화면으로 3회 로드 실패 → 채널 숫자 미갱신(직전 09:00 KST 값 유지)",
+  "note": "12/13 03:20 KST 회차: 작은방 무드연구소 5편 '아련한 사극풍·노을 진 돌담'(ehwyEPxz-9c)을 479.3MB 원본으로 API 예약 업로드(2026-12-18 20:00 KST·AI 사용 예)하고 1~3편 조회수를 실측값으로 갱신. 12/13 01:30 KST 회차: 작은방 무드연구소 4편 '아련한 사극풍·달이 뜬 밤'(mYspVO1Y9OU)을 453.3MB 원본으로 API 예약 업로드(2026-12-15 20:00 KST·AI 사용 예)하고 1~3편 조회수를 실측값으로 갱신. 2026-12-12 10:18~10:19 KST 스튜디오 채널 전환 재확인(3채널 모두 '내 채널' 확인). Stories 는 전체 기간·28일 조회·시청 시간을 화면에서 확정하지 못했고 수익 창출 페이지가 빈 화면이라 상태 미확인 → 기존값 유지. 로켓특가는 전체 기간 968·28일 968 으로 나왔으나 기존 누적 973 보다 작아(누적은 줄지 않음) 오독으로 보고 기존값 유지. 주방살림 픽은 전체 1.9천·28일 1.9천 축약 표기라 정밀값 미확정, 시청 2.8h → 기존값 유지. 예상 수익·노출·클릭률은 세 채널 모두 개요에 미표시. | ⚠️ 2026-12-15 10:04~10:06 KST 회차: studio.youtube.com 이 빈 화면으로 3회 로드 실패 → 채널 숫자 미갱신(직전 09:00 KST 값 유지) | ✅ 12/15 13:36 KST 회차: studio.youtube.com 복구 확인 후 5채널 대시보드·콘텐츠 목록을 실측해 구독자·28일 조회수·시청 시간·48시간 조회·영상별 조회수/예약 상태를 갱신. mood 28일 153회·시청 2.4h, stories 28일 19회·48시간 0회, rocket 28일 1.1천·영상별 합 1,074·48시간 46회, kitchen 28일 2.3천·영상별 합 2,335·48시간 258회. kitchen 예약 5편 날짜 확정(12/15~12/19)과 양념통 편 신규 추가, stories 예약 쇼츠 12/16 날짜 확정.",
+  "read_note": "12/15 13:36 YouTube Studio 정상 — studio.youtube.com 루트가 열리고 5채널 모두 계정 전환으로 '내 채널' 진입 확인. 채널 대시보드(구독자·지난 28일 조회수·시청 시간·48시간 인기 콘텐츠)와 콘텐츠 목록(동영상·Shorts: 조회수·공개/예약 상태·예약 날짜·video_id)을 읽고 YouTube Data API v3 영상별 실측과 대조해 갱신했다. 10:04·11:03 KST 빈 화면 실패는 해소됐다.",
   "residence_note": "수익 창출 거주 국가를 네 채널 모두 대한민국으로 설정함 (2026-12-08 12:01 KST · 제이 : 로그 12/9 확인)",
-  "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측",
-  "read_note": "2026-12-15 11:03~11:08 KST YouTube Studio 읽기 실패 — studio.youtube.com 루트가 계속 빈 화면(새로고침·YouTube 경유 재진입 모두 동일). 공개 채널 페이지에서 영상 수·일부 조회수만 확인되어 Studio 지표는 09:00 값 유지."
+  "source": "YouTube Studio (kejinny2937@gmail.com) · 채널 대시보드·콘텐츠·기능 사용 자격 요건 실측"
  }
 }
