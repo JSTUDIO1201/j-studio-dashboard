@@ -1242,7 +1242,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics (2026-12-16 12:03 KST 확인) · 기간 2026-11-15~12-15 UTC · Views 98 · Sales 1건(무료 $0) · 유료 판매 0 · Total $0 · Downloads 2 · 상품 목록 화면 Published 80 · Unpublished 6 (목록 2페이지 합산 86, 페이지 전체 합계 미표시 · 배열 기준 90 유지)",
+  "note": "Gumroad Analytics (2026-12-16 13:00 KST 확인) · Views 101 · Sales 1건(무료 $0, FREE Cozy Rooms Sample Pack) · 유료 판매 0 · Total $0 · Downloads 화면 미표시(기존값 유지) · 상품 목록 2페이지 합산 72행(페이지 전체 합계 미표시 · 배열 기준 90 유지)",
   "paid_sales": 0,
   "products": [
    {
@@ -2238,7 +2238,7 @@
   ],
   "products_count": 90,
   "revenue_usd": 0,
-  "views": 98
+  "views": 101
  },
  "instagram": {
   "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
@@ -2595,11 +2595,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-16 12:03 KST",
+  "as_of": "2026-12-16 13:05 KST",
   "data_basis": "GitHub j-studio-dashboard data.json(12/16 11:11 KST) 기준 + 12/16 09:30 컬러링북 회차 Cozy Train Station & Winter Express 5종 검로드 게시·핀터레스트 5핀 결과",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-16T12:13:43+09:00"
+  "updated_at": "2026-12-16T13:11:27+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2607,7 +2607,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 21,
-  "note": "Pinterest Analytics (2026-12-16 12:04 KST 확인) · 지난 24시간 노출 21 · 참여 0 · 저장 0 · 아웃바운드 클릭 0 · 핀 클릭 0 · 프로필 화면에 전체 핀 수 미표시(기존 96 유지)",
+  "note": "Pinterest Analytics (2026-12-16 13:03 KST 확인) · 지난 24시간 노출 21 · 참여 0 · 저장 0 · 핀 클릭 0 · 아웃바운드 클릭 0 · 프로필에 전체 핀 수 미표시(기존 96 유지)",
   "outbound_clicks_24h": 0,
   "pins": 96,
   "saves_24h": 0
@@ -2828,6 +2828,11 @@
   ],
   "today": [
    {
+    "time": "13:11",
+    "title": "13시 점검 — 네 사이트 정상, 숫자 변화 없음",
+    "detail": "KDP 0 units·$0.00 (Dec 1~16) / Gumroad Views 101·유료 0·무료 2 유지 / Pinterest 24시간 노출 21·나머지 0 / YT Stories 28일 10 · 로켓 1.1천·1.1h · 주방 2,336·3.3h"
+   },
+   {
     "time": "12:13",
     "title": "12시 점검 — 네 사이트 정상, 숫자 변화 없음",
     "detail": "KDP 0 units·$0.00 (Dec 1~16) / Gumroad Views 98·무료 2·유료 0·Published 80·Unpublished 6 / Pinterest 24시간 노출 21·나머지 0·핀 수 화면 미표시 / YT Stories 28일 10·시청 0.3h·노출 61 · 로켓 1.0천·1.1h·노출 91 · 주방 2.3천·3.3h"
@@ -3021,16 +3026,11 @@
     "detail": "KDP 0 units·KENP 0·$0.00(This month) / Gumroad 93 views·Sales 1·$0·게시 69+6 / Pinterest 24h 노출 23(직전 25)·클릭 0·저장 0 / YT 28일 스토리 19·0.3h, 로켓 1.1천·1.1h, 주방 2.3천·3.3h",
     "time": "22:13",
     "title": "22시 점검 — 네 사이트 숫자 그대로, 유의미한 변화 없음"
-   },
-   {
-    "detail": "KDP 0 units·KENP 0·$0.00(Dec 1–14) / Gumroad 93 views·Sales 1·$0·상품 76(70+6) / Pinterest 24h 노출 25·클릭 0·저장 0 / YT Stories 누적 19·0.3h, 로켓 1,072·1.1h·노출 89, 주방 2,264·3.3h·노출 348",
-    "time": "21:11",
-    "title": "21시 점검 — 네 사이트 숫자 그대로, 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-16 12:03 KST",
+  "as_of": "2026-12-16 13:05 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3570,7 +3570,7 @@
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
   "gumroad_revenue_usd": 0,
-  "gumroad_views": 98,
+  "gumroad_views": 101,
   "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
@@ -3584,7 +3584,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-16 12:03 KST",
+  "as_of": "2026-12-16 13:05 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3820,7 +3820,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-16 12:07 KST Studio 실측 · 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 조회 10 · 28일 시청 0.3h · 28일 노출 61 · 누적 조회·예상 수익 미확인(기존값 유지)",
+     "note": "J STUDIO Stories(2026-12-16 13:07 KST Studio 실측 · 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 조회 10 · 28일 시청·노출·누적·예상 수익 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4070,7 +4070,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-16 12:09 KST Studio 실측) · 구독자 0 · 28일 조회 1.0천(화면 축약)·정확 수 미확인으로 기존 1,078 유지 · 28일 시청 1.1h · 28일 노출 91 · 누적·예상 수익 미확인(기존값 유지)",
+     "note": "오늘의 로켓특가(2026-12-16 13:07 KST Studio 실측) · 구독자 0 · 28일 조회 1.1천(화면 축약)·정확 수 미확인으로 기존 1,078 유지 · 28일 시청 1.1h · 노출 미표시(기존값 유지) · 수익 창출 자격요건: 유효 Shorts 조회 112회(90일)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4260,7 +4260,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-16 12:13 KST Studio 실측 · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2.3천(화면 축약)·정확 수 미확인으로 기존 2,336 유지 · 28일 시청 3.3h · 28일 노출 미표시(기존값 유지) · 누적·예상 수익 미확인(기존값 유지)",
+     "note": "주방살림 픽(2026-12-16 13:07 KST Studio 실측 · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2.3천(상세 2,336) · 28일 시청 3.3h · 노출 미표시(기존값 유지) · 수익 창출 자격요건: 유효 Shorts 조회 375회(90일)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
