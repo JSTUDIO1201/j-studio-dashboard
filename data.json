@@ -2828,6 +2828,11 @@
   ],
   "today": [
    {
+    "time": "21:18",
+    "title": "20시 점검 — 네 사이트 숫자 확인, 변동 없음",
+    "detail": "KDP 0 units·$0.00 / Gumroad Views 104·유료 0 / Pinterest 24시간 노출 2 / YouTube 28일 조회 Stories 10·로켓 1,088·주방 2.5천 — 직전 회차와 동일"
+   },
+   {
     "time": "20:10",
     "title": "20시 점검 — 네 사이트 숫자 갱신",
     "detail": "KDP 0 units·KENP 0·$0(Dec 1–16) / Gumroad views 104·유료 0·무료 1 / Pinterest 24h 노출 2·클릭 0 / Stories 28일 10회·0.3h·노출 64 / 로켓 28일 1.1천·1.1h / 주방 미확인(기존값 유지)"
@@ -3021,11 +3026,6 @@
     "detail": "KDP 확인 · Gumroad 조회 93/무료 2 · Pinterest 노출 15 · YouTube Stories 28일 조회 19, 로켓특가 1,066, 주방살림 2,264",
     "time": "07:13",
     "title": "07시 점검 — 4곳 대시보드 확인"
-   },
-   {
-    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 93·유료 0·무료 2 / Pinterest 24h 노출 15·클릭 0·저장 0 / YT 28일 조회 stories 19·rocket 1.1천·kitchen 2.2천",
-    "time": "06:12",
-    "title": "06시 점검 — KDP·Gumroad·Pinterest·YouTube 3채널 확인, 큰 변화 없음"
    }
   ]
  },
