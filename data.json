@@ -1242,7 +1242,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad Analytics (2026-12-16 13:00 KST 확인) · Views 101 · Sales 1건(무료 $0, FREE Cozy Rooms Sample Pack) · 유료 판매 0 · Total $0 · Downloads 화면 미표시(기존값 유지) · 상품 목록 2페이지 합산 72행(페이지 전체 합계 미표시 · 배열 기준 90 유지)",
+  "note": "Gumroad Analytics (2026-12-16 14:01 KST 확인 · 기간 11/15~12/15 UTC) · Views 101 · Sales 1건(무료 $0, FREE Cozy Rooms Sample Pack) · 유료 판매 0 · Total $0 · Downloads 2 · 상품 목록 2페이지 합산 86행(게시 80·판매중지 6) · 배열 기준 90 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -2237,7 +2237,7 @@
    }
   ],
   "products_count": 90,
-  "revenue_usd": 0,
+  "revenue_usd": 0.0,
   "views": 101
  },
  "instagram": {
@@ -2589,17 +2589,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(2026-12-16 12:02 KST 확인) · 기간 Dec 1 - 16, 2026 · eBook 0·Print 0 units · KENP 0 pages · Estimated royalties $0.00 · 보고서 기준 시각 화면 미표시 · Bookshelf eBook Live 6권·Paperback Live 6권",
-  "royalty_usd": 0,
+  "reports_note": "KDP Reports(2026-12-16 14:00 KST 확인) · 기간 Dec 1 - 16, 2026 · eBook 0·Print 0 units · KENP 0 pages · Estimated royalties $0.00 · Bookshelf eBook Live 6권·Paperback Live 6권",
+  "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-16 13:05 KST",
+  "as_of": "2026-12-16 14:05 KST",
   "data_basis": "GitHub j-studio-dashboard data.json(12/16 11:11 KST) 기준 + 12/16 09:30 컬러링북 회차 Cozy Train Station & Winter Express 5종 검로드 게시·핀터레스트 5핀 결과",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-16T13:11:27+09:00"
+  "updated_at": "2026-12-16T14:09:48+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2607,7 +2607,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 21,
-  "note": "Pinterest Analytics (2026-12-16 13:03 KST 확인) · 지난 24시간 노출 21 · 참여 0 · 저장 0 · 핀 클릭 0 · 아웃바운드 클릭 0 · 프로필에 전체 핀 수 미표시(기존 96 유지)",
+  "note": "Pinterest Analytics (2026-12-16 14:02 KST 확인) · 지난 24시간(12/15~12/16) 노출 21 · 참여 0 · 저장 0 · 핀 클릭 0 · 아웃바운드 클릭 0 · 프로필에 전체 핀 수 미표시(기존 96 유지)",
   "outbound_clicks_24h": 0,
   "pins": 96,
   "saves_24h": 0
@@ -2828,6 +2828,11 @@
   ],
   "today": [
    {
+    "time": "14:09",
+    "title": "14시 점검 — 네 사이트 정상, 숫자 변화 없음",
+    "detail": "KDP 0 units·$0.00 (Dec 1~16) / Gumroad Views 101·유료 0·무료 2 유지 / Pinterest 24시간 노출 21·나머지 0 / YT Stories 28일 10 · 로켓 1,078·1.1h·노출 91 · 주방 2,336·3.3h·노출 356"
+   },
+   {
     "time": "13:11",
     "title": "13시 점검 — 네 사이트 정상, 숫자 변화 없음",
     "detail": "KDP 0 units·$0.00 (Dec 1~16) / Gumroad Views 101·유료 0·무료 2 유지 / Pinterest 24시간 노출 21·나머지 0 / YT Stories 28일 10 · 로켓 1.1천·1.1h · 주방 2,336·3.3h"
@@ -2838,54 +2843,54 @@
     "detail": "KDP 0 units·$0.00 (Dec 1~16) / Gumroad Views 98·무료 2·유료 0·Published 80·Unpublished 6 / Pinterest 24시간 노출 21·나머지 0·핀 수 화면 미표시 / YT Stories 28일 10·시청 0.3h·노출 61 · 로켓 1.0천·1.1h·노출 91 · 주방 2.3천·3.3h"
    },
    {
+    "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드(Vol.1~3·번들·샘플) · 정산표 164~171행 추가 · KDP 대기열 2027-04월 이후",
     "time": "09:30",
-    "title": "컬러링북 새 시리즈 Cozy Train Station & Winter Express 1~3권 제작·출간 (8~13세)",
-    "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드(Vol.1~3·번들·샘플) · 정산표 164~171행 추가 · KDP 대기열 2027-04월 이후"
+    "title": "컬러링북 새 시리즈 Cozy Train Station & Winter Express 1~3권 제작·출간 (8~13세)"
    },
    {
+    "detail": "KDP 0 units·$0 / Gumroad Views 98·무료 2·유료 0 / Pinterest 24시간 지표 화면 —(기존값 유지) / YT Stories 28일 10·로켓 1.0천·주방 2.3천(축약)",
     "time": "11:05",
-    "title": "11시 점검 — 네 사이트 정상, 숫자 변화 없음",
-    "detail": "KDP 0 units·$0 / Gumroad Views 98·무료 2·유료 0 / Pinterest 24시간 지표 화면 —(기존값 유지) / YT Stories 28일 10·로켓 1.0천·주방 2.3천(축약)"
+    "title": "11시 점검 — 네 사이트 정상, 숫자 변화 없음"
    },
    {
+    "detail": "KDP 0 units·$0 / Gumroad Views 98·무료 2·유료 0 / Pinterest 24시간 지표 화면 미표시(기존값 유지) / YT Stories 28일 10·로켓 1.1천(축약)·주방 2.3천(축약)",
     "time": "10:11",
-    "title": "10시 점검 — 네 사이트 정상, 숫자 변화 없음",
-    "detail": "KDP 0 units·$0 / Gumroad Views 98·무료 2·유료 0 / Pinterest 24시간 지표 화면 미표시(기존값 유지) / YT Stories 28일 10·로켓 1.1천(축약)·주방 2.3천(축약)"
+    "title": "10시 점검 — 네 사이트 정상, 숫자 변화 없음"
    },
    {
+    "detail": "KDP 0 units·$0 / Gumroad Views 98·무료 2·유료 0 / Pinterest 총 핀 91·24h 지표 화면 — / YT Stories 28일 10·로켓 1.1천·주방 2.3천(축약)",
     "time": "08:11",
-    "title": "08시 점검 — 네 사이트 정상, 숫자 변화 없음",
-    "detail": "KDP 0 units·$0 / Gumroad Views 98·무료 2·유료 0 / Pinterest 총 핀 91·24h 지표 화면 — / YT Stories 28일 10·로켓 1.1천·주방 2.3천(축약)"
+    "title": "08시 점검 — 네 사이트 정상, 숫자 변화 없음"
    },
    {
+    "detail": "KDP 0 units·$0 / Gumroad Views 98·무료 2·유료 0 / Pinterest 24시간 노출 26·클릭 0 / YouTube Stories 28일 10·Rocket 1.0천·Kitchen 2,336",
     "time": "07:08",
-    "title": "07시 점검 — 네 사이트 모두 정상 확인",
-    "detail": "KDP 0 units·$0 / Gumroad Views 98·무료 2·유료 0 / Pinterest 24시간 노출 26·클릭 0 / YouTube Stories 28일 10·Rocket 1.0천·Kitchen 2,336"
+    "title": "07시 점검 — 네 사이트 모두 정상 확인"
    },
    {
+    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출27/클릭0 · YT Stories 28일10회·로켓1,078회·주방 2.3천(축약)",
     "time": "06:15",
-    "title": "06시 점검 — 숫자 변화 없음",
-    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출27/클릭0 · YT Stories 28일10회·로켓1,078회·주방 2.3천(축약)"
+    "title": "06시 점검 — 숫자 변화 없음"
    },
    {
+    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출27/클릭0 · YT Stories 28일19회·로켓1,078회·주방2,336회",
     "time": "05:20",
-    "title": "05시 점검 — 변화 없음",
-    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출27/클릭0 · YT Stories 28일19회·로켓1,078회·주방2,336회"
+    "title": "05시 점검 — 변화 없음"
    },
    {
+    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출27/클릭0 · YT Stories 28일19회·로켓1,079회·주방2,337회",
     "time": "04:11",
-    "title": "04시 점검 — 변화 없음",
-    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출27/클릭0 · YT Stories 28일19회·로켓1,079회·주방2,337회"
+    "title": "04시 점검 — 변화 없음"
    },
    {
+    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출29/클릭0 · YT Stories 28일19회·로켓1,079회·주방2,337회",
     "time": "03:13",
-    "title": "03시 점검 — 변화 없음",
-    "detail": "KDP 0/0/$0 · Gumroad 98뷰/유료0/무료2 · Pinterest 24h 노출29/클릭0 · YT Stories 28일19회·로켓1,079회·주방2,337회"
+    "title": "03시 점검 — 변화 없음"
    },
    {
+    "detail": "KDP units 0·KENP 0·로열티 $0.00 / Gumroad Views 98·유료 0·무료 2·Downloads 2 / Pinterest 24h 노출 29·클릭 0 / Stories 28일 19회·0.3h·노출 61 / 로켓특가 1,079회·1.1h·노출 91 / 주방살림 2,337회·3.3h·노출 356",
     "time": "02:18",
-    "title": "02시 점검 — 숫자 변화 없음 (KDP 0·Gumroad 유료 0·Pinterest 24h 노출 29)",
-    "detail": "KDP units 0·KENP 0·로열티 $0.00 / Gumroad Views 98·유료 0·무료 2·Downloads 2 / Pinterest 24h 노출 29·클릭 0 / Stories 28일 19회·0.3h·노출 61 / 로켓특가 1,079회·1.1h·노출 91 / 주방살림 2,337회·3.3h·노출 356"
+    "title": "02시 점검 — 숫자 변화 없음 (KDP 0·Gumroad 유료 0·Pinterest 24h 노출 29)"
    },
    {
     "detail": "KDP units 0 · KENP 0 · $0.00 (Dec 1–16) / Gumroad views 98 · 유료 0 · 무료 2 · 상품 81 / Pinterest 24h 노출 29 · 클릭 0 · 저장 0 / YouTube 구독 0/0/0 · 28일 조회 Stories 19 · 로켓특가·주방살림은 축약 표시(기존값 유지) · 주방살림 식기건조대 187회",
@@ -3021,16 +3026,11 @@
     "detail": "KDP units 0·KENP 0·로열티 $0 / Gumroad views 93·sales 1·매출 $0 / Pinterest 24시간 노출 19·클릭 0·저장 0 / YT 28일 stories 19·rocket 1,072·kitchen 2,264, 시청 0.3·1.1·3.3h",
     "time": "00:55",
     "title": "00시 점검 — 네 사이트 실측, 유료 판매·조회 변동 없음"
-   },
-   {
-    "detail": "KDP 0 units·KENP 0·$0.00(This month) / Gumroad 93 views·Sales 1·$0·게시 69+6 / Pinterest 24h 노출 23(직전 25)·클릭 0·저장 0 / YT 28일 스토리 19·0.3h, 로켓 1.1천·1.1h, 주방 2.3천·3.3h",
-    "time": "22:13",
-    "title": "22시 점검 — 네 사이트 숫자 그대로, 유의미한 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-16 13:05 KST",
+  "as_of": "2026-12-16 14:05 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3569,9 +3569,9 @@
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0,
+  "gumroad_revenue_usd": 0.0,
   "gumroad_views": 101,
-  "kdp_royalty_usd": 0,
+  "kdp_royalty_usd": 0.0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
@@ -3584,7 +3584,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-16 13:05 KST",
+  "as_of": "2026-12-16 14:05 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -3820,7 +3820,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-16 13:07 KST Studio 실측 · 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 조회 10 · 28일 시청·노출·누적·예상 수익 미확인(기존값 유지)",
+     "note": "J STUDIO Stories(2026-12-16 14:05 KST Studio 실측) · 구독자 0 · 28일 조회 10 · 누적·28일 시청·노출·예상 수익 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -3848,6 +3848,7 @@
     "residence": "대한민국",
     "shorts": [
      {
+      "avg_view_pct": 0,
       "date": "2026-12-12",
       "likes": 0,
       "note": "12/15 13:39 KST Studio Shorts 목록 0회",
@@ -3855,8 +3856,7 @@
       "title": "The First Snowflake ❄️ | Pip and the Cozy Forest Blanket #Shorts #BedtimeStory",
       "url": "https://youtube.com/shorts/UkuE3XAD6Ao",
       "video_id": "UkuE3XAD6Ao",
-      "views": 0,
-      "avg_view_pct": 0
+      "views": 0
      },
      {
       "date": "2026-12-19 09:30",
@@ -4070,7 +4070,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-16 13:07 KST Studio 실측) · 구독자 0 · 28일 조회 1.1천(화면 축약)·정확 수 미확인으로 기존 1,078 유지 · 28일 시청 1.1h · 노출 미표시(기존값 유지) · 수익 창출 자격요건: 유효 Shorts 조회 112회(90일)",
+     "note": "오늘의 로켓특가(2026-12-16 14:05 KST Studio 실측) · 28일 조회 상세표 1,078 · 28일 시청 1.1h · 28일 노출 91 · 구독자·누적·예상 수익 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4260,7 +4260,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-16 13:07 KST Studio 실측 · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2.3천(상세 2,336) · 28일 시청 3.3h · 노출 미표시(기존값 유지) · 수익 창출 자격요건: 유효 Shorts 조회 375회(90일)",
+     "note": "주방살림 픽(2026-12-16 14:05 KST Studio 실측 · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2,336 · 28일 시청 3.3h · 28일 노출 356 · 썸네일 클릭률 2.3% · 누적·예상 수익 미확인(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
