@@ -1308,7 +1308,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(2026-12-18 08:00 KST 확인) · Analytics Views 110(기간 2026-11-17~12-17) · Sales 1건은 $0 상품(11/30 무료 Cozy Rooms Sample Pack) · Total earnings/Last 7 days/Last 28 days/Balance 모두 $0 · 사이트 Products 목록 91행(Published 85 / Unpublished 6) · Downloads 표 2",
+  "note": "Gumroad(2026-12-18 09:10 KST 확인) · Analytics Views 110(기간 2026-11-17~12-17 UTC) · Sales 1건은 FREE 제품(무료 Cozy Rooms Sample Pack, $0) · Total / Last 7 days / Last 28 days / Balance 모두 $0 · 사이트 Products 목록 100행(Published 88 / Unpublished 12, 2페이지 끝까지 확인) · Downloads 표 1행 값 2",
   "paid_sales": 0,
   "products": [
    {
@@ -2721,17 +2721,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports 대시보드(2026-12-18 08:00 KST 확인) · This month 탭 · Processed orders 0 · KENP 0 Pages · Estimated royalties $0.00* USD · 화면에 \"You have no sales to report.\" / \"We are unable to detect any sales activity for this time period.\" 표시",
+  "reports_note": "KDP Reports 대시보드(2026-12-18 09:10 KST 확인) · This month 탭(December) · Processed orders 0 · KENP 0 Pages · Estimated royalties $0.00* USD · 화면에 \"You have no sales to report.\" / \"We are unable to detect any sales activity for this time period.\" 표시 · Top royalty sources / Top marketplaces 모두 No data · Bookshelf 총 책 수 문구 미표시(페이지 1·2 확인)",
   "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-18 08:20 KST",
-  "data_basis": "클라우드 /jstudio.json(03:07 KST) 기준 + 04:00~04:07 KDP·Gumroad·Pinterest·YouTube Studio 실측 반영",
+  "as_of": "2026-12-18 09:10 KST",
+  "data_basis": "클라우드 /jstudio.json(08:20 KST) 기준 + 09:00~09:10 KDP·Gumroad·Pinterest 실측 반영 · YouTube Studio 는 빈 화면으로 3채널 모두 못 읽어 기존값 유지",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-18T08:20:31+09:00"
+  "updated_at": "2026-12-18T09:18:10+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2739,7 +2739,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 29,
-  "note": "Pinterest 분석(2026-12-18 08:00 KST 확인 · @JSTUDIO1201 · 지난 24시간 2026.12.16~12.17) · 노출·핀 클릭·아웃바운드 클릭·저장·참여·참여 독자 모두 화면 '—'(데이터 없음) → 기존값 유지 · 프로필 화면에 전체 핀 수 표시 없음",
+  "note": "Pinterest 분석(2026-12-18 09:10 KST 확인 · @JSTUDIO1201) · 분석 개요와 프로필 화면 숫자가 로딩되지 않아 24시간 노출·핀 클릭·아웃바운드·저장·참여 모두 읽지 못함 → 기존값 유지 · 전체 핀 수도 화면 미표시(기존 102 유지)",
   "outbound_clicks_24h": 0,
   "pins": 102,
   "saves_24h": 0
@@ -2960,6 +2960,11 @@
   ],
   "today": [
    {
+    "time": "09:18",
+    "title": "09시 점검 — 판매·수익 0 유지, Pinterest 분석 화면 미로딩",
+    "detail": "KDP 0 units·KENP 0·$0.00 / Gumroad Views 110·유료 0·$0·Products 100행(88/12) / Pinterest 24시간 숫자 로딩 안 됨(기존값 유지)"
+   },
+   {
     "time": "08:20",
     "title": "08시 점검 — 판매 0 유지, 유튜브 지표 소폭 변동",
     "detail": "KDP units 0·KENP 0·로열티 $0 / Gumroad views 110·유료 0·무료 2·수익 $0 / Pinterest 24시간 전 지표 '—'(기존값 유지) / YouTube stories 28일 10·0.3h·노출 66, rocket 28일 1,089·1.1h·노출 111, kitchen 28일 2.5천(축약)·3.5h"
@@ -3153,21 +3158,11 @@
     "time": "13:11",
     "title": "13시 점검 — 네 사이트 정상, 숫자 변화 없음",
     "detail": "KDP 0 units·$0.00 (Dec 1~16) / Gumroad Views 101·유료 0·무료 2 유지 / Pinterest 24시간 노출 21·나머지 0 / YT Stories 28일 10 · 로켓 1.1천·1.1h · 주방 2,336·3.3h"
-   },
-   {
-    "time": "12:13",
-    "title": "12시 점검 — 네 사이트 정상, 숫자 변화 없음",
-    "detail": "KDP 0 units·$0.00 (Dec 1~16) / Gumroad Views 98·무료 2·유료 0·Published 80·Unpublished 6 / Pinterest 24시간 노출 21·나머지 0·핀 수 화면 미표시 / YT Stories 28일 10·시청 0.3h·노출 61 · 로켓 1.0천·1.1h·노출 91 · 주방 2.3천·3.3h"
-   },
-   {
-    "detail": "135장 신규 라인아트 · Gumroad 5종 공개($4.99/$9.99/$0+) · Pinterest 새 보드 5핀 · Drive 업로드(Vol.1~3·번들·샘플) · 정산표 164~171행 추가 · KDP 대기열 2027-04월 이후",
-    "time": "09:30",
-    "title": "컬러링북 새 시리즈 Cozy Train Station & Winter Express 1~3권 제작·출간 (8~13세)"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-18 08:20 KST",
+  "as_of": "2026-12-18 09:10 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3721,7 +3716,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-18 08:20 KST",
+  "as_of": "2026-12-18 09:10 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
