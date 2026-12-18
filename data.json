@@ -1308,7 +1308,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(2026-12-18 09:10 KST 확인) · Analytics Views 110(기간 2026-11-17~12-17 UTC) · Sales 1건은 FREE 제품(무료 Cozy Rooms Sample Pack, $0) · Total / Last 7 days / Last 28 days / Balance 모두 $0 · 사이트 Products 목록 100행(Published 88 / Unpublished 12, 2페이지 끝까지 확인) · Downloads 표 1행 값 2",
+  "note": "Gumroad(2026-12-18 10:00 KST 확인) · Analytics Views 110(기간 2026-11-17~12-17 UTC) · Sales 1건은 FREE 제품(무료 Cozy Rooms Sample Pack, $0) · Total / Last 7 days / Last 28 days / Balance 모두 $0 · 사이트 Products 목록 92행(Published 85 / Unpublished 7, 2페이지 끝까지 확인) · Downloads 항목은 이번 화면에 없어 기존값 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -2721,17 +2721,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports 대시보드(2026-12-18 09:10 KST 확인) · This month 탭(December) · Processed orders 0 · KENP 0 Pages · Estimated royalties $0.00* USD · 화면에 \"You have no sales to report.\" / \"We are unable to detect any sales activity for this time period.\" 표시 · Top royalty sources / Top marketplaces 모두 No data · Bookshelf 총 책 수 문구 미표시(페이지 1·2 확인)",
+  "reports_note": "KDP Reports 대시보드(2026-12-18 10:00 KST 확인) · This month 탭(December) · Processed orders 0 · KENP 0 Pages · Estimated royalties $0.00 USD · 판매 없음 안내 영역 표시 · 대시보드 본문에 보고서 기준 날짜/시각 문구 없음(월말 KENP 확정 안내만) · Bookshelf 총 책 수 문구 미표시",
   "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-18 09:10 KST",
+  "as_of": "2026-12-18 10:45 KST",
   "data_basis": "클라우드 /jstudio.json(08:20 KST) 기준 + 09:00~09:10 KDP·Gumroad·Pinterest 실측 반영 · YouTube Studio 는 빈 화면으로 3채널 모두 못 읽어 기존값 유지",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-18T09:18:10+09:00"
+  "updated_at": "2026-12-18T10:45:14+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -2739,7 +2739,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 29,
-  "note": "Pinterest 분석(2026-12-18 09:10 KST 확인 · @JSTUDIO1201) · 분석 개요와 프로필 화면 숫자가 로딩되지 않아 24시간 노출·핀 클릭·아웃바운드·저장·참여 모두 읽지 못함 → 기존값 유지 · 전체 핀 수도 화면 미표시(기존 102 유지)",
+  "note": "Pinterest 분석(2026-12-18 10:00 KST 확인 · @JSTUDIO1201) · '지난 24시간'(2026.12.17~12.18) 전체 성과 카드가 처음엔 노출 178·참여 1·아웃바운드 0·저장 0 으로 보였으나 재조회에서 카드 전체가 '-' 로 비어 확정 못 함 · 직전 29 대비 6배라 다른 기간 값 혼입 가능성이 있어 기존값 유지 · 핀 클릭 항목은 카드에 없음 · 전체 핀 수 화면 미표시(기존 102 유지)",
   "outbound_clicks_24h": 0,
   "pins": 102,
   "saves_24h": 0
@@ -2960,6 +2960,11 @@
   ],
   "today": [
    {
+    "time": "10:45",
+    "title": "10시 점검 — 네 사이트 숫자 확인, 판매·수익 0 그대로",
+    "detail": "KDP 0 units·KENP 0·$0.00 / Gumroad views 110·유료 0·무료 1건($0)·잔액 $0 / Pinterest 24시간 카드가 '-' 로 비어 기존값 유지(노출 29·핀 102) / YouTube stories 28일 10회·0.3h, rocket '1.1천'·1.1h, kitchen 인사이트 오류로 기존값 유지"
+   },
+   {
     "time": "09:18",
     "title": "09시 점검 — 판매·수익 0 유지, Pinterest 분석 화면 미로딩",
     "detail": "KDP 0 units·KENP 0·$0.00 / Gumroad Views 110·유료 0·$0·Products 100행(88/12) / Pinterest 24시간 숫자 로딩 안 됨(기존값 유지)"
@@ -3153,11 +3158,6 @@
     "time": "14:09",
     "title": "14시 점검 — 네 사이트 정상, 숫자 변화 없음",
     "detail": "KDP 0 units·$0.00 (Dec 1~16) / Gumroad Views 101·유료 0·무료 2 유지 / Pinterest 24시간 노출 21·나머지 0 / YT Stories 28일 10 · 로켓 1,078·1.1h·노출 91 · 주방 2,336·3.3h·노출 356"
-   },
-   {
-    "time": "13:11",
-    "title": "13시 점검 — 네 사이트 정상, 숫자 변화 없음",
-    "detail": "KDP 0 units·$0.00 (Dec 1~16) / Gumroad Views 101·유료 0·무료 2 유지 / Pinterest 24시간 노출 21·나머지 0 / YT Stories 28일 10 · 로켓 1.1천·1.1h · 주방 2,336·3.3h"
    }
   ]
  },
@@ -3716,7 +3716,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-18 09:10 KST",
+  "as_of": "2026-12-18 10:45 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -4065,7 +4065,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-18 08:20 KST Studio 실측) · 구독자 0 · 28일(11/19~12/16) 조회 10 · 시청 0.3h · 노출 66(클릭률 3.0%) · 누적 조회는 고급 모드 합계가 화면 출력에서 잘려 확인 못 함(기존값 유지) · 수익 표시 없음 · 수익 창출 '다음 목표 수익 창출 시작하기'",
+     "note": "J STUDIO Stories(2026-12-18 10:20 KST Studio 실측) · 내 채널 표시 확인 · 구독자 0 · 28일 조회 10 · 시청 0.3h · 누적 조회·28일 노출·예상 수익·수익 창출 문구는 인사이트 허브 '오류가 발생했습니다' 로 못 읽어 기존값 유지 · 콘텐츠 공개 3편(Goodnight, Little Cozy Room 12/18 0회 · Goodnight, Sleepy Bunny 12/11 0회 · Pip and the Cozy Forest Blanket 12/11 3회) · 공개 쇼츠 2편 모두 0회",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4316,7 +4316,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-18 08:20 KST Studio 실측) · 구독자 0 · 28일(11/19~12/16) 조회 1,089(기존 1,090 유지·1 차이는 집계 반영) · 시청 1.1h · 노출 111(클릭률 3.6%) · 수익 표시 없음 · 수익 창출 '다음 목표 수익 창출 시작하기'",
+     "note": "오늘의 로켓특가(2026-12-18 10:35 KST Studio 실측) · 내 채널 표시 확인 · 구독자 0 · 28일 조회는 화면 축약 '1.1천'이라 정확 수 미확인(기존값 유지) · 시청 1.1h · 인사이트 허브 오류로 28일 노출·누적 조회·예상 수익·수익 창출 문구 못 읽어 기존값 유지",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4516,7 +4516,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-18 08:20 KST Studio 실측) · 구독자 0 · 28일 조회는 화면 축약 '2.5천'이라 정확한 수 확인 못 함(기존값 유지) · 시청 3.5h · 노출 합계 확인 못 함(기존값 유지) · 수익 표시 없음 · 수익 창출 문구 확인 못 함",
+     "note": "주방살림 픽(2026-12-18 10:40 KST Studio) · 내 채널 표시 확인했으나 인사이트 허브 '오류가 발생했습니다' 로 구독자·28일 조회·시청 시간·노출 모두 못 읽어 기존값 유지(구독자 0 · 28일 2,531 · 3.5h · 노출 398)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
