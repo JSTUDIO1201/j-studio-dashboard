@@ -1374,7 +1374,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(2026-12-18 12:00 KST) · Analytics 2026.11.17~12.17 · Sales 1건은 FREE 상품($0, 12/1) · Total/7일/28일/Balance $0 · Downloads 2(cozy-rooms-free-sample-5p, deleted) · 사이트 Products 96행(Published 90 / Unpublished 6, 2페이지 끝) — data.json products_count 100 은 은진 님 배열 길이라 유지",
+  "note": "Gumroad(2026-12-18 12:59~13:00 KST) · Analytics 2026.11.17~12.17 · Views 110 · Sales 1건은 FREE 상품($0) · Total/7일/28일/Balance $0 · Downloads 2 · 사이트 Products 96행(Published 90 / Unpublished 6) — data.json products_count 100 은 은진 님 배열 길이라 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -2859,19 +2859,19 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-18 12:10 KST",
+  "as_of": "2026-12-18 13:00 KST",
   "data_basis": "클라우드 /jstudio.json(08:20 KST) 기준 + 09:00~09:10 KDP·Gumroad·Pinterest 실측 반영 · YouTube Studio 는 빈 화면으로 3채널 모두 못 읽어 기존값 유지 · 12/18 09:35 컬러링북 회차 Cozy Toy Workshop(4~7세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-18T12:12:23+09:00"
+  "updated_at": "2026-12-18T13:08:22+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring / Baby Zoo Friends · Coloring / Cozy Farm & Barnyard Friends · Coloring / Printable Coloring Pages · Cozy Forest (아마존 페이퍼백 3핀) / Cozy Train Station & Winter Express · Coloring / Baby's Bath Time & Bedtime · Coloring / Cozy Toy Workshop · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 0,
-  "impressions_24h": 26,
-  "note": "Pinterest 분석(2026-12-18 12:00 KST) · 지난 24시간(2026.12.17~12.18) 노출 26 · 핀 클릭 0 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 총 독자·참여 독자·인기 보드는 '-'/'표시할 데이터가 충분하지 않습니다' · 프로필 전체 핀 수 화면 미표시 → 기존값 유지(핀 107)",
+  "impressions_24h": 27,
+  "note": "Pinterest 분석(2026-12-18 13:00 KST) · 지난 24시간(2026.12.17~12.18) 노출 27 · 핀 클릭 0 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 총 독자·참여 독자는 '-' · 인기 보드는 '표시할 데이터가 충분하지 않습니다' · 프로필 전체 핀 수 화면 미표시 → 기존값 유지(핀 107)",
   "outbound_clicks_24h": 0,
   "pins": 107,
   "saves_24h": 0
@@ -3092,6 +3092,11 @@
   ],
   "today": [
    {
+    "time": "13:08",
+    "title": "13시 점검 — 판매·수익 0 유지, 노출 소폭 변동",
+    "detail": "KDP 12월 units 0·KENP 0·$0 · Gumroad 조회 110·유료 0·다운로드 2·상품 96행(90/6) · Pinterest 24h 노출 27·클릭 0·저장 0 · YouTube 구독 0 / 28일 조회 stories 10 · 로켓 1,089 · 주방 2,531"
+   },
+   {
     "time": "12:12",
     "title": "12시 점검 — 판매·수익 0 유지",
     "detail": "KDP 12월 units 0·KENP 0·$0 · Gumroad 조회 110·유료 0·다운로드 2 · Pinterest 24h 노출 26·클릭 0·저장 0 · YouTube stories 28일 10회 / 로켓 1.1천 / 주방 2,531회"
@@ -3285,16 +3290,11 @@
     "time": "17:10",
     "title": "17시 점검 — KDP·Gumroad·Pinterest 그대로, 주방살림 28일 조회 2,336",
     "detail": "KDP units 0·KENP 0·로열티 $0.00(Dec 1-16) · Gumroad Views 104·유료 판매 0·다운로드 2 · Pinterest 24시간 지표 데이터 없음(기존값 유지) · 로켓특가 28일 1,078회/1.1h/노출 91 · 주방살림 28일 2,336회/3.3h/노출 356 · Stories 채널 전환 실패로 기존값 유지"
-   },
-   {
-    "time": "16:13",
-    "title": "16시 점검 — 네 사이트 실측, 큰 변동 없음",
-    "detail": "KDP 0 units·$0.00 / Gumroad views 103·유료 0 / Pinterest 24h 노출 21·핀 97 / YouTube 28일 조회 stories 10·rocket 1,078·kitchen 2,336"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-18 12:10 KST",
+  "as_of": "2026-12-18 13:00 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3841,14 +3841,14 @@
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
   "next_kdp_items": "12/13 완료 — 아동 5권 The Little Sea Turtle’s Starlight Swim(ASIN B0HV18KZ7T)·유아 3권 Goodnight, Sleepy Bunny(ASIN B0HTKBY9H5) 둘 다 Live(13:18 확인) · 다음 12/20: 유아용 Moo, Woof, Hello! + 아동용 6권 The Little Rainy-Day Mushroom House · 이후 매주 같은 방식으로 유아 3·4·5번 + 아동 7~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 26,
+  "pinterest_impressions_24h": 27,
   "storybooks_in_review": 0,
   "storybooks_live": 6,
   "storybooks_total": 25,
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-18 12:10 KST",
+  "as_of": "2026-12-18 13:00 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -4197,7 +4197,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-18 12:05 KST Studio) · 내 채널 표시 확인 · 구독자 0 · 28일 조회 10 · 시청 0.3h · 전체 기간 합계 10(누적 조회수는 줄지 않아 19 유지) · 28일 노출·예상 수익·영상별 평균 조회율/좋아요는 화면에서 못 읽음",
+     "note": "J STUDIO Stories(2026-12-18 13:02~13:07 KST Studio) · 내 채널 표시 확인 · 구독자 0 · 누적 조회 10 · 28일 조회 10 · 시청 0.3h · 28일 노출 66 · 28일 예상 수익 미표시 · 수익 창출 시작 전(다음 목표)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4448,7 +4448,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-18 12:05 KST Studio) · 내 채널 표시 확인 · 구독자 0 · 28일 조회 화면 축약 '1.1천'(정확 수 미확인) · 전체 기간 표 조회수 1,089 / 시청 1.1h / 노출 111 / 클릭률 3.6%(누적 조회수는 줄지 않아 1,090 유지) · 28일 예상 수익 못 읽음 · 자격요건(12/12 기준) 구독자 0/500 · 업로드 3/3 · 시청 0h/3,000h · Shorts 125/300만",
+     "note": "오늘의 로켓특가(2026-12-18 13:03~13:06 KST Studio) · 내 채널 표시 확인 · 구독자 0 · 누적 조회 1,089(개요 1.0천 축약, 고급 모드 합계로 확인) · 28일 조회 1,089 · 시청 1.1h · 28일 노출 111 · 28일 예상 수익 미표시 · 수익 창출 시작 전",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4657,7 +4657,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-18 12:05 KST Studio) · 내 채널 표시 확인 · 구독자 0 · 28일(11.19~12.16) 조회 2,531 / 시청 3.5h / 노출 398 / 클릭률 2.0% · 전체 기간 합계 동일 · 28일 예상 수익 못 읽음 · 최신 쇼츠(칼·주방가위 4종) 13회·평균 조회율 47.4%·좋아요 0",
+     "note": "주방살림 픽(2026-12-18 13:01·13:07~13:08 KST Studio) · 내 채널 표시 확인 · 구독자 0 · 누적 조회 2,531(개요 2.5천 축약, 고급 모드 합계로 확인) · 28일 조회 2,531 · 시청 3.5h · 28일 노출 398 · 28일 예상 수익 미표시 · 수익 창출 승인 전",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
