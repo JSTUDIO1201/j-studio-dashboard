@@ -1440,7 +1440,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(2026-12-20 05:09 KST) · Analytics 2026-11-19~12-19 · Views 137 · Sales 1건(무료 샘플 $0) · Total $0 · 무료 다운로드 2건(코지룸 샘플 5p) · 상품 목록 페이지별 Published 합 101개(Unpublished 미확인, 대시보드 products 배열 105개 유지)",
+  "note": "Gumroad(2026-12-20 06:01 KST) · Analytics 2026-11-19~12-19 · Views 137 · Sales 1건(무료 $0) · Total $0 · 무료 다운로드 2건 · 상품 목록 Published 95 + Unpublished 6(대시보드 products 배열 105 유지)",
   "paid_sales": 0,
   "products": [
    {
@@ -2600,7 +2600,7 @@
    }
   ],
   "products_count": 105,
-  "revenue_usd": 0.0,
+  "revenue_usd": 0,
   "views": 137
  },
  "instagram": {
@@ -2985,17 +2985,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(2026-12-20 05:09 KST) · Orders·KENP 구간 2026-12-01~12-20 · Units Processed 0 · Pages 0 · 월 누계 화면은 '판매 없음' 안내만 표시 · 로열티 $0",
-  "royalty_usd": 0.0,
+  "reports_note": "KDP Reports(2026-12-20 05:59 KST) · 기간 Dec 1 - 20, 2026 · 'You have no sales to report.' 표시 · Units 0 · KENP 0 · 로열티 $0",
+  "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~4권 Live · 5권 Live(12/13 13:18, ASIN B0HV18KZ7T) · 6~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1·2·4·5권 KDP 대기(1번 12/20 예정).",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-20 05:12 KST",
+  "as_of": "2026-12-20 06:11 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-20T05:11:05+09:00"
+  "updated_at": "2026-12-20T06:12:09+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -3003,7 +3003,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 15,
-  "note": "Pinterest 분석(2026-12-20 05:10 KST · 지난 24시간 12/18~12/19) · 노출 15 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 핀 클릭은 24시간 화면에 표시 없음(기존 값 유지) · 총 핀 수 화면에 없음(기존 값 유지) · 참고: 7일 노출 428 · 30일 노출 1,106",
+  "note": "Pinterest 분석(2026-12-20 06:03 KST · 지난 24시간 12/18~12/19) · 노출 15 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 총 핀 수는 화면에 없어 기존 값 유지 · 참고: 7일 노출 428 · 30일 노출 1,091",
   "outbound_clicks_24h": 0,
   "pins": 112,
   "saves_24h": 0
@@ -3224,6 +3224,11 @@
   ],
   "today": [
    {
+    "time": "06:12",
+    "title": "06시 점검 — 네 사이트 모두 읽음, 변화 없음",
+    "detail": "KDP 0 units·0 KENP·$0 / Gumroad Views 137·무료 2·매출 $0 / Pinterest 24h 노출 15·클릭 0 / YouTube 28일 조회 Stories 11·로켓 1.1천·주방 2.6천 (구독자 모두 0)"
+   },
+   {
     "time": "05:11",
     "title": "05시 점검 — 네 사이트 모두 읽음, 변화 없음",
     "detail": "KDP 0 units·0 KENP·$0 / Gumroad Views 137·무료 2·매출 $0 / Pinterest 24h 노출 15·클릭 0 / YouTube 28일 조회 Stories 11·로켓 1.1천·주방 2.6천 (구독자 모두 0)"
@@ -3417,16 +3422,11 @@
     "detail": "KDP 12월 units 0·KENP 0·Pages 0·로열티 $0.00 · Gumroad 조회 115·유료 0·다운로드 2·상품 96행(90/6) · Pinterest 24h 노출 29·클릭 0·저장 0 · YouTube 구독 0 / 28일 조회 stories 10·로켓 1.1천·주방 2.5천(축약) · Stories 2권 12/18 공개 전환",
     "time": "15:05",
     "title": "15시 점검 — 판매·수익 0 유지, Pinterest 24h 노출 27→29"
-   },
-   {
-    "detail": "KDP 12월 units 0·KENP 0·로열티 표시 없음·Bookshelf 12권 · Gumroad 조회 115·유료 0·다운로드 2·상품 96행(90/6) · Pinterest 24h 노출 27·클릭 0·저장 0 · YouTube 구독 0 / 28일 조회 stories 10·로켓 1.0천·주방 2.5천(축약)",
-    "time": "14:14",
-    "title": "14시 점검 — 판매·수익 0 유지, Gumroad 조회 110→115"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-20 05:12 KST",
+  "as_of": "2026-12-20 06:11 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -3965,9 +3965,9 @@
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0.0,
+  "gumroad_revenue_usd": 0,
   "gumroad_views": 137,
-  "kdp_royalty_usd": 0.0,
+  "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
@@ -3980,7 +3980,7 @@
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-20 05:12 KST",
+  "as_of": "2026-12-20 06:11 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -4027,7 +4027,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "제이 : 로그(2026-12-15 13:36 KST Studio·API 실측) · 콘텐츠 0편 · 구독자 1 · 28일 조회 0 · 시청 0.0h · 48시간 0회 · 노출은 '데이터 불충분'이라 0 유지 · 수익 표시 없음",
+     "note": "제이 로그(2026-12-15 13:36 KST Studio·API 실측) · 콘텐츠 0편 · 구독자 1 · 28일 조회 0 · 시청 0.0h · 48시간 0회 · 노출은 '데이터 불충분'이라 0 유지 · 수익 표시 없음",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 1,
@@ -4080,7 +4080,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "작은방 무드연구소(2026-12-18 21:30 KST, YouTube Data API 실측) · 구독자 1 · 공개 6편 + 예약 9편(국악 6편 12/22·7편 12/25·8편 12/29 20:00 / ASMR 2편 12/19 21:00·3편 12/21 22:00·4편 12/24 21:00·5편 12/27 22:00) · 1편 dGD5iDCcX60 72회 · 2편 9rOTm8DluSg 16회 · 3편 zTebsWjr_rY 74회 · 4편 mYspVO1Y9OU 3회 · 5편 ehwyEPxz-9c 1회(12/18 20:00 공개) · ASMR 1편 3S0cKAlQPOI 16회 · 영상별 합 182회 · 재생목록 2개(🌙 사극풍 국악 1~8편 / 🔥 ASMR·앰비언스 1~5편) · 1단계 표준만 사용 설정(맞춤 썸네일·15분 초과 불가)",
+     "note": "작은방 무드연구소(2026-12-18 21:30 KST, YouTube Data API 실측) · 구독자 1 · 공개 6편 + 예약 9편(국악 6편 12/22·7편 12/25·8편 12/29 20:00 / ASMR 2편 12/19 21:00·3편 12/21 22:00·4편 12/24 21:00·5편 12/27 22:00) · 1편 dGD5iDCcX60 72회 · 2편 9rOTm8DluSg 16회 · 3편 zTebsWjr_rY 74회 · 4편 mYspVO1Y9OU 3회 · 5편 ehwyEPxz-9c 1회(12/18 20:00 공개) · ASMR 1편 3S0cKAlQPOI 16회 · 영상별 합 182회 · 재생목록 2개(🌙 사막풍 국악 1~8편 / 🔥 ASMR·앰비언스 1~5편) · 1단계 표준만 사용 설정(맞춤 썸네일·15분 초과 불가)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 1,
@@ -4345,9 +4345,9 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-20 05:09 KST) · 내 채널 J STUDIO Stories 확인 · 구독자 0 · 28일 조회 11 · 시청 0.3h · 전체 기간·노출·수익 카드 없음(기존 값 유지)",
+     "note": "YouTube Studio(2026-12-20 06:06 KST) · 내 채널 J STUDIO Stories 확인 · 구독자 0 · 28일 조회 11 · 시청 0.3h · 전체 기간·노출·수익 카드는 화면에 없어 기존 값 유지",
      "revenue_krw": 0,
-     "revenue_usd": 0.0,
+     "revenue_usd": 0,
      "subscribers": 0,
      "views_28d": 11,
      "views_48h": 0,
@@ -4606,9 +4606,9 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-20 05:09 KST) · 내 채널 오늘의 로켓특가 확인 · 구독자 0 · 28일 조회 1.1천(축약) · 시청 1.2h · 전체 기간·노출·수익 카드 없음(기존 1,110 유지)",
+     "note": "YouTube Studio(2026-12-20 06:08 KST · 내 채널 오늘의 로켓특가 확인) · 구독자 0 · 28일 조회 1.1천(축약) · 시청 1.2h · 전체 기간·노출·수익 카드 없어 기존 1,110 유지",
      "revenue_krw": 0,
-     "revenue_usd": 0.0,
+     "revenue_usd": 0,
      "subscribers": 0,
      "views_28d": 1110,
      "views_48h": 46,
@@ -4826,9 +4826,9 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-20 05:09 KST) · 내 채널 주방살림 픽 확인 · 구독자 0 · 28일 조회 2.6천(축약) · 시청 3.6h · 전체 기간·노출·수익 카드 없음(기존 2,552 유지)",
+     "note": "YouTube Studio(2026-12-20 06:10 KST · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2.6천(축약) · 시청 3.6h · 전체 기간·노출·수익 카드 없어 기존 2,552 유지",
      "revenue_krw": 0,
-     "revenue_usd": 0.0,
+     "revenue_usd": 0,
      "subscribers": 0,
      "views_28d": 2552,
      "views_48h": 258,
