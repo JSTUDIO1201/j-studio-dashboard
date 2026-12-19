@@ -1269,6 +1269,72 @@
    "sales": 0,
    "status": "KDP 등록 대기",
    "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-art-studio-vol1",
+   "name": "The Cozy Painter's Studio Vol. 1",
+   "note": "48p PDF 13.9MB · 8~13세 세밀 선화 45장(창가 화실·이젤·수채화·붓통·스케치북·팔레트·그림 건조대·화가의 하루) · 판권 2p · 12/19 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-art-studio-vol2",
+   "name": "Pottery & Ceramics Workshop Vol. 2",
+   "note": "48p PDF 13.8MB · 8~13세 세밀 선화 45장(물레·찻주전자·유약 병·가마 선반·그릇·진열장·손빚기·도자기 채색·공방 구석) · 판권 2p · 12/19 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-art-studio-vol3",
+   "name": "Cozy Craft & Sewing Corner Vol. 3",
+   "note": "48p PDF 14.0MB · 8~13세 세밀 선화 45장(실 바구니·뜨개 의자·자수·퀼트·재봉틀·원단 선반·공예 책상·펠트 단추·공방 구석) · 판권 2p · 12/19 공개",
+   "platform": "Gumroad",
+   "price": "$4.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-art-studio-bundle",
+   "name": "Cozy Art Studio & Craft Room 1~3권 합본 번들",
+   "note": "138p PDF 18.5MB(135장, 110dpi) · 개별 $14.97 대비 33% 할인 · 12/19 공개",
+   "platform": "Gumroad",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "",
+   "link": "https://kejinny.gumroad.com/l/cozy-art-studio-free-sample",
+   "name": "Cozy Art Studio & Craft Room 무료 샘플 5장",
+   "note": "$0+ · 7p 샘플 PDF 3.3MB · 표지+판권+소개+샘플 5장 · 12/19 공개",
+   "platform": "Gumroad",
+   "price": "$0+",
+   "sales": 0,
+   "status": "Live",
+   "views": 0
+  },
+  {
+   "isbn": "발급 예정",
+   "link": "",
+   "name": "Cozy Art Studio & Craft Room Vol. 1~3 (KDP 페이퍼백)",
+   "note": "내지 94p(94.02/96.21/98.60MB → 4비트 재포장 업로드본 33.87/34.12/35.48MB)·표지 PDF 완성 · 판권 2p(`© 2026 J STUDIO`) · 8~13세 세밀 선화 · 2027-05월 이후 대기열(KDP 49~51번) · 2027년 등록 시 판권 연도 `© 2027`로 재생성 필요",
+   "platform": "Amazon KDP",
+   "price": "$9.99",
+   "sales": 0,
+   "status": "KDP 등록 대기",
+   "views": 0
   }
  ],
  "coupang_partners": {
@@ -2476,9 +2542,64 @@
     "sales": 0,
     "status": "Live",
     "views": 0
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-art-studio-vol1",
+    "name": "The Cozy Painter's Studio Vol. 1",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0,
+    "note": "48p PDF 13.9MB · 8~13세 미술 화실 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/19 공개 · 상품 ID wprbqw"
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-art-studio-vol2",
+    "name": "Pottery & Ceramics Workshop Vol. 2",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0,
+    "note": "48p PDF 13.8MB · 8~13세 도자기 공방 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/19 공개 · 상품 ID xrqgd"
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-art-studio-vol3",
+    "name": "Cozy Craft & Sewing Corner Vol. 3",
+    "platform": "Gumroad",
+    "price": "$4.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0,
+    "note": "48p PDF 14.0MB · 8~13세 공예·바느질 코너 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/19 공개 · 상품 ID bispow"
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-art-studio-bundle",
+    "name": "Cozy Art Studio & Craft Room 1~3권 합본 번들",
+    "platform": "Gumroad",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "Live",
+    "views": 0,
+    "note": "138p PDF 18.5MB(135장, 110dpi) · 개별 대비 33% 할인 · 태그 10개 · 12/19 공개 · 상품 ID qsfwn"
+   },
+   {
+    "isbn": "",
+    "link": "https://kejinny.gumroad.com/l/cozy-art-studio-free-sample",
+    "name": "Cozy Art Studio & Craft Room 무료 샘플 5장",
+    "platform": "Gumroad",
+    "price": "$0+",
+    "sales": 0,
+    "status": "Live",
+    "views": 0,
+    "note": "$0+ · 7p 샘플 PDF 3.3MB · 표지+판권+소개+샘플 5장 · 태그 5개 · 12/19 공개 · 상품 ID luzadz"
    }
   ],
-  "products_count": 100,
+  "products_count": 105,
   "revenue_usd": 0.0,
   "views": 127
  },
@@ -2850,6 +2971,17 @@
     "sales": 0,
     "status": "KDP 등록 대기",
     "views": 0
+   },
+   {
+    "isbn": "발급 예정",
+    "link": "",
+    "name": "Cozy Art Studio & Craft Room Vol. 1~3 (KDP 페이퍼백)",
+    "note": "내지 94p(94.02/96.21/98.60MB → 4비트 재포장 업로드본 33.87/34.12/35.48MB)·표지 PDF 완성 · 판권 2p(`© 2026 J STUDIO`) · 8~13세 세밀 선화 · 2027-05월 이후 대기열(KDP 49~51번) · 2027년 등록 시 판권 연도 `© 2027`로 재생성 필요",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "KDP 등록 대기",
+    "views": 0
    }
   ],
   "kenp_pages": 0,
@@ -2859,21 +2991,21 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-19 11:08 KST",
-  "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인)",
+  "as_of": "2026-12-19 11:15 KST",
+  "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-19T11:09:02+09:00"
+  "updated_at": "2026-12-19T11:15:52+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
-  "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring / Baby Zoo Friends · Coloring / Cozy Farm & Barnyard Friends · Coloring / Printable Coloring Pages · Cozy Forest (아마존 페이퍼백 3핀) / Cozy Train Station & Winter Express · Coloring / Baby's Bath Time & Bedtime · Coloring / Cozy Toy Workshop · Coloring",
+  "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring / Baby Zoo Friends · Coloring / Cozy Farm & Barnyard Friends · Coloring / Printable Coloring Pages · Cozy Forest (아마존 페이퍼백 3핀) / Cozy Train Station & Winter Express · Coloring / Baby's Bath Time & Bedtime · Coloring / Cozy Toy Workshop · Coloring / Cozy Art Studio & Craft Room · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 22,
-  "note": "Pinterest 분석(2026-12-19 11:01 KST · 지난 24시간 2026.12.18~12.19) · 노출 22 · 핀 클릭 0 · 아웃바운드 클릭 0 · 저장 0 · 참여 0 · 총 독자·참여 독자는 '-' (24시간 범위는 독자 지표 사용 불가) · 프로필 총 핀 수 화면에 없음 → 핀 107 기존값 유지",
+  "note": "Pinterest 분석(2026-12-19 11:15 KST) + 12/19 Cozy Art Studio & Craft Room 보드 5핀 게시(핀 ID …400039·…400077·…400102·…400127·…400171) → 기존 107 + 신규 5 = 112 · 보드에 핀 5개 실측 확인(중복 없음) · 링크 utm_source=Pinterest 확인",
   "outbound_clicks_24h": 0,
-  "pins": 107,
+  "pins": 112,
   "saves_24h": 0
  },
  "schedule": {
@@ -3827,9 +3959,9 @@
  ],
  "summary": {
   "coloring_in_review": 0,
-  "coloring_live": 96,
-  "coloring_titles": 116,
-  "coloring_waiting": 20,
+  "coloring_live": 101,
+  "coloring_titles": 122,
+  "coloring_waiting": 21,
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
@@ -3839,7 +3971,7 @@
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
-  "next_kdp_items": "12/13 완료 — 아동 5권 The Little Sea Turtle’s Starlight Swim(ASIN B0HV18KZ7T)·유아 3권 Goodnight, Sleepy Bunny(ASIN B0HTKBY9H5) 둘 다 Live(13:18 확인) · 다음 12/20: 유아용 Moo, Woof, Hello! + 아동용 6권 The Little Rainy-Day Mushroom House · 이후 매주 같은 방식으로 유아 3·4·5번 + 아동 7~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번)",
+  "next_kdp_items": "12/13 완료 — 아동 5권 The Little Sea Turtle’s Starlight Swim(ASIN B0HV18KZ7T)·유아 3권 Goodnight, Sleepy Bunny(ASIN B0HTKBY9H5) 둘 다 Live(13:18 확인) · 다음 12/20: 유아용 Moo, Woof, Hello! + 아동용 6권 The Little Rainy-Day Mushroom House · 이후 매주 같은 방식으로 유아 3·4·5번 + 아동 7~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번)",
   "pinterest_clicks_24h": 0,
   "pinterest_impressions_24h": 22,
   "storybooks_in_review": 0,
