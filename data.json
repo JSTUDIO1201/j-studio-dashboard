@@ -1506,7 +1506,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(2026-12-20 10:00 KST) · Analytics 2026-11-19~12-19 · Views 140 · Sales 1건(무료 $0) → 유료 판매 0 · Total $0 · 무료 다운로드 2건 · Published 95 + Unpublished 6 = 101개(products 배열 105 유지)",
+  "note": "Gumroad(2026-12-20 11:00 KST) · Analytics 2026-11-19~12-19 · Views 145 · Sales 1건(무료 $0) → 유료 판매 0 · Total $0 · 무료 다운로드 2건 · Published 100 + Unpublished 6 = 106개(products 배열 105 유지)",
   "paid_sales": 0,
   "products": [
    {
@@ -3155,7 +3155,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 15,
-  "note": "Pinterest 분석(2026-12-20 10:45 KST) + 12/20 Baby Garden & Backyard Friends 보드 5핀 게시(핀 ID …415147·…415154·…415163·…415173·…415190) → 기존 112 + 신규 5 = 117 · 보드에 핀 5개 실측 확인(중복 없음) · 링크 utm_source=Pinterest 확인 · AI 수정 표시 체크",
+  "note": "Pinterest 분석(2026-12-20 11:00 KST) · 24시간 노출 15 · 핀 클릭 0 · 저장 0 · 아웃바운드 0 · 7일 노출 403·클릭 8 / 30일 노출 1,059·클릭 17 · 프로필 핀 수 화면 미표시(기존 117 유지)",
   "outbound_clicks_24h": 0,
   "pins": 117,
   "saves_24h": 0
@@ -4508,7 +4508,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-20 10:26 KST · 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 조회 11 · 시청 0.3h · 누적·노출·수익 카드 미확인",
+     "note": "YouTube Studio(2026-12-20 11:00 KST · 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 조회 11 · 시청 0.3h · 누적·노출·수익 카드 미확인",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4769,7 +4769,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-20 09:13 KST · 내 채널 오늘의 로켓특가 확인) · 구독자 0 · 28일 조회 1.1천(축약, 기존 1,110 유지) · 시청 1.2h · 전체 기간·노출·수익 카드 없어 기존 값 유지 · 새 영상 12/20 '겨울 세탁실 쟁여템 5종' 18회(공개 1시간 36분)",
+     "note": "YouTube Studio(2026-12-20 11:00 KST · 내 채널 오늘의 로켓특가 확인) · 구독자 0 · 28일 조회 1.1천(축약, 기존 1,110 유지) · 시청 1.2h · 전체 기간·노출·수익 카드 없어 기존 값 유지 · 12/20 '겨울 세탁실 쟁여템 5종' 21회",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4995,7 +4995,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-20 09:15 KST · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2.6천(대시보드)·2.5천(인사이트, 축약) → 기존 2,552 유지 · 시청 3.6h · 전체 기간·노출·수익 카드 없어 기존 값 유지 · '양념통 4종 비교' 128회·평균 조회율 42.7%",
+     "note": "YouTube Studio(2026-12-20 11:00 KST · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2.5천(축약) → 기존 2,552 유지 · 시청 3.6h · 전체 기간·노출·수익 카드 없어 기존 값 유지 · '양념통 4종 비교' 126회·평균 조회율 42%",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
