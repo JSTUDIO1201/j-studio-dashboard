@@ -177,30 +177,30 @@
    "views": 1
   },
   {
-   "isbn": "발급 예정",
+   "isbn": "979-8-15-439161-7",
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "name": "Cozy Cats & Dogs Vol. 1 (페이퍼백)",
-   "note": "PDF 완성 · 12/13(일) 2순위 등록 예정",
+   "note": "12/20 09:34 KST KDP 출간 제출 · In review · $9.99 · 92p · 8.5×11 · No bleed · Matte · 시리즈 cozy cats & dogs daily life #01(Series ID J529MTBWW95) · ISBN 979-8-15-439161-7 · Title ID MX90BHGT1MS · 내지 4비트 재포장 6.54MB(원본 29.19MB 보존) · Print Previewer 이슈 0건",
    "platform": "Amazon KDP",
    "price": "$9.99",
    "sales": 0,
-   "status": "등록 대기"
+   "status": "In review"
   },
   {
-   "isbn": "발급 예정",
+   "isbn": "979-8-15-441611-2",
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "name": "Cozy Cats & Dogs Vol. 2 (페이퍼백)",
-   "note": "PDF 완성 · 12/20(일) 등록 예정",
+   "note": "12/20 09:43 KST KDP 출간 제출 · In review · $9.99 · 92p · 8.5×11 · No bleed · Matte · 시리즈 cozy cats & dogs daily life #02 · ISBN 979-8-15-441611-2 · Title ID WZAKXPY85DR · 내지 4비트 재포장 7.25MB(원본 32.83MB 보존) · Print Previewer 이슈 0건",
    "platform": "Amazon KDP",
    "price": "$9.99",
    "sales": 0,
-   "status": "등록 대기"
+   "status": "In review"
   },
   {
    "isbn": "발급 예정",
    "link": "https://kdp.amazon.com/en_US/bookshelf",
    "name": "Cozy Cats & Dogs Vol. 3 (페이퍼백)",
-   "note": "PDF 완성 · 12/20(일) 등록 예정",
+   "note": "PDF 완성 · 12/27(일) 1순위 등록 예정",
    "platform": "Amazon KDP",
    "price": "$9.99",
    "sales": 0,
@@ -2982,6 +2982,26 @@
     "sales": 0,
     "status": "KDP 등록 대기",
     "views": 0
+   },
+   {
+    "isbn": "979-8-15-439161-7",
+    "link": "https://kdp.amazon.com/en_US/bookshelf",
+    "name": "Cozy Cats & Dogs Vol. 1 (페이퍼백)",
+    "note": "12/20 09:34 KST KDP 출간 제출 · In review · $9.99 · 92p · 8.5×11 · No bleed · Matte · 시리즈 cozy cats & dogs daily life #01(Series ID J529MTBWW95) · ISBN 979-8-15-439161-7 · Title ID MX90BHGT1MS · 내지 4비트 재포장 6.54MB(원본 29.19MB 보존) · Print Previewer 이슈 0건",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "In review"
+   },
+   {
+    "isbn": "979-8-15-441611-2",
+    "link": "https://kdp.amazon.com/en_US/bookshelf",
+    "name": "Cozy Cats & Dogs Vol. 2 (페이퍼백)",
+    "note": "12/20 09:43 KST KDP 출간 제출 · In review · $9.99 · 92p · 8.5×11 · No bleed · Matte · 시리즈 cozy cats & dogs daily life #02 · ISBN 979-8-15-441611-2 · Title ID WZAKXPY85DR · 내지 4비트 재포장 7.25MB(원본 32.83MB 보존) · Print Previewer 이슈 0건",
+    "platform": "Amazon KDP",
+    "price": "$9.99",
+    "sales": 0,
+    "status": "In review"
    }
   ],
   "kenp_pages": 0,
@@ -2991,11 +3011,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-20 09:20 KST",
-  "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영",
+  "as_of": "2026-12-20 09:47 KST",
+  "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-20T09:18:03+09:00"
+  "updated_at": "2026-12-20T09:46:37+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -3223,6 +3243,11 @@
    }
   ],
   "today": [
+   {
+    "time": "09:45",
+    "title": "KDP 주간 등록 — 고양이·강아지 Vol.1·2 In review",
+    "detail": "$9.99 · 92p · 시리즈 cozy cats & dogs daily life #01/#02(신규 J529MTBWW95) · ISBN 979-8-15-439161-7 / 979-8-15-441611-2 · 정산표 44·45행 · 대시보드 3곳 반영"
+   },
    {
     "time": "09:18",
     "title": "09시 점검 — 판매·수익 변화 없음",
@@ -3958,10 +3983,10 @@
   }
  ],
  "summary": {
-  "coloring_in_review": 0,
+  "coloring_in_review": 2,
   "coloring_live": 101,
   "coloring_titles": 122,
-  "coloring_waiting": 21,
+  "coloring_waiting": 19,
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
@@ -3971,7 +3996,7 @@
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-20 (일) 09:20 KST",
-  "next_kdp_items": "12/13 완료 — 아동 5권 The Little Sea Turtle’s Starlight Swim(ASIN B0HV18KZ7T)·유아 3권 Goodnight, Sleepy Bunny(ASIN B0HTKBY9H5) 둘 다 Live(13:18 확인) · 다음 12/20: 유아용 Moo, Woof, Hello! + 아동용 6권 The Little Rainy-Day Mushroom House · 이후 매주 같은 방식으로 유아 3·4·5번 + 아동 7~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번)",
+  "next_kdp_items": "12/13 완료 — 아동 5권 The Little Sea Turtle’s Starlight Swim(ASIN B0HV18KZ7T)·유아 3권 Goodnight, Sleepy Bunny(ASIN B0HTKBY9H5) 둘 다 Live(13:18 확인) · 다음 12/20: 유아용 Moo, Woof, Hello! + 아동용 6권 The Little Rainy-Day Mushroom House · 이후 매주 같은 방식으로 유아 3·4·5번 + 아동 7~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번) · 12/20 완료 — Cozy Cats & Dogs Daily Life Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2) · 다음 12/27(일): Cozy Cats & Dogs Vol.3 + 빵집·디저트가게 Vol.1",
   "pinterest_clicks_24h": 0,
   "pinterest_impressions_24h": 15,
   "storybooks_in_review": 0,
