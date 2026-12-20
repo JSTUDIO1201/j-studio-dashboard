@@ -3376,6 +3376,11 @@
   ],
   "today": [
    {
+    "time": "22:03",
+    "title": "22시 점검 — 판매 0 유지, 핀터레스트 24시간 노출 14",
+    "detail": "KDP Orders 0·KENP 0·$0.00 / Gumroad Views 162·판매 $0·무료 2/ Pinterest 24h 노출 14·클릭 0·저장 0 / YT 구독 0 ·0·0, 28일 11·1.1천·2.7천"
+   },
+   {
     "time": "21:15",
     "title": "21시 점검 — 판매·구독 변동 없음",
     "detail": "KDP units 0·KENP 0·$0.00 · Gumroad views 162·유료 0·무료 2·$0 · Pinterest 24h 노출 16·클릭 0 · YouTube 28일 stories 11 / rocket 1.1천 / kitchen 2.6천, 구독 전부 0"
@@ -3569,11 +3574,6 @@
     "detail": "KDP orders 0·KENP 0·로열티 $0.00 / Gumroad 수익 $0·유료판매 0·무료 샘플 Sales 1 / Pinterest 24시간·30일 카드 모두 '-' → 기존값 유지 / YouTube Studio 본문 미렌더링으로 3채널 지표 못 읽음(기존값 유지)",
     "time": "07:07",
     "title": "07시 점검 — 판매·수익 변화 없음, YouTube Studio 화면 미로딩"
-   },
-   {
-    "detail": "KDP units 0·KENP 0·로열티 $0.00 / Gumroad 조회 115·유료판매 0·무료 2·수익 $0(게시 84·미게시 6) / Pinterest 24시간·30일 카드 모두 '-' 데이터 없음(기존값 유지) / YouTube 3채널 05시 값과 동일(Stories 11·0.3h, 로켓 1.1천·1.2h, 주방 2.5천·3.5h)",
-    "time": "06:07",
-    "title": "06시 점검 — KDP·Gumroad 신규 판매 없음"
    }
   ]
  },
@@ -4498,7 +4498,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(12/20 21:15, 내 채널 J STUDIO Stories) · 28일 조회 11 · 시청 0.3h · 구독 0 · 48시간 0 · 누적·노출 카드는 화면에 없음(기존값 유지)",
+     "note": "YouTube Studio(12/20 22:02, 내 채널 J STUDIO Stories) · 28일 조회 11 · 시청 0.3h · 구독 0 · 누적·노출·48시간 카드 화면에 없음(기존값 유지)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4759,7 +4759,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(12/20 21:15, 내 채널 오늘의 로켓특가) · 28일 조회 화면 1.1천 축약이라 기존 정밀값 1139 유지 · 시청 1.2h · 구독 0 · 48시간 36 · 12/20 영상 29회(평균 조회율 53%) · 노출 카드 화면에 없음(기존값 유지)",
+     "note": "YouTube Studio(12/20 22:02, 내 채널 오늘의 로켓특가) · 28일 조회 화면 1.1천 축약이라 기존 정밀값 1139 유지 · 시청 1.2h · 구독 0 · 48시간 카드 없음(기존값 유지) · 인기 콘텐츠 29·7회",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4987,7 +4987,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(12/20 21:15, 내 채널 주방살림 픽) · 28일 조회 화면 2.6천 축약이라 기존 정밀값 2680 유지 · 시청 3.7h · 구독 0 · 48시간 191 · 12/20 영상 62회 · 노출 카드 화면에 없음(기존값 유지)",
+     "note": "YouTube Studio(12/20 22:02, 내 채널 주방살림 픽) · 28일 조회 화면 2.7천 축약이라 기존 정밀값 2680 유지 · 시청 3.7h · 구독 0 · 48시간 카드 없음(기존값 유지) · 인기 콘텐츠 144·129회",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
