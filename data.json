@@ -1506,7 +1506,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad 대시보드(2026-12-20 15:00 KST) · Balance $0 · Total earnings $0 · Last 7 days $0 · Last 28 days $0 · 'You're at $0 in sales so far.' · 최근 판매는 12/1 무료 샘플 1건($0) · Products Status 합산 Published 144·Unpublished 6·Suspended 0(사이트 표시, data.json products 배열은 110)",
+  "note": "Gumroad(12/20 16:10) · Balance $0 · Total $0 · Last7 $0 · Last28 $0 · Views 151(Analytics 11/19~12/19) · 무료 2 · 사이트 게시 100· 미게시 6· 중지 0",
   "paid_sales": 0,
   "products": [
    {
@@ -2721,8 +2721,8 @@
    }
   ],
   "products_count": 110,
-  "revenue_usd": 0.0,
-  "views": 145
+  "revenue_usd": 0,
+  "views": 151
  },
  "instagram": {
   "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
@@ -3137,25 +3137,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports Dashboard(2026-12-20 15:00 KST) · Today·Yesterday·This month 모두 Orders 0 · KENP 0 Pages · Estimated royalties $0.00 · 'You have no sales to report.' · Top royalty sources / Top marketplaces (December) = No data",
-  "royalty_usd": 0.0,
+  "reports_note": "KDP Reports(12/20 16:10, This month) · Orders 0 · KENP 0 · $0.00 · 'You have no sales to report.'",
+  "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~5권 Live · 6권 The Little Rainy-Day Mushroom House In review(12/20 09:52, A1KD4CSATXFCPE, 시리즈 Book 6) · 7~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1권 Moo, Woof, Hello! In review(12/20 09:59, A3ILWIW8FTFM4Y, 시리즈 Book 1) · 2·4·5권 KDP 대기.",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-20 15:00 KST",
+  "as_of": "2026-12-20 16:12 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영 · 12/20 09:52~09:59 KDP 동화책 2권 제출(In review: 아동 6권 A1KD4CSATXFCPE · 유아 1권 A3ILWIW8FTFM4Y) 반영 · 12/20 09:38 컬러링북 회차 Baby Garden & Backyard Friends(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-20T15:06:10+09:00"
+  "updated_at": "2026-12-20T16:12:38+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring / Baby Zoo Friends · Coloring / Cozy Farm & Barnyard Friends · Coloring / Printable Coloring Pages · Cozy Forest (아마존 페이퍼백 3핀) / Cozy Train Station & Winter Express · Coloring / Baby's Bath Time & Bedtime · Coloring / Cozy Toy Workshop · Coloring / Cozy Art Studio & Craft Room · Coloring / Baby Garden & Backyard Friends · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 0,
-  "impressions_24h": 13,
-  "note": "Pinterest 분석(2026-12-20 15:00 KST, 기간 '지난 24시간' 12/19~12/20) · 노출 13 · 핀 클릭 0 · 저장 0 · 아웃바운드 0 · 참여도 0 · 총 독자·참여 독자는 '-' 표시 · 프로필 총 핀 수 화면 미표시(기존 117 유지)",
+  "impressions_24h": 15,
+  "note": "Pinterest(12/20 16:10, 지난 24시간) · 노출 15 · 핀 클릭 0 · 저장 0 · 아웃바운드 0 · 참여 0 · 총 핀 수 화면 미표시(117 유지)",
   "outbound_clicks_24h": 0,
   "pins": 117,
   "saves_24h": 0
@@ -3376,6 +3376,11 @@
   ],
   "today": [
    {
+    "time": "16:12",
+    "title": "16시 점검 — 네 곳 숫자 그대로, Pinterest 노출 13→15",
+    "detail": "KDP 0건·$0 / Gumroad 방문 151· 무료 2 · 매출 $0 / Pinterest 24h 노출 15· 클릭 0 / YT Stores 28일 11· 로켓 1110· 주방 2552"
+   },
+   {
     "time": "15:06",
     "title": "15시 점검 — 판매·구독 변화 없음",
     "detail": "KDP Today/어제/이번 달 모두 0 units·$0 · Gumroad $0·유료 0 · Pinterest 24h 노출 13 · 30일 노출 1,091"
@@ -3569,16 +3574,11 @@
     "detail": "KDP units 0·KENP 0·로열티 $0.00 · Gumroad 매출 $0 · Pinterest 24시간 노출 32·참여 0 · YT Stories 11/0.3h·로켓 1,103/1.2h·주방 2,545/3.5h",
     "time": "01:09",
     "title": "01시 점검 — 네 사이트 숫자 그대로, 유료 판매 0"
-   },
-   {
-    "detail": "KDP orders 0·KENP 0·$0.00 / Gumroad 유료 0·$0 / Pinterest 24시간 노출 33·저장 0 / YouTube stories 전체 11·rocket 1,103(노출 131)·kitchen 2,545(노출 413) · 구독자 모두 0",
-    "time": "00:07",
-    "title": "00시 점검 — 판매·구독 변동 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-20 15:00 KST",
+  "as_of": "2026-12-20 16:12 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -4118,22 +4118,22 @@
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0.0,
-  "gumroad_views": 145,
-  "kdp_royalty_usd": 0.0,
+  "gumroad_revenue_usd": 0,
+  "gumroad_views": 151,
+  "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-27 (일) 09:20 KST",
   "next_kdp_items": "12/20 완료 — 아동 6권 The Little Rainy-Day Mushroom House(A1KD4CSATXFCPE)·유아 1권 Moo, Woof, Hello!(A3ILWIW8FTFM4Y) 둘 다 In review · 다음 12/27: 유아용 Where Is the Red Ball? + 아동용 7권 The Starlight Cloud Train · 이후 매주 같은 방식으로 유아 4·5번 + 아동 8~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번) · 12/20 완료 — Cozy Cats & Dogs Daily Life Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2) · 다음 12/27(일): Cozy Cats & Dogs Vol.3 + 빵집·디저트가게 Vol.1 · Baby Garden & Backyard Friends Vol.1~3 (2027-05월 이후 대기열, KDP 52~54번)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 13,
+  "pinterest_impressions_24h": 15,
   "storybooks_in_review": 2,
   "storybooks_live": 6,
   "storybooks_total": 25,
   "storybooks_waiting": 17
  },
  "youtube": {
-  "as_of": "2026-12-20 15:00 KST",
+  "as_of": "2026-12-20 16:12 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -4498,7 +4498,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-20 15:00 KST · 내 채널 J STUDIO Stories 확인) · 구독자 0 · 28일 조회 11 · 시청 0.3h · 28일 노출 87 · 전체 기간 카드 화면 미표시(기존 누적 19 유지) · 수익 창출 시작 전",
+     "note": "YouTube Studio(12/20 16:11, 내 채널 J STUDIO Stories) · 28일(11.21~12.18) 조회 11 · 시청 0.3h · 노출 87 · CTR 3.5% · 구독 0",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4759,7 +4759,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-20 15:00 KST · 내 채널 오늘의 로켓특가 확인) · 구독자 0 · 28일 조회 1,110(고급 모드 합계) · 시청 1.2h · 28일 노출 141 · 수익 창출 시작 전",
+     "note": "YouTube Studio(12/20 16:11, 내 채널 오늘의 로켓특가) · 누적 1110 · 28일 1110 · 시청 1.2h · 노출 141 · CTR 0.5% · 구독 0",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4987,7 +4987,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-20 15:00 KST · 내 채널 주방살림 픽 확인) · 구독자 0 · 28일 조회 2,552(고급 모드 합계) · 시청 3.6h · 28일 노출 424 · 수익 창출 시작 전",
+     "note": "YouTube Studio(12/20 16:11, 내 채널 주방살림 픽) · 누적 2552 · 28일 2552 · 시청 3.6h · 노출 424 · 구독 0",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
