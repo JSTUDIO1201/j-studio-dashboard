@@ -2722,7 +2722,7 @@
   ],
   "products_count": 110,
   "revenue_usd": 0,
-  "views": 140
+  "views": 145
  },
  "instagram": {
   "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
@@ -3143,11 +3143,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-20 10:45 KST",
+  "as_of": "2026-12-20 11:00 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영 · 12/20 09:52~09:59 KDP 동화책 2권 제출(In review: 아동 6권 A1KD4CSATXFCPE · 유아 1권 A3ILWIW8FTFM4Y) 반영 · 12/20 09:38 컬러링북 회차 Baby Garden & Backyard Friends(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-20T10:45:14+09:00"
+  "updated_at": "2026-12-20T11:07:25+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -3588,7 +3588,7 @@
   ]
  },
  "settlement": {
-  "as_of": "2026-12-20 10:27 KST",
+  "as_of": "2026-12-20 11:00 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -4129,7 +4129,7 @@
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
   "gumroad_revenue_usd": 0,
-  "gumroad_views": 140,
+  "gumroad_views": 145,
   "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
@@ -4143,7 +4143,7 @@
   "storybooks_waiting": 17
  },
  "youtube": {
-  "as_of": "2026-12-20 10:27 KST",
+  "as_of": "2026-12-20 11:00 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -4950,7 +4950,7 @@
       "date": "2026-12-20",
       "title": "12/20 겨울 세탁실 쟁여템 5종｜섬유유연제·섬유스프레이·배수관세정제·캡슐세제·옷걸이 최대 76% #shorts #로켓특가 #쿠팡특가",
       "status": "공개",
-      "views": 18
+      "views": 21
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -5165,7 +5165,8 @@
       "url": "https://youtube.com/shorts/inJHqWIEUo4",
       "video_id": "inJHqWIEUo4",
       "views": 128,
-      "avg_view_pct": 39
+      "avg_view_pct": 39,
+      "avg_view_rate": "42%"
      },
      {
       "published": "2026-12-20",
@@ -5196,7 +5197,8 @@
      {
       "title": "겨울 보온 텀블러 4종 비교",
       "published": "2026-12-24",
-      "views": 0
+      "views": 0,
+      "status": "예약"
      }
     ],
     "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
