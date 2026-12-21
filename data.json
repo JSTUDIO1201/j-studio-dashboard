@@ -1506,7 +1506,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(12/21 11:01 KST, Analytics 2026-11-20~12-20) · 조회 162 · Sales 1(무료 상품 FREE Cozy Rooms Sample Pack) · 무료 다운로드 2 · Total earnings $0 · 상품 Published 100 + Unpublished 6(화면 합산) · 유료만 집계한 값은 화면에 없음",
+  "note": "Gumroad(12/21 12:01 KST, Analytics 2026-11-20~12-20): 조회 162 · Sales 표시 1(무료 상품 FREE Cozy Rooms Sample Pack, Total $0) → 유료 0 · 무료 다운로드 2 · Total earnings $0 · 상품 106개(게시 100·비공개 6)",
   "paid_sales": 0,
   "products": [
    {
@@ -3137,25 +3137,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/21 10:59 KST, kdpreports Dashboard) · 기간 'This month'(December) · Processed orders 0 · KENP 0 pages · Estimated royalties $0.00 · 'You have no sales to report' · Bookshelf 제목 16개(Live 15 · In review 1 Cozy Cats & Dogs Daily Life Vol.1 페이퍼백 · Draft 0)",
+  "reports_note": "KDP Reports(12/21 11:59 KST, This month=December): Processed orders 0 · KENP 0 pages · 예상 로열티 $0.00 · 'You have no sales to report.' · Bookshelf 16권(Live 15 · In review 1 Cozy Cats & Dogs Daily Life Vol.1 페이퍼백 · Draft 0)",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~5권 Live · 6권 The Little Rainy-Day Mushroom House In review(12/20 09:52, A1KD4CSATXFCPE, 시리즈 Book 6) · 7~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1권 Moo, Woof, Hello! In review(12/20 09:59, A3ILWIW8FTFM4Y, 시리즈 Book 1) · 2·4·5권 KDP 대기.",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-21 11:00 KST",
+  "as_of": "2026-12-21 12:00 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영 · 12/20 09:52~09:59 KDP 동화책 2권 제출(In review: 아동 6권 A1KD4CSATXFCPE · 유아 1권 A3ILWIW8FTFM4Y) 반영 · 12/20 09:38 컬러링북 회차 Baby Garden & Backyard Friends(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-21T11:19:45+09:00"
+  "updated_at": "2026-12-21T12:33:08+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring / Baby Zoo Friends · Coloring / Cozy Farm & Barnyard Friends · Coloring / Printable Coloring Pages · Cozy Forest (아마존 페이퍼백 3핀) / Cozy Train Station & Winter Express · Coloring / Baby's Bath Time & Bedtime · Coloring / Cozy Toy Workshop · Coloring / Cozy Art Studio & Craft Room · Coloring / Baby Garden & Backyard Friends · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 0,
-  "impressions_24h": 11,
-  "note": "Pinterest Analytics(12/21 11:03 KST) · 지난 24시간(12/20~12/21) 전체 성과 카드 노출·저장·아웃바운드 클릭·참여·총 독자 모두 '-' · 핀 클릭 카드 없음 · 총 핀 수 화면 미표시(기존값 유지) · 참고 그래프 합계 24시간 노출 15 · 7일 199 · 30일 1,127",
+  "impressions_24h": 15,
+  "note": "Pinterest Analytics(12/21 12:04 KST, @JSTUDIO1201): 지난 24시간(12/20~12/21) 노출 15 · 저장 0 · 아웃바운드 클릭 0 · 핀 클릭 0 · 참여 0 · 총 독자 카드 '—'(24시간 범위는 독자 지표 미제공) · 총 핀 수 화면 미표시(기존값 유지) · 참고 7일 노출 200 · 30일 노출 1,059",
   "outbound_clicks_24h": 0,
   "pins": 117,
   "saves_24h": 0
@@ -3376,6 +3376,11 @@
   ],
   "today": [
    {
+    "time": "12:33",
+    "title": "12시 점검 — 판매·수익 변화 없음",
+    "detail": "KDP 0 units·0 KENP·$0 / Gumroad 조회 162·유료 0·무료 2 / Pinterest 24시간 노출 15(11→15) / YouTube 구독 전부 0·28일 조회 stories 11·rocket 1.1천·kitchen 2.6천"
+   },
+   {
     "time": "11:19",
     "title": "11시 점검 — 판매·수익 변화 없음, YouTube Studio 빈 화면으로 3채널 지표 못 읽음",
     "detail": "KDP 0 units·0 KENP·$0.00(Bookshelf 16권 Live 15·In review 1) · Gumroad 조회 162·유료 0·무료 2·$0(게시 100/비공개 6) · Pinterest 24시간 카드 전부 '-' · YouTube Studio 2회 시도 모두 빈 화면 → 기존값 유지"
@@ -3569,16 +3574,11 @@
     "detail": "KDP Units 0·KENP 0·$0.00(Live 12) · Gumroad Views 136·유료 0·무료 2·$0 · Pinterest 24h 노출 17·클릭 0·저장 0 · YT Stories 11/0.3h·로켓 1,110/1.2h·주방 2,552/3.6h",
     "time": "21:07",
     "title": "21시 점검 — 네 사이트 모두 숫자 변화 없음"
-   },
-   {
-    "detail": "KDP Units 0·KENP 0·$0.00(Live 12) · Gumroad Views 136·유료 0·무료 2·$0 · Pinterest 24h 노출 17·클릭 0·저장 0 · YT Stories 11/0.3h·로켓 1,110/1.2h·주방 2.6천/3.6h",
-    "time": "20:15",
-    "title": "20시 점검 — 네 사이트 모두 숫자 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-21 11:00 KST",
+  "as_of": "2026-12-21 12:00 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -4126,14 +4126,14 @@
   "next_kdp_date": "2026-12-27 (일) 09:20 KST",
   "next_kdp_items": "12/20 완료 — 아동 6권 The Little Rainy-Day Mushroom House(A1KD4CSATXFCPE)·유아 1권 Moo, Woof, Hello!(A3ILWIW8FTFM4Y) 둘 다 In review · 다음 12/27: 유아용 Where Is the Red Ball? + 아동용 7권 The Starlight Cloud Train · 이후 매주 같은 방식으로 유아 4·5번 + 아동 8~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번) · 12/20 완료 — Cozy Cats & Dogs Daily Life Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2) · 다음 12/27(일): Cozy Cats & Dogs Vol.3 + 빵집·디저트가게 Vol.1 · Baby Garden & Backyard Friends Vol.1~3 (2027-05월 이후 대기열, KDP 52~54번)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 11,
+  "pinterest_impressions_24h": 15,
   "storybooks_in_review": 2,
   "storybooks_live": 6,
   "storybooks_total": 25,
   "storybooks_waiting": 17
  },
  "youtube": {
-  "as_of": "2026-12-21 11:00 KST",
+  "as_of": "2026-12-21 12:00 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -4498,7 +4498,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/21 10:06~10:16 KST Studio 실측, 채널 전환 클릭·내 채널 확인) · 구독자 0 · 28일 노출 91 · 28일 조회·누적·시청 시간 카드 이번 회차 확정 전사 못 함(기존값 유지) · 예상 수익 카드 없음 · YPP 가입 전",
+     "note": "J STUDIO Stories(12/21 12:06~12:12 KST Studio 실측, 채널 전환 클릭·'내 채널' 확인) · 구독자 0 · 28일 조회 11 · 시청 0.3h · 28일 노출 카드 없음(기존값 유지) · 예상 수익 카드 없음 · YPP 가입 전",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4768,7 +4768,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/21 10:15~10:32 KST Studio 실측, 채널 전환 클릭·내 채널 확인) · 구독자 0 · 28일 조회·누적·시청 시간·노출 카드 이번 회차 확정 전사 못 함(기존값 유지) · 12/21 쇼츠 신규 공개(조회 4) · 예상 수익 카드 없음 · YPP 가입 전",
+     "note": "오늘의 로켓특가(12/21 12:13~12:22 KST Studio 실측, 채널 전환 클릭·'내 채널' 확인) · 구독자 0 · 28일 조회 1.1천(정밀값 유지 1,139) · 시청 1.2h · 28일 노출 카드 없음(기존값 유지) · 12/21 쇼츠 공개분 조회 4 · YPP 미가입(유효 Shorts 조회 135/300만)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4907,7 +4907,8 @@
       "published": "2026-12-15",
       "status": "공개",
       "title": "12/15 한파 대비 겨울 보온 5종｜극세사 담요·털러그·전기요·단열커튼·털슬리퍼 최대 76% #shorts #로켓특가 #쿠팡특가",
-      "views": 12
+      "views": 12,
+      "video_id": "-SdVppfCD3E"
      },
      {
       "date": "2026-12-16",
@@ -4915,7 +4916,8 @@
       "published": "2026-12-16",
       "status": "공개",
       "title": "12/16 직장인 도시락 준비 5종｜보온도시락·런치백·밀폐용기·수저세트·텀블러 최대 50%",
-      "views": 7
+      "views": 7,
+      "video_id": "btiTFKIlfxU"
      },
      {
       "date": "2026-12-17",
@@ -4923,7 +4925,8 @@
       "published": "2026-12-17",
       "status": "공개",
       "title": "12/17 겨울 집콕 간식·음료 5종｜뉴케어·코카콜라·누룽지·토레타·아이스크림 최대 56% #shorts #로켓특가 #쿠팡특가",
-      "views": 3
+      "views": 3,
+      "video_id": "NsCMrkOIoLg"
      },
      {
       "avg_view_pct": 330.1,
@@ -4933,7 +4936,8 @@
       "status": "공개",
       "title": "12/18 한파 출근길 방한 5종｜발열조끼·바라클라바·방한마스크·기모팬츠·맨투맨 최대 85%",
       "views": 13,
-      "published": "2026-12-18"
+      "published": "2026-12-18",
+      "video_id": "7gACsugHSKQ"
      },
      {
       "avg_view_pct": 95.6,
@@ -4944,7 +4948,8 @@
       "status": "공개",
       "subject": "화장지·크린백·수세미·니트릴장갑·바디워시 최대 59%",
       "title": "12/19 겨울 집안 소모품 5종｜화장지·크린백·수세미·니트릴장갑·바디워시 최대 59% #shorts #로켓특가 #쿠팡특가",
-      "views": 7
+      "views": 7,
+      "video_id": "NZJ8JRM8xMY"
      },
      {
       "avg_view_rate": 53.1,
@@ -4955,12 +4960,14 @@
       "views": 33,
       "avg_view_pct": 53,
       "published": "2026-12-20",
-      "retention": "53.1%"
+      "retention": "53.1%",
+      "video_id": "LuBD4KoEIso"
      },
      {
       "date": "2026-12-21",
       "title": "12/21 겨울 간편 먹거리 5종｜반숙란·도시락김·뚝배기불고기·아몬드브리즈·스프라이트 제로 최대 55% #shorts #로켓특가 #쿠팡특가",
-      "views": 4
+      "views": 4,
+      "video_id": "5J0w-NX_pUg"
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -5005,7 +5012,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/21 10:33~10:45 KST Studio 실측, 채널 전환 클릭·내 채널 확인) · 구독자 0 · 전체 기간 2.6천(12/6~12/19) · 28일 조회 2,680 · 시청 3.7h · 28일 노출 442(클릭률 1.8%) · 예상 수익 카드 없음 · YPP 미가입(자격: 구독자 0/500 · 유효 Shorts 조회 478/300만)",
+     "note": "주방살림 픽(12/21 12:23~12:31 KST Studio 실측, 채널 전환 클릭·'내 채널' 확인) · 구독자 0 · 28일 조회 2.6천(정밀값 유지 2,680) · 시청 3.7h · 28일 노출 카드 없음(기존값 유지) · YPP 미가입 · 최신 쇼츠(밥솥·전기포트) 조회 162·평균 조회율 60.0%",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -5189,7 +5196,8 @@
       "status": "공개",
       "title": "밥솥·전기포트 자리 정리 4종 | 6.5만원이면 조리대 끝 #shorts #주방꿀템 #정리정돈",
       "views": 162,
-      "note": "12/21 06:07 Studio 콘텐츠 목록 162회"
+      "note": "12/21 06:07 Studio 콘텐츠 목록 162회",
+      "video_id": "mHF9wKwByNc"
      },
      {
       "date": "2026-12-21",
@@ -5218,13 +5226,15 @@
       "published": "2026-12-24",
       "status": "예약",
       "title": "겨울 보온 텀블러 4종 비교",
-      "views": 0
+      "views": 0,
+      "video_id": "TMA6raqJemY"
      },
      {
       "date": "2026-12-25",
       "status": "예약",
       "title": "냉장고 자석 수납 4종",
-      "views": 0
+      "views": 0,
+      "video_id": "PBx7PGAKAyU"
      }
     ],
     "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
