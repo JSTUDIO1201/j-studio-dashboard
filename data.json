@@ -188,13 +188,13 @@
   },
   {
    "isbn": "979-8-15-441611-2",
-   "link": "https://kdp.amazon.com/en_US/bookshelf",
+   "link": "https://www.amazon.com/dp/B0HWZNW92Z",
    "name": "Cozy Cats & Dogs Vol. 2 (페이퍼백)",
-   "note": "12/20 09:43 KST KDP 출간 제출 · In review · $9.99 · 92p · 8.5×11 · No bleed · Matte · 시리즈 cozy cats & dogs daily life #02 · ISBN 979-8-15-441611-2 · Title ID WZAKXPY85DR · 내지 4비트 재포장 7.25MB(원본 32.83MB 보존) · Print Previewer 이슈 0건",
+   "note": "12/20 09:43 KST KDP 출간 제출 → Live(2026-12-22 03:11 KDP Bookshelf 확인 · Submitted December 20, 2026 · ASIN B0HWZNW92Z) · $9.99 · 92p · 8.5×11 · No bleed · Matte · 시리즈 cozy cats & dogs daily life #02 · ISBN 979-8-15-441611-2 · Title ID WZAKXPY85DR · 내지 4비트 재포장 7.25MB(원본 32.83MB 보존) · Print Previewer 이슈 0건",
    "platform": "Amazon KDP",
    "price": "$9.99",
    "sales": 0,
-   "status": "In review"
+   "status": "Live"
   },
   {
    "isbn": "발급 예정",
@@ -2842,7 +2842,7 @@
    }
   ],
   "products_count": 115,
-  "revenue_usd": 0.0,
+  "revenue_usd": 0,
   "views": 170
  },
  "instagram": {
@@ -3237,13 +3237,13 @@
    },
    {
     "isbn": "979-8-15-441611-2",
-    "link": "https://kdp.amazon.com/en_US/bookshelf",
+    "link": "https://www.amazon.com/dp/B0HWZNW92Z",
     "name": "Cozy Cats & Dogs Vol. 2 (페이퍼백)",
-    "note": "12/20 09:43 KST KDP 출간 제출 · In review · $9.99 · 92p · 8.5×11 · No bleed · Matte · 시리즈 cozy cats & dogs daily life #02 · ISBN 979-8-15-441611-2 · Title ID WZAKXPY85DR · 내지 4비트 재포장 7.25MB(원본 32.83MB 보존) · Print Previewer 이슈 0건",
+    "note": "12/20 09:43 KST KDP 출간 제출 → Live(2026-12-22 03:11 KDP Bookshelf 확인 · Submitted December 20, 2026 · ASIN B0HWZNW92Z) · $9.99 · 92p · 8.5×11 · No bleed · Matte · 시리즈 cozy cats & dogs daily life #02 · ISBN 979-8-15-441611-2 · Title ID WZAKXPY85DR · 내지 4비트 재포장 7.25MB(원본 32.83MB 보존) · Print Previewer 이슈 0건",
     "platform": "Amazon KDP",
     "price": "$9.99",
     "sales": 0,
-    "status": "In review"
+    "status": "Live"
    },
    {
     "isbn": "발급 예정",
@@ -3269,17 +3269,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(2026-12-22 03:00 KST 확인, This month): 거래 0 · KENP 0 · 예상 로열티 $0.00 · 'You have no sales to report' 표시. Top royalty sources/marketplaces(December) 모두 No data. Bookshelf 16권 중 Live 15 · In review 1.",
-  "royalty_usd": 0.0,
-  "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~5권 Live · 6권 The Little Rainy-Day Mushroom House In review(12/20 09:52, A1KD4CSATXFCPE, 시리즈 Book 6) · 7~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1권 Moo, Woof, Hello! In review(12/20 09:59, A3ILWIW8FTFM4Y, 시리즈 Book 1) · 2·4·5권 KDP 대기.",
+  "reports_note": "KDP Reports(2026-12-22 03:00 KST 확인, This month): 거래 0 · KENP 0 · 예상 로열티 $0.00 · 'You have no sales to report' 표시. Top royalty sources/marketplaces(December) 모두 No data. Bookshelf 16권 중 Live 15 · In review 1 (Cozy Cats & Dogs Vol.1 만 남음).",
+  "royalty_usd": 0,
+  "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~7권 Live · 6권 The Little Rainy-Day Mushroom House Live(12/22 03:11 확인, ASIN B0HWZQBDGY, 시리즈 Book 6) · 7~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1권 Moo, Woof, Hello! Live(12/22 03:11 확인, ASIN B0HWZJM2R1, 시리즈 Book 1) · 2·4·5권 KDP 대기.",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-22 03:06 KST",
+  "as_of": "2026-12-22 03:11 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영 · 12/20 09:52~09:59 KDP 동화책 2권 제출(In review: 아동 6권 A1KD4CSATXFCPE · 유아 1권 A3ILWIW8FTFM4Y) 반영 · 12/20 09:38 컬러링북 회차 Baby Garden & Backyard Friends(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/21 12:30 컬러링북 회차 Magic Circus & Carnival Parade(4~7세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-22T03:06:04+09:00"
+  "updated_at": "2026-12-22T03:16:51+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -3904,17 +3904,17 @@
    "concept": "비 오는 날 길을 잃은 개구리가 찾은 버섯집",
    "format": "Kindle eBook · 16p",
    "kenp": 0,
-   "link": "https://kdp.amazon.com/en_US/bookshelf",
-   "note": "시리즈 j studio picture book series Book 6 연결 확인 · 12/20 09:52 KDP 제출 → In review · 카테고리 3(Animals > More Animals > Frogs & Toads / Literature & Fiction > Bedtime & Dreaming / Science, Nature & How It Works > Nature > Weather > Fiction) · Reading age 2–7 · Previewer 0 spelling / 0 image",
+   "link": "https://www.amazon.com/dp/B0HWZQBDGY",
+   "note": "시리즈 j studio picture book series Book 6 연결 확인 · 12/20 09:52 KDP 제출 → In review · 카테고리 3(Animals > More Animals > Frogs & Toads / Literature & Fiction > Bedtime & Dreaming / Science, Nature & How It Works > Nature > Weather > Fiction) · Reading age 2–7 · Previewer 0 spelling / 0 image · Live(12/22 03:11 Bookshelf 확인 · ASIN B0HWZQBDGY · Submitted December 20, 2026 · KDP Select 등록)",
    "price_usd": 3.99,
    "reg_date": "2026-12-20",
    "royalty_pct": 70,
    "royalty_per_copy_usd": 2.35,
    "sales": 0,
-   "status": "심사 중",
-   "status_label": "12/20 09:52 제출 · In review (A1KD4CSATXFCPE · Book 6)",
+   "status": "Live",
+   "status_label": "Live · 판매 중 (12/22 03:11 KDP Bookshelf 확인)",
    "title": "The Little Rainy-Day Mushroom House",
-   "title_id": "A1KD4CSATXFCPE",
+   "title_id": "B0HWZQBDGY",
    "vol": 6
   },
   {
@@ -4146,8 +4146,8 @@
    "format": "Kindle eBook · 12p · Ages 1–3",
    "gumroad": "",
    "kenp": 0,
-   "link": "https://kdp.amazon.com/en_US/bookshelf",
-   "note": "검로드 판매중지(2026-12-11, KDP Select 독점 준수) → KDP 전자책 제출 대기 · 주간 한도 해제 12/13 09:00 KST · 12/20 09:59 KDP 등록 완료(In review, Title ID A3ILWIW8FTFM4Y · 시리즈 First Words & Toddler Stories(PXDS0EHADFC) Book 1 — Edit book order로 #4→1 확정 · 일반 EPUB(QR판 없음) 업로드)",
+   "link": "https://www.amazon.com/dp/B0HWZJM2R1",
+   "note": "검로드 판매중지(2026-12-11, KDP Select 독점 준수) → KDP 전자책 제출 대기 · 주간 한도 해제 12/13 09:00 KST · 12/20 09:59 KDP 등록 완료(In review, Title ID A3ILWIW8FTFM4Y · 시리즈 First Words & Toddler Stories(PXDS0EHADFC) Book 1 — Edit book order로 #4→1 확정 · 일반 EPUB(QR판 없음) 업로드) · Live(12/22 03:11 Bookshelf 확인 · ASIN B0HWZJM2R1 · Submitted December 20, 2026 · KDP Select 등록)",
    "pinterest_pin": "https://kr.pinterest.com/pin/678917712626246590/",
    "price_usd": 3.99,
    "reg_date": "2026-12-20",
@@ -4155,10 +4155,10 @@
    "royalty_per_copy_usd": 2.35,
    "sales": 0,
    "series": "First Words & Toddler Stories (Ages 1–3)",
-   "status": "심사 중",
-   "status_label": "12/20 09:59 제출 · In review (A3ILWIW8FTFM4Y · Book 1)",
+   "status": "Live",
+   "status_label": "Live · 판매 중 (12/22 03:11 KDP Bookshelf 확인)",
    "title": "Moo, Woof, Hello!",
-   "title_id": "A3ILWIW8FTFM4Y",
+   "title_id": "B0HWZJM2R1",
    "vol": 21
   },
   {
@@ -4243,24 +4243,24 @@
   }
  ],
  "summary": {
-  "coloring_in_review": 2,
-  "coloring_live": 111,
+  "coloring_in_review": 1,
+  "coloring_live": 112,
   "coloring_titles": 134,
   "coloring_waiting": 21,
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0.0,
+  "gumroad_revenue_usd": 0,
   "gumroad_views": 170,
-  "kdp_royalty_usd": 0.0,
+  "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-27 (일) 09:20 KST",
-  "next_kdp_items": "12/20 완료 — 아동 6권 The Little Rainy-Day Mushroom House(A1KD4CSATXFCPE)·유아 1권 Moo, Woof, Hello!(A3ILWIW8FTFM4Y) 둘 다 In review · 다음 12/27: 유아용 Where Is the Red Ball? + 아동용 7권 The Starlight Cloud Train · 이후 매주 같은 방식으로 유아 4·5번 + 아동 8~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번) · 12/20 완료 — Cozy Cats & Dogs Daily Life Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2) · 다음 12/27(일): Cozy Cats & Dogs Vol.3 + 빵집·디저트가게 Vol.1 · Baby Garden & Backyard Friends Vol.1~3 (2027-05월 이후 대기열, KDP 52~54번) · Magic Circus & Carnival Parade Vol.1~3 (KDP 등록 대기열 추가 예정 · 4비트 업로드본 준비됨)",
+  "next_kdp_items": "12/20 완료 — 아동 6권 The Little Rainy-Day Mushroom House(B0HWZQBDGY)·유아 1권 Moo, Woof, Hello!(B0HWZJM2R1) 둘 다 Live(12/22 03:11 확인) · 다음 12/27: 유아용 Where Is the Red Ball? + 아동용 7권 The Starlight Cloud Train · 이후 매주 같은 방식으로 유아 4·5번 + 아동 8~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번) · 12/20 완료 — Cozy Cats & Dogs Daily Life Vol.1(In review)·Vol.2(Live, ASIN B0HWZNW92Z)(ISBN 979-8-15-439161-7 / 979-8-15-441611-2) · 다음 12/27(일): Cozy Cats & Dogs Vol.3 + 빵집·디저트가게 Vol.1 · Baby Garden & Backyard Friends Vol.1~3 (2027-05월 이후 대기열, KDP 52~54번) · Magic Circus & Carnival Parade Vol.1~3 (KDP 등록 대기열 추가 예정 · 4비트 업로드본 준비됨)",
   "pinterest_clicks_24h": 0,
   "pinterest_impressions_24h": 26,
-  "storybooks_in_review": 2,
-  "storybooks_live": 6,
+  "storybooks_in_review": 0,
+  "storybooks_live": 8,
   "storybooks_total": 25,
   "storybooks_waiting": 17
  },
@@ -5326,7 +5326,7 @@
       "views": 129
      },
      {
-      "avg_view_pct": 60.0,
+      "avg_view_pct": 60,
       "date": "2026-12-20",
       "likes": 0,
       "note": "12/21 13:08 Studio 콘텐츠 목록 조회 162 · 평균 조회율 60.0% · 좋아요 0",
