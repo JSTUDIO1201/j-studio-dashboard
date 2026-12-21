@@ -1572,7 +1572,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(12/21 13:01 KST, Analytics 2026-11-21~12-21): 조회 163 · Sales 표시 1(무료 상품 FREE Cozy Rooms Sample Pack, Total $0) → 유료 0 · 무료 다운로드 2 · Total earnings $0 · 상품 111개(게시 104·비공개 7) · 12/21 새 게시 4종(Magic Circus & Carnival Parade Vol.1-3 · The Night Circus Lights · The Carnival Parade · The Great Big Top)",
+  "note": "Gumroad(12/21 14:02 KST, Analytics 2026-11-20~12-20): 조회 165 · Sales 표시 1(무료 상품 Cozy Rooms Sample Pack, Total $0) → 유료 0 · 무료 다운로드 2 · Total earnings $0 · 상품 목록 111개(Published 111·Unpublished 0) — 기존 products_count 115 는 배열 길이 기준이라 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -2789,61 +2789,61 @@
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/magic-circus-vol1",
     "name": "The Great Big Top Vol. 1",
+    "note": "48p PDF 11.5MB · 4~7세 매직 서커스 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/21 공개 · 상품 ID jjanvx",
     "platform": "Gumroad",
     "price": "$4.99",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "48p PDF 11.5MB · 4~7세 매직 서커스 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/21 공개 · 상품 ID jjanvx"
+    "views": 0
    },
    {
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/magic-circus-vol2",
     "name": "The Carnival Parade Vol. 2",
+    "note": "48p PDF 11.7MB · 4~7세 카니발 퍼레이드 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/21 공개 · 상품 ID odhpln",
     "platform": "Gumroad",
     "price": "$4.99",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "48p PDF 11.7MB · 4~7세 카니발 퍼레이드 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/21 공개 · 상품 ID odhpln"
+    "views": 0
    },
    {
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/magic-circus-vol3",
     "name": "The Night Circus Lights Vol. 3",
+    "note": "48p PDF 11.9MB · 4~7세 나이트 서커스 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/21 공개 · 상품 ID cqszdg",
     "platform": "Gumroad",
     "price": "$4.99",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "48p PDF 11.9MB · 4~7세 나이트 서커스 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/21 공개 · 상품 ID cqszdg"
+    "views": 0
    },
    {
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/magic-circus-bundle",
     "name": "Magic Circus & Carnival Parade 1~3권 합본 번들",
+    "note": "138p PDF 18.4MB(135장, 200dpi) · 개별 대비 33% 할인 · 태그 10개 · 12/21 공개 · 상품 ID mxsqdj",
     "platform": "Gumroad",
     "price": "$9.99",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "138p PDF 18.4MB(135장, 200dpi) · 개별 대비 33% 할인 · 태그 10개 · 12/21 공개 · 상품 ID mxsqdj"
+    "views": 0
    },
    {
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/magic-circus-free-sample",
     "name": "Magic Circus & Carnival Parade 무료 샘플 5장",
+    "note": "$0+ · 7p 샘플 PDF 1.4MB · 표지+판권+소개+샘플 5장 · 태그 5개 · 12/21 공개 · 상품 ID uqmuf",
     "platform": "Gumroad",
     "price": "$0+",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "$0+ · 7p 샘플 PDF 1.4MB · 표지+판권+소개+샘플 5장 · 태그 5개 · 12/21 공개 · 상품 ID uqmuf"
+    "views": 0
    }
   ],
   "products_count": 115,
-  "revenue_usd": 0.0,
-  "views": 163
+  "revenue_usd": 0,
+  "views": 165
  },
  "instagram": {
   "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
@@ -3269,25 +3269,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(12/21 11:59 KST, This month=December): Processed orders 0 · KENP 0 pages · 예상 로열티 $0.00 · 'You have no sales to report.' · Bookshelf 16권(Live 15 · In review 1 Cozy Cats & Dogs Daily Life Vol.1 페이퍼백 · Draft 0)",
-  "royalty_usd": 0.0,
+  "reports_note": "KDP Reports(12/21 14:01 KST, This month=December): Processed orders 0 · KENP 0 pages · Estimated royalties $0.00 · Bookshelf 16권 · In review 1(Cozy Cats & Dogs Daily Life Vol.1 페이퍼백) · Draft 확인 안 됨",
+  "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~5권 Live · 6권 The Little Rainy-Day Mushroom House In review(12/20 09:52, A1KD4CSATXFCPE, 시리즈 Book 6) · 7~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1권 Moo, Woof, Hello! In review(12/20 09:59, A3ILWIW8FTFM4Y, 시리즈 Book 1) · 2·4·5권 KDP 대기.",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-21 13:12 KST",
+  "as_of": "2026-12-21 14:05 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영 · 12/20 09:52~09:59 KDP 동화책 2권 제출(In review: 아동 6권 A1KD4CSATXFCPE · 유아 1권 A3ILWIW8FTFM4Y) 반영 · 12/20 09:38 컬러링북 회차 Baby Garden & Backyard Friends(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/21 12:30 컬러링북 회차 Magic Circus & Carnival Parade(4~7세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-21T13:12:35+09:00"
+  "updated_at": "2026-12-21T14:05:14+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring / Baby Zoo Friends · Coloring / Cozy Farm & Barnyard Friends · Coloring / Printable Coloring Pages · Cozy Forest (아마존 페이퍼백 3핀) / Cozy Train Station & Winter Express · Coloring / Baby's Bath Time & Bedtime · Coloring / Cozy Toy Workshop · Coloring / Cozy Art Studio & Craft Room · Coloring / Baby Garden & Backyard Friends · Coloring / Magic Circus & Carnival Parade · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 0,
-  "impressions_24h": 15,
-  "note": "Pinterest 분석(2026-12-21 13:12 KST) + 12/21 Magic Circus & Carnival Parade 보드 5핀 게시(핀 ID …433873·…433885·…433905·…433916·…433944) → 기존 117 + 신규 5 = 122 · 보드에 핀 5개 실측 확인(중복 없음) · 링크 utm_source=Pinterest 확인 · AI 수정 표시 체크",
+  "impressions_24h": 20,
+  "note": "Pinterest 분석(2026-12-21 14:03 KST, @JSTUDIO1201): 지난 24시간 노출 20 · 참여 0 · 저장·핀 클릭·아웃바운드 클릭 카드 없음(기존값 유지) · 총 핀 수 화면 미표시(기존 122 유지). 참고 7일 노출 205",
   "outbound_clicks_24h": 0,
   "pins": 122,
   "saves_24h": 0
@@ -3508,89 +3508,94 @@
   ],
   "today": [
    {
+    "time": "14:05",
+    "title": "14시 점검 — 판매·수익 변화 없음",
+    "detail": "KDP units 0 · KENP 0 · 로열티 $0.00 / Gumroad 조회 165 · 유료 0 · 무료 2 · 수익 $0 / Pinterest 24h 노출 20 · 핀 122 / YouTube 28일 조회 stories 11 · rocket 1,139 · kitchen 2,680 (구독 전부 0)"
+   },
+   {
+    "detail": "KDP units 0·로열티 $0.00 · Gumroad 조회 163·수익 $0·상품 111개(게시 104) · Pinterest 24h 노출 15·클릭 0 · YouTube 28일 조회 Stories 11 / 로켓특가 1,139 / 주방살림 2,680",
     "time": "13:09",
-    "title": "13시 점검 — 유료 판매 0 그대로, 조회만 소폭 증가",
-    "detail": "KDP units 0·로열티 $0.00 · Gumroad 조회 163·수익 $0·상품 111개(게시 104) · Pinterest 24h 노출 15·클릭 0 · YouTube 28일 조회 Stories 11 / 로켓특가 1,139 / 주방살림 2,680"
+    "title": "13시 점검 — 유료 판매 0 그대로, 조회만 소폭 증가"
    },
    {
+    "detail": "KDP 0 units·0 KENP·$0 / Gumroad 조회 162·유료 0·무료 2 / Pinterest 24시간 노출 15(11→15) / YouTube 구독 전부 0·28일 조회 stories 11·rocket 1.1천·kitchen 2.6천",
     "time": "12:33",
-    "title": "12시 점검 — 판매·수익 변화 없음",
-    "detail": "KDP 0 units·0 KENP·$0 / Gumroad 조회 162·유료 0·무료 2 / Pinterest 24시간 노출 15(11→15) / YouTube 구독 전부 0·28일 조회 stories 11·rocket 1.1천·kitchen 2.6천"
+    "title": "12시 점검 — 판매·수익 변화 없음"
    },
    {
+    "detail": "KDP 0 units·0 KENP·$0.00(Bookshelf 16권 Live 15·In review 1) · Gumroad 조회 162·유료 0·무료 2·$0(게시 100/비공개 6) · Pinterest 24시간 카드 전부 '-' · YouTube Studio 2회 시도 모두 빈 화면 → 기존값 유지",
     "time": "11:19",
-    "title": "11시 점검 — 판매·수익 변화 없음, YouTube Studio 빈 화면으로 3채널 지표 못 읽음",
-    "detail": "KDP 0 units·0 KENP·$0.00(Bookshelf 16권 Live 15·In review 1) · Gumroad 조회 162·유료 0·무료 2·$0(게시 100/비공개 6) · Pinterest 24시간 카드 전부 '-' · YouTube Studio 2회 시도 모두 빈 화면 → 기존값 유지"
+    "title": "11시 점검 — 판매·수익 변화 없음, YouTube Studio 빈 화면으로 3채널 지표 못 읽음"
    },
    {
+    "detail": "KDP 0 units·0 KENP·$0 / Gumroad 조회 162·유료 0·무료 2·$0(게시 100·비공개 6) / Pinterest 24h 노출 11·저장 0·클릭 0",
     "time": "10:19",
-    "title": "10시 점검 — KDP·Gumroad·Pinterest 조용",
-    "detail": "KDP 0 units·0 KENP·$0 / Gumroad 조회 162·유료 0·무료 2·$0(게시 100·비공개 6) / Pinterest 24h 노출 11·저장 0·클릭 0"
+    "title": "10시 점검 — KDP·Gumroad·Pinterest 조용"
    },
    {
+    "detail": "KDP 0 units·0 KENP·$0 / Gumroad $0(게시 100·비공개 6) / Pinterest 24h 전부 '-' / YouTube Studio Google 본인인증 요구로 3채널 못 읽음(08:00 값 유지)",
     "time": "09:30",
-    "title": "09시 점검 — KDP·Gumroad·Pinterest 조용, YouTube 못 읽음",
-    "detail": "KDP 0 units·0 KENP·$0 / Gumroad $0(게시 100·비공개 6) / Pinterest 24h 전부 '-' / YouTube Studio Google 본인인증 요구로 3채널 못 읽음(08:00 값 유지)"
+    "title": "09시 점검 — KDP·Gumroad·Pinterest 조용, YouTube 못 읽음"
    },
    {
+    "detail": "KDP 0 units·0 KENP·$0 / Gumroad 조회 162·유료 0·무료 2·$0 / Pinterest 24h 데이터 부족 / YT Stories 28일 11·Rocket 1.1천·Kitchen 2.7천 (구독자 모두 0)",
     "time": "08:12",
-    "title": "08시 점검 — 네 사이트 모두 조용",
-    "detail": "KDP 0 units·0 KENP·$0 / Gumroad 조회 162·유료 0·무료 2·$0 / Pinterest 24h 데이터 부족 / YT Stories 28일 11·Rocket 1.1천·Kitchen 2.7천 (구독자 모두 0)"
+    "title": "08시 점검 — 네 사이트 모두 조용"
    },
    {
+    "detail": "KDP 0/0/$0 · Gumroad $0(조회 162·무료 2) · Pinterest 24h 읽지 못함 · YT 28일 11/1.1천/2.6천 · 구독 0",
     "time": "07:09",
-    "title": "07시 점검 — 네 사이트 읽기, 숫자 변화 없음",
-    "detail": "KDP 0/0/$0 · Gumroad $0(조회 162·무료 2) · Pinterest 24h 읽지 못함 · YT 28일 11/1.1천/2.6천 · 구독 0"
+    "title": "07시 점검 — 네 사이트 읽기, 숫자 변화 없음"
    },
    {
+    "detail": "KDP 0/0/$0 · Gumroad $0(조회·판매 요약 없음) · Pinterest 24h 노출 12/클릭 0/저장 0 · YT 28일 11/1.1천/2.6천 · 구독 0",
     "time": "06:09",
-    "title": "06시 점검 — 네 사이트 정상 읽기, 숫자 변화 없음",
-    "detail": "KDP 0/0/$0 · Gumroad $0(조회·판매 요약 없음) · Pinterest 24h 노출 12/클릭 0/저장 0 · YT 28일 11/1.1천/2.6천 · 구독 0"
+    "title": "06시 점검 — 네 사이트 정상 읽기, 숫자 변화 없음"
    },
    {
+    "detail": "KDP 0/0/$0 · Gumroad views 162·무료 2·$0 · Pinterest 24h 노출 12/클릭 0/저장 0 · YT 28일 11/1.1천/2.6천 · 구독 0",
     "time": "05:05",
-    "title": "05시 점검 — 네 사이트 정상 읽기, 숫자 변화 없음",
-    "detail": "KDP 0/0/$0 · Gumroad views 162·무료 2·$0 · Pinterest 24h 노출 12/클릭 0/저장 0 · YT 28일 11/1.1천/2.6천 · 구독 0"
+    "title": "05시 점검 — 네 사이트 정상 읽기, 숫자 변화 없음"
    },
    {
+    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 12·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2,680",
     "time": "04:07",
-    "title": "04시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 12",
-    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 12·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2,680"
+    "title": "04시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 12"
    },
    {
+    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 11·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2,680",
     "time": "03:13",
-    "title": "03시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 11",
-    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 11·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2,680"
+    "title": "03시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 11"
    },
    {
+    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 11·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2,680",
     "time": "02:07",
-    "title": "02시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 11",
-    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 11·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2,680"
+    "title": "02시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 11"
    },
    {
+    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 11·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2,680",
     "time": "01:12",
-    "title": "01시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 11",
-    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 11·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2,680"
+    "title": "01시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 11"
    },
    {
+    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 12·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1,139·2,680",
     "time": "00:27",
-    "title": "00시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 12",
-    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 12·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1,139·2,680"
+    "title": "00시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 12"
    },
    {
+    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 12·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1,139·2,680",
     "time": "23:19",
-    "title": "23시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 12",
-    "detail": "KDP units 0·KENP 0·$0.00 / Gumroad views 162·유료 0·무료 2·$0 / Pinterest 24h 노출 12·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1,139·2,680"
+    "title": "23시 점검 — 판매·구독 변동 없음, 핀터레스트 24시간 노출 12"
    },
    {
+    "detail": "KDP Orders 0·KENP 0·$0.00 / Gumroad Views 162·판매 $0·무료 2 / Pinterest 24h 노출 14·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2.7천",
     "time": "22:03",
-    "title": "22시 점검 — 판매 0 유지, 핀터레스트 24시간 노출 14",
-    "detail": "KDP Orders 0·KENP 0·$0.00 / Gumroad Views 162·판매 $0·무료 2 / Pinterest 24h 노출 14·클릭 0·저장 0 / YT 구독 0·0·0, 28일 11·1.1천·2.7천"
+    "title": "22시 점검 — 판매 0 유지, 핀터레스트 24시간 노출 14"
    },
    {
+    "detail": "KDP units 0·KENP 0·$0.00 · Gumroad views 162·유료 0·무료 2·$0 · Pinterest 24h 노출 16·클릭 0 · YouTube 28일 stories 11 / rocket 1.1천 / kitchen 2.6천, 구독 전부 0",
     "time": "21:15",
-    "title": "21시 점검 — 판매·구독 변동 없음",
-    "detail": "KDP units 0·KENP 0·$0.00 · Gumroad views 162·유료 0·무료 2·$0 · Pinterest 24h 노출 16·클릭 0 · YouTube 28일 stories 11 / rocket 1.1천 / kitchen 2.6천, 구독 전부 0"
+    "title": "21시 점검 — 판매·구독 변동 없음"
    },
    {
     "detail": "KDP 0 units·$0 / Gumroad views 162·무료 2·매출 $0 / Pinterest 24h 노출 16·클릭 0 / YouTube 28일 stories 11·rocket 1.1천·kitchen 2.6~2.7천, 구독 0",
@@ -3701,16 +3706,11 @@
     "detail": "KDP units 0·KENP 0·Live 12 / Gumroad views 136·유료 0·다운로드 2 / Pinterest 24시간 노출 19·클릭 0 / YouTube 28일 조회 stories 11·rocket 1.1천·kitchen 2.5천",
     "time": "23:05",
     "title": "23시 점검 — 판매·조회 변화 없음"
-   },
-   {
-    "detail": "KDP Units 0·KENP 0·$0.00(Live 12) · Gumroad Views 136·유료 0·무료 2·$0 · Pinterest 24h 노출 18·클릭 0·저장 0 · YT Stories 11/0.3h·로켓 1,110/1.2h·주방 2,552/3.6h",
-    "time": "22:07",
-    "title": "22시 점검 — 네 사이트 모두 숫자 변화 없음"
    }
   ]
  },
  "settlement": {
-  "as_of": "2026-12-21 13:05 KST",
+  "as_of": "2026-12-21 14:05 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -4250,22 +4250,22 @@
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0.0,
-  "gumroad_views": 163,
-  "kdp_royalty_usd": 0.0,
+  "gumroad_revenue_usd": 0,
+  "gumroad_views": 165,
+  "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2026-12-27 (일) 09:20 KST",
   "next_kdp_items": "12/20 완료 — 아동 6권 The Little Rainy-Day Mushroom House(A1KD4CSATXFCPE)·유아 1권 Moo, Woof, Hello!(A3ILWIW8FTFM4Y) 둘 다 In review · 다음 12/27: 유아용 Where Is the Red Ball? + 아동용 7권 The Starlight Cloud Train · 이후 매주 같은 방식으로 유아 4·5번 + 아동 8~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번) · 12/20 완료 — Cozy Cats & Dogs Daily Life Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2) · 다음 12/27(일): Cozy Cats & Dogs Vol.3 + 빵집·디저트가게 Vol.1 · Baby Garden & Backyard Friends Vol.1~3 (2027-05월 이후 대기열, KDP 52~54번) · Magic Circus & Carnival Parade Vol.1~3 (KDP 등록 대기열 추가 예정 · 4비트 업로드본 준비됨)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 15,
+  "pinterest_impressions_24h": 20,
   "storybooks_in_review": 2,
   "storybooks_live": 6,
   "storybooks_total": 25,
   "storybooks_waiting": 17
  },
  "youtube": {
-  "as_of": "2026-12-21 13:05 KST",
+  "as_of": "2026-12-21 14:05 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -4630,7 +4630,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(12/21 13:03~13:04 KST Studio 실측, '내 채널 J STUDIO Stories' 확인) · 구독자 0 · 28일 조회 11 · 시청 0.3h · 28일 노출 카드 없음(기존값 유지) · 예상 수익 카드 없음 · YPP 가입 전(구독자 0/500 · 시청 0h/3,000 · Shorts 0/300만)",
+     "note": "J STUDIO Stories(12/21 14:04 KST Studio 실측, '내 채널 J STUDIO Stories' 확인) · 구독자 0 · 28일 조회 11(11/22~12/19) · 시청 0.3h · 28일 노출 91(클릭률 3.3%) · 예상 수익 카드 없음 · YPP 미충족",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -4663,12 +4663,12 @@
       "date": "2026-12-12",
       "likes": 0,
       "note": "12/21 06:03 Studio 콘텐츠 목록 조회 0",
+      "published": "2026-12-12",
       "status": "공개",
       "title": "The First Snowflake ❄️ | Pip and the Cozy Forest Blanket #Shorts #BedtimeStory",
       "url": "https://youtube.com/shorts/UkuE3XAD6Ao",
       "video_id": "UkuE3XAD6Ao",
-      "views": 0,
-      "published": "2026-12-12"
+      "views": 0
      },
      {
       "avg_view_pct": 11.7,
@@ -4722,12 +4722,12 @@
       "views": 1
      },
      {
-      "title": "Milo & Coco's Cozy Day | Cozy Bedtime Story for Kids (Read Aloud)",
-      "published": "2027-01-01",
       "date": "2027-01-01",
+      "note": "예약 공개 2027-01-01 · 12/21 07:00 KST Studio 콘텐츠 목록",
+      "published": "2027-01-01",
       "status": "예약",
-      "views": 0,
-      "note": "예약 공개 2027-01-01 · 12/21 07:00 KST Studio 콘텐츠 목록"
+      "title": "Milo & Coco's Cozy Day | Cozy Bedtime Story for Kids (Read Aloud)",
+      "views": 0
      }
     ],
     "tagline": "동화책 낭독 · 풀영상과 세로 쇼츠",
@@ -4900,7 +4900,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(12/21 13:05~13:06 KST Studio 실측, 채널 전환 클릭·'내 채널' 확인) · 구독자 0 · 28일 조회 1,139(개요 1.1천, 고급 모드 정밀값) · 시청 1.2h · 28일 노출 카드 없음(기존값 유지) · 12/21 쇼츠 조회 5 · YPP 미가입(유효 Shorts 조회 135/300만)",
+     "note": "오늘의 로켓특가(12/21 14:04 KST Studio 실측, 채널 전환 클릭·'내 채널' 확인) · 구독자 0 · 28일 조회 1,139(고급 모드 합계) · 시청·노출 카드 없음(기존값 유지) · YPP 미충족(구독 0/500 · 유효 시청 0h/3,000 · 유효 Shorts 135/300만)",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -5039,8 +5039,8 @@
       "published": "2026-12-15",
       "status": "공개",
       "title": "12/15 한파 대비 겨울 보온 5종｜극세사 담요·털러그·전기요·단열커튼·털슬리퍼 최대 76% #shorts #로켓특가 #쿠팡특가",
-      "views": 12,
-      "video_id": "-SdVppfCD3E"
+      "video_id": "-SdVppfCD3E",
+      "views": 12
      },
      {
       "date": "2026-12-16",
@@ -5048,8 +5048,8 @@
       "published": "2026-12-16",
       "status": "공개",
       "title": "12/16 직장인 도시락 준비 5종｜보온도시락·런치백·밀폐용기·수저세트·텀블러 최대 50%",
-      "views": 7,
-      "video_id": "btiTFKIlfxU"
+      "video_id": "btiTFKIlfxU",
+      "views": 7
      },
      {
       "date": "2026-12-17",
@@ -5057,19 +5057,19 @@
       "published": "2026-12-17",
       "status": "공개",
       "title": "12/17 겨울 집콕 간식·음료 5종｜뉴케어·코카콜라·누룽지·토레타·아이스크림 최대 56% #shorts #로켓특가 #쿠팡특가",
-      "views": 3,
-      "video_id": "NsCMrkOIoLg"
+      "video_id": "NsCMrkOIoLg",
+      "views": 3
      },
      {
       "avg_view_pct": 330.1,
       "date": "2026-12-18",
       "likes": 0,
       "note": "2026-12-18 23:15 KST Studio 콘텐츠 목록 13회 · 평균 조회율 330.1%",
+      "published": "2026-12-18",
       "status": "공개",
       "title": "12/18 한파 출근길 방한 5종｜발열조끼·바라클라바·방한마스크·기모팬츠·맨투맨 최대 85%",
-      "views": 13,
-      "published": "2026-12-18",
-      "video_id": "7gACsugHSKQ"
+      "video_id": "7gACsugHSKQ",
+      "views": 13
      },
      {
       "avg_view_pct": 95.6,
@@ -5080,29 +5080,29 @@
       "status": "공개",
       "subject": "화장지·크린백·수세미·니트릴장갑·바디워시 최대 59%",
       "title": "12/19 겨울 집안 소모품 5종｜화장지·크린백·수세미·니트릴장갑·바디워시 최대 59% #shorts #로켓특가 #쿠팡특가",
-      "views": 7,
-      "video_id": "NZJ8JRM8xMY"
+      "video_id": "NZJ8JRM8xMY",
+      "views": 7
      },
      {
+      "avg_view_pct": 53,
       "avg_view_rate": 53.1,
       "date": "2026-12-20",
       "likes": 0,
-      "status": "공개",
-      "title": "12/20 겨울 세탁실 쟁여템 5종｜섬유유연제·섬유스프레이·배수관세정제·캡슐세제·옷걸이 최대 76% #shorts #로켓특가 #쿠팡특가",
-      "views": 33,
-      "avg_view_pct": 53,
       "published": "2026-12-20",
       "retention": "53.1%",
-      "video_id": "LuBD4KoEIso"
+      "status": "공개",
+      "title": "12/20 겨울 세탁실 쟁여템 5종｜섬유유연제·섬유스프레이·배수관세정제·캡슐세제·옷걸이 최대 76% #shorts #로켓특가 #쿠팡특가",
+      "video_id": "LuBD4KoEIso",
+      "views": 33
      },
      {
-      "date": "2026-12-21",
-      "title": "12/21 겨울 간편 먹거리 5종｜반숙란·도시락김·뚝배기불고기·아몬드브리즈·스프라이트 제로 최대 55% #shorts #로켓특가 #쿠팡특가",
-      "views": 5,
-      "video_id": "5J0w-NX_pUg",
-      "likes": 0,
       "avg_view_pct": 89,
-      "note": "12/21 13:06 Studio 콘텐츠 목록 조회 5 · 평균 조회율 89% · 좋아요 0"
+      "date": "2026-12-21",
+      "likes": 0,
+      "note": "12/21 13:06 Studio 콘텐츠 목록 조회 5 · 평균 조회율 89% · 좋아요 0",
+      "title": "12/21 겨울 간편 먹거리 5종｜반숙란·도시락김·뚝배기불고기·아몬드브리즈·스프라이트 제로 최대 55% #shorts #로켓특가 #쿠팡특가",
+      "video_id": "5J0w-NX_pUg",
+      "views": 5
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -5147,7 +5147,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(12/21 13:07~13:08 KST Studio 실측, 채널 전환 클릭·'내 채널' 확인) · 구독자 0 · 28일 조회 2,680(개요 2.6천, 고급 모드 정밀값) · 시청 3.7h · 28일 노출 카드 없음(기존값 유지) · YPP 미가입(유효 Shorts 조회 478/300만) · 최신 쇼츠(밥솥·전기포트) 조회 162·평균 조회율 60.0%",
+     "note": "주방살림 픽(12/21 14:05 KST Studio 실측, 채널 전환 클릭·'내 채널' 확인) · 구독자 0 · 28일 조회 2,680(고급 모드 합계) · 시청 3.7h · 28일 노출 442 · YPP 미충족",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -5323,16 +5323,16 @@
       "views": 129
      },
      {
-      "avg_view_pct": 60.0,
+      "avg_view_pct": 60,
       "date": "2026-12-20",
       "likes": 0,
+      "note": "12/21 13:08 Studio 콘텐츠 목록 조회 162 · 평균 조회율 60.0% · 좋아요 0",
       "published": "2026-12-20",
       "retention": "59%",
       "status": "공개",
       "title": "밥솥·전기포트 자리 정리 4종 | 6.5만원이면 조리대 끝 #shorts #주방꿀템 #정리정돈",
-      "views": 162,
-      "note": "12/21 13:08 Studio 콘텐츠 목록 조회 162 · 평균 조회율 60.0% · 좋아요 0",
-      "video_id": "mHF9wKwByNc"
+      "video_id": "mHF9wKwByNc",
+      "views": 162
      },
      {
       "date": "2026-12-21",
@@ -5361,15 +5361,15 @@
       "published": "2026-12-24",
       "status": "예약",
       "title": "겨울 보온 텀블러 4종 비교",
-      "views": 0,
-      "video_id": "TMA6raqJemY"
+      "video_id": "TMA6raqJemY",
+      "views": 0
      },
      {
       "date": "2026-12-25",
       "status": "예약",
       "title": "냉장고 자석 수납 4종",
-      "views": 0,
-      "video_id": "PBx7PGAKAyU"
+      "video_id": "PBx7PGAKAyU",
+      "views": 0
      }
     ],
     "tagline": "쿠팡 파트너스 · 주방살림 꿀템",
