@@ -103,6 +103,7 @@ main{padding:14px 14px 10px}
 .caltoggle{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:9px;padding:10px 12px;border:1px dashed #DCE4EE;border-radius:12px;background:#F7F9FC;color:var(--muted);font-family:inherit;font-size:11.5px;font-weight:800;letter-spacing:-.1px;cursor:pointer}
 .caltoggle:active{background:#EAF1FF;color:var(--blue)}
 .caltoggle .ar{font-size:8.5px;color:var(--muted)}
+.card > .caltoggle:first-child{margin-top:0}
 .yt-h-sub{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.3px;margin:12px 0 2px}
 .yt-h-sub:first-child{margin-top:0}
 .yt-h-sub em{font-style:normal;font-weight:600;color:#9AA7B5}
@@ -315,7 +316,7 @@ var TAB = 'summary';
 var SETTLE_SUB = 'ebook';  /* 정산 하위 탭: 'ebook'(전자책·유튜브) | 'coupang' */
 var CP_CH = 0;             /* 정산 > 쿠팡 파트너스 채널 버튼 위치 */
 var D = null; /* window.D 를 그대로 가리킨다(아래에서 연결) */
-var CAL_UI = { up: false, done: false, ch: false };
+var CAL_UI = { up: false, done: false, ch: false, today: false };
 var YT_EXP = {};  /* 유튜브 영상 펼치기 상태: '채널키:part' -> true */
 
 function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
@@ -1283,11 +1284,16 @@ function viewPlan(d){
   /* 7) 오늘 일정 · 지급 일정 */
   var today = sc.today || [];
   if (today.length) {
-    html += '<div class="sect">오늘 일정</div><div class="card">';
-    today.forEach(function(t){
-      html += '<div class="todo"><div class="tm">' + esc(t.time) + '</div><div><div class="tt">' + esc(t.title) + '</div><div class="td">' + esc(t.detail) + '</div></div></div>';
-    });
-    html += '</div>';
+    var tl = '';
+    if (CAL_UI.today) {
+      today.forEach(function(t){
+        tl += '<div class="todo"><div class="tm">' + esc(t.time) + '</div><div><div class="tt">' + esc(t.title) + '</div><div class="td">' + esc(t.detail) + '</div></div></div>';
+      });
+    }
+    tl += '<button type="button" class="caltoggle" data-cal-toggle="today" aria-expanded="' + (CAL_UI.today ? 'true' : 'false') + '">' +
+      (CAL_UI.today ? '오늘 일정 접기' : '+ 오늘 일정 ' + today.length + '건 보기') +
+      '<span class="ar">' + (CAL_UI.today ? '▲' : '▼') + '</span></button>';
+    html += '<div class="sect">오늘 일정<em>' + today.length + '건</em></div><div class="card">' + tl + '</div>';
   }
   var pay = [];
   if (s.expected_payout) pay.push('<div class="todo" style="padding-top:0"><div><div class="tt">KDP · Gumroad 지급</div><div class="td">' + esc(s.expected_payout) + '</div></div></div>');
@@ -1583,6 +1589,7 @@ document.getElementById('view').addEventListener('click', function(ev){
   if (k === 'up') CAL_UI.up = !CAL_UI.up;
   else if (k === 'done') CAL_UI.done = !CAL_UI.done;
   else if (k === 'ch') CAL_UI.ch = !CAL_UI.ch;
+  else if (k === 'today') CAL_UI.today = !CAL_UI.today;
   else return;
   render();
   var again = document.querySelector('[data-cal-toggle="' + k + '"]');
