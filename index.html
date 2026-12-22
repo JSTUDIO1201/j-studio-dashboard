@@ -213,6 +213,66 @@ main{padding:14px 14px 10px}
 .ig-q b{display:block;font-size:9.5px;color:#B4267C;font-weight:800;letter-spacing:.3px;margin-bottom:3px}
 .ig-sum .chips{margin:10px 0 2px}
 .ig-cp .out{font-size:10px;color:#B4C0CD}
+
+/* 일정 탭 (2026-12-22 개편: schedule.upcoming · routines · rules · queues) */
+.sch-item{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid var(--line)}
+.sch-item:first-child{padding-top:0}
+.sch-item:last-child{border-bottom:0;padding-bottom:0}
+.sch-date{width:44px;flex:none;text-align:center;background:#EEF4FF;border-radius:12px;padding:6px 0 5px}
+.sch-date b{display:block;font-size:16px;font-weight:800;color:var(--blue);line-height:1.1;font-variant-numeric:tabular-nums}
+.sch-date span{display:block;font-size:9px;line-height:1.3;color:var(--muted);font-weight:700;white-space:nowrap}
+.sch-body{flex:1;min-width:0}
+.sch-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.sch-time{font-size:10.5px;font-weight:800;color:var(--blue);font-variant-numeric:tabular-nums}
+.sch-dday{font-size:9.5px;font-weight:800;color:var(--blue);background:#EEF4FF;border-radius:999px;padding:2px 7px;white-space:nowrap}
+.sch-dday.today{color:#fff;background:var(--blue)}
+.sch-title{display:flex;align-items:flex-start;gap:5px;font-size:13px;font-weight:800;line-height:1.35;margin-top:3px}
+.sch-title svg{width:15px;height:15px;flex:none;margin-top:2px;color:#40505F}
+.sch-desc{font-size:11.5px;color:#40505F;line-height:1.45;margin-top:2px}
+.sch-warn{display:flex;gap:9px;align-items:flex-start;margin-top:12px;padding:11px 12px;border-radius:14px;background:var(--amberbg);font-size:11.5px;line-height:1.5}
+.sch-warn svg{width:16px;height:16px;flex:none;margin-top:1px;color:var(--amber)}
+.sch-warn b{display:block;font-weight:800}
+.sch-warn em{display:block;font-style:normal;color:#40505F;font-size:11px;margin-top:3px}
+.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.wk-day{min-width:0;background:#F7F9FC;border:1px solid transparent;border-radius:12px;padding:7px 3px 6px;text-align:center}
+.wk-day .wd{font-size:9.5px;font-weight:800;color:var(--muted);line-height:1.2}
+.wk-day .wn{font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.35;margin-top:1px}
+.wk-day .wn.today{display:inline-block;min-width:20px;padding:0 5px;border-radius:999px;background:var(--blue);color:#fff}
+.wk-day .wc{display:flex;flex-direction:column;gap:3px;margin-top:5px}
+.wk-chip{display:block;min-width:0;border-radius:6px;padding:3px 1px 2px;background:#fff;color:#40505F;font-size:7.5px;font-weight:800;line-height:1.25;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;letter-spacing:-.2px}
+.wk-chip b{display:block;font-size:8px;font-weight:800;color:#40505F;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
+.wk-chip i{display:block;font-style:normal;font-size:7px;color:var(--muted)}
+.wk-chip.core{background:#EEF4FF;color:var(--blue)}
+.wk-chip.core b{color:var(--blue)}
+.wk-day.on{background:#fff;border-color:var(--blue);box-shadow:0 0 0 1px var(--blue) inset}
+.wk-day.on .wd{color:var(--blue)}
+.wk-leg{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font-size:10px;color:var(--muted)}
+.wk-leg span{display:inline-flex;align-items:center;gap:5px}
+.wk-leg i{width:8px;height:8px;border-radius:3px;display:inline-block}
+.rt{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line)}
+.rt:first-child{padding-top:0}
+.rt .sic{width:20px;height:20px;flex:none;color:var(--blue);margin-top:1px}
+.rt .sic svg{width:20px;height:20px;display:block}
+.rt.channel .sic{color:var(--muted)}
+.rt .rb{flex:1;min-width:0}
+.rt .rh{display:flex;align-items:baseline;justify-content:space-between;gap:2px 8px;flex-wrap:wrap}
+.rt .rt-t{font-size:12.5px;font-weight:800;line-height:1.35}
+.rt .rt-w{font-size:10px;font-weight:800;color:#40505F;background:var(--graybg);border-radius:999px;padding:2px 7px;white-space:nowrap;flex:none;font-variant-numeric:tabular-nums}
+.rt .rt-d{font-size:11px;color:#40505F;line-height:1.45;margin-top:2px}
+.rt .rt-n{font-size:10px;color:var(--muted);line-height:1.4;margin-top:4px;font-variant-numeric:tabular-nums}
+.rt .rt-n b{color:var(--ink);font-weight:800}
+.rt-lab{font-size:10px;font-weight:800;color:var(--muted);letter-spacing:.25px;margin:12px 0 4px;padding-top:10px;border-top:1px dashed var(--line)}
+.qrow{display:flex;gap:9px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.qrow:first-child{padding-top:2px}
+.qrow:last-child{border-bottom:0;padding-bottom:0}
+.qrank{width:18px;height:18px;flex:none;border-radius:6px;background:var(--graybg);color:#4A5A6A;font-size:9.5px;font-weight:800;display:grid;place-items:center;margin-top:1px;font-variant-numeric:tabular-nums}
+.qrank.first{background:#EEF4FF;color:var(--blue)}
+.qbody{flex:1;min-width:0}
+.qtitle{font-size:12px;font-weight:700;line-height:1.35}
+.qsub{font-size:10.5px;color:var(--muted);line-height:1.4;margin-top:1px}
+.qwhen{font-size:9.5px;font-weight:800;color:#4A5A6A;white-space:nowrap;flex:none;margin-top:2px;font-variant-numeric:tabular-nums}
+.qwhen.next{color:var(--blue)}
+
 nav{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:430px;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-top:1px solid rgba(16,24,40,.07);display:flex;padding-bottom:env(safe-area-inset-bottom)}
 nav button{flex:1 1 0;min-width:0;border:0;background:none;padding:9px 0 8px;color:#8A96A3;font-size:9.5px;font-weight:700;font-family:inherit;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative;letter-spacing:-.2px;white-space:nowrap}
 nav button.on{color:var(--navy)}
@@ -255,7 +315,7 @@ var TAB = 'summary';
 var SETTLE_SUB = 'ebook';  /* 정산 하위 탭: 'ebook'(전자책·유튜브) | 'coupang' */
 var CP_CH = 0;             /* 정산 > 쿠팡 파트너스 채널 버튼 위치 */
 var D = null; /* window.D 를 그대로 가리킨다(아래에서 연결) */
-var CAL_UI = { up: false, done: false };
+var CAL_UI = { up: false, done: false, ch: false };
 var YT_EXP = {};  /* 유튜브 영상 펼치기 상태: '채널키:part' -> true */
 
 function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
@@ -1038,21 +1098,160 @@ function calRow(e){
     '<div class="c">' + esc(e.items) + (e.done ? ' ✓' : '') + '</div></div>';
 }
 
+  var SCH_ICONS = {
+    palette: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.4a2 2 0 0 0 1.5-3.3 1.9 1.9 0 0 1 1.5-3.2H19a2 2 0 0 0 2-2A9 9 0 0 0 12 3Z"/><circle cx="7.6" cy="11.2" r="1"/><circle cx="10.5" cy="7.4" r="1"/><circle cx="14.6" cy="7.6" r="1"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.8C10.2 5.4 7.8 4.7 4 4.7v12.6c3.8 0 6.2.7 8 2.1 1.8-1.4 4.2-2.1 8-2.1V4.7c-3.8 0-6.2.7-8 2.1Z"/><path d="M12 6.8v12.6"/></svg>',
+    paper: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h8.6L18.5 7v12a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 19V5a1.5 1.5 0 0 1 1.5-1.5Z"/><path d="M15 3.5V7h3.5"/><path d="M8.5 12h7"/><path d="M8.5 15.8h4.5"/></svg>',
+    ebook: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 18.3h4"/><path d="M9.5 7.8h5"/><path d="M9.5 11.2h3.2"/></svg>',
+    video: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="3"/><path d="M10 9.2v5.6l4.6-2.8z"/></svg>',
+    music: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17.5V5.5l10-2v12"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg>',
+    calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17"/><path d="M8 3v4"/><path d="M16 3v4"/></svg>',
+    alert: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.3 21 19.7H3L12 4.3Z"/><path d="M12 10v4.4"/><path d="M12 17.2v.2"/></svg>'
+  };
+  var SCH_WD = ['일', '월', '화', '수', '목', '금', '토'];
+  function schIcon(n){ return SCH_ICONS[n] || SCH_ICONS.calendar; }
+  function isoKey(t){
+    if (!t) return '';
+    var m = t.getMonth() + 1, d = t.getDate();
+    return t.getFullYear() + '-' + (m < 10 ? '0' + m : m) + '-' + (d < 10 ? '0' + d : d);
+  }
+  /* '2026-12-23 09:30' → '12/23 (수) 09:30' */
+  function schWhen(v){
+    var m = String(v || '').match(/(\d{4})-(\d{2})-(\d{2})(?:\D+(\d{1,2}):(\d{2}))?/);
+    if (!m) return esc(v || '');
+    var t = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    return Number(m[2]) + '/' + Number(m[3]) + ' (' + SCH_WD[t.getDay()] + ')' + (m[4] ? ' ' + m[4] + ':' + m[5] : '');
+  }
+  function schParts(v){
+    var m = String(v || '').match(/(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return { day: '·', mon: '', date: null };
+    return { day: String(Number(m[3])), mon: Number(m[2]) + '월', date: new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) };
+  }
+  function routineRow(r){
+    var dd = dday(r.next || '');
+    var nxt = r.next ? ('다음 실행 <b>' + esc(schWhen(r.next)) + '</b>' + (dd ? ' · ' + esc(dd) : '') + (r.next_note ? ' · ' + esc(r.next_note) : '')) : '';
+    return '<div class="rt' + (r.group === 'channel' ? ' channel' : '') + '">' +
+      '<span class="sic">' + schIcon(r.icon) + '</span>' +
+      '<div class="rb">' +
+        '<div class="rh"><span class="rt-t">' + esc(r.title) + '</span><span class="rt-w">' + esc(r.when || '') + '</span></div>' +
+        '<div class="rt-d">' + esc(r.desc || '') + '</div>' +
+        (nxt ? '<div class="rt-n">' + nxt + '</div>' : '') +
+      '</div></div>';
+  }
 function viewPlan(d){
   var sc = d.schedule || {};
+  var s = d.summary || {};
   var html = '';
-  var today = sc.today || [];
-  if (today.length) {
-    html += '<div class="sect">오늘 일정</div><div class="card">';
-    today.forEach(function(t){
-      html += '<div class="todo"><div class="tm">' + esc(t.time) + '</div><div><div class="tt">' + esc(t.title) + '</div><div class="td">' + esc(t.detail) + '</div></div></div>';
-    });
-    html += '</div>';
+  var nowD = new Date();
+  var todayKey = isoKey(nowD);
+  var routines = sc.routines || [];
+
+  /* 1) 다가오는 핵심 일정 (지난 날짜 숨김 · kind=rule 은 주의 콜아웃) */
+  var upAll = (sc.upcoming || []).slice().sort(function(a, b){
+    return String(a.date || '') + ' ' + (a.time || '00:00') < String(b.date || '') + ' ' + (b.time || '00:00') ? -1 : 1;
+  });
+  var upItems = [], warnItems = [];
+  upAll.forEach(function(u){
+    if (u.date && u.date < todayKey) return;
+    if (u.kind === 'rule') warnItems.push(u); else upItems.push(u);
+  });
+  var upHtml = '';
+  upItems.forEach(function(u){
+    var p = schParts(u.date);
+    var dd = dday(u.date);
+    upHtml += '<div class="sch-item">' +
+      '<div class="sch-date"><b>' + esc(p.day) + '</b><span>' + esc(p.mon) + ' · ' + (p.date ? SCH_WD[p.date.getDay()] : '') + '</span></div>' +
+      '<div class="sch-body">' +
+        '<div class="sch-top">' + (u.time ? '<span class="sch-time">' + esc(u.time) + '</span>' : '') +
+          (dd ? '<span class="sch-dday' + (dd === '오늘' ? ' today' : '') + '">' + esc(dd) + '</span>' : '') + '</div>' +
+        '<div class="sch-title">' + schIcon(u.icon || u.kind) + '<span>' + esc(u.title) + '</span></div>' +
+        '<div class="sch-desc">' + esc(u.detail || '') + '</div>' +
+      '</div></div>';
+  });
+  warnItems.forEach(function(w){
+    upHtml += '<div class="sch-warn">' + schIcon('alert') + '<div><b>' + esc(w.title) + '</b>' + (w.detail ? '<em>' + esc(w.detail) + '</em>' : '') + '</div></div>';
+  });
+  if (upHtml) {
+    var upDd = upItems.length ? dday(upItems[0].date) : '';
+    html += '<div class="sect">다가오는 핵심 일정' + (upDd ? '<em>' + esc(upDd) + '</em>' : '') + '</div><div class="card">' + upHtml + '</div>';
   }
+
+  /* 2) 이번 주 캘린더 (월~일 7일 · 오늘 강조) */
+  if (routines.length) {
+    var dow = (nowD.getDay() + 6) % 7;
+    var mon = new Date(nowD.getFullYear(), nowD.getMonth(), nowD.getDate() - dow);
+    var wk = '';
+    for (var i = 0; i < 7; i++) {
+      var day = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + i);
+      var isoN = (day.getDay() + 6) % 7 + 1;
+      var isToday = isoKey(day) === todayKey;
+      var chips = routines.filter(function(r){ return (r.days || []).indexOf(isoN) >= 0; })
+        .sort(function(a, b){ return String(a.time || '').localeCompare(String(b.time || '')); });
+      var chs = '';
+      chips.forEach(function(r){
+        chs += '<span class="wk-chip' + (r.group === 'core' ? ' core' : '') + '" title="' + esc(r.title + ' · ' + (r.when || '')) + '">' +
+          '<b>' + esc(r.time || '') + '</b>' + esc(r.short || r.title) +
+          (r.every === '격주' ? '<i>격주</i>' : '') + '</span>';
+      });
+      wk += '<div class="wk-day' + (isToday ? ' on' : '') + '">' +
+        '<div class="wd">' + SCH_WD[day.getDay()] + '</div>' +
+        '<div class="wn' + (isToday ? ' today' : '') + '">' + day.getDate() + '</div>' +
+        '<div class="wc">' + chs + '</div></div>';
+    }
+    var leg = '<div class="wk-leg"><span><i style="background:var(--blue)"></i>핵심 루틴</span>' +
+      '<span><i style="background:#CBD6E4"></i>채널 업로드</span>' +
+      '<span>오늘 ' + (nowD.getMonth() + 1) + '/' + nowD.getDate() + ' (' + SCH_WD[nowD.getDay()] + ')</span></div>';
+    html += '<div class="sect">이번 주 캘린더</div><div class="card"><div class="wk">' + wk + '</div>' + leg + '</div>';
+  }
+
+  /* 3) 주간·반복 루틴 (핵심 4개 + 채널 업로드 접힘) */
+  if (routines.length) {
+    var core = routines.filter(function(r){ return r.group !== 'channel'; });
+    var chR = routines.filter(function(r){ return r.group === 'channel'; });
+    var rtHtml = '';
+    core.forEach(function(r){ rtHtml += routineRow(r); });
+    if (chR.length) {
+      rtHtml += '<button type="button" class="caltoggle" data-cal-toggle="ch" aria-expanded="' + (CAL_UI.ch ? 'true' : 'false') + '">' +
+        (CAL_UI.ch ? '채널 업로드 루틴 접기' : '+ 채널 업로드 루틴 ' + chR.length + '개 보기') +
+        '<span class="ar">' + (CAL_UI.ch ? '▲' : '▼') + '</span></button>';
+      if (CAL_UI.ch) {
+        rtHtml += '<div class="rt-lab">채널 업로드 루틴</div>';
+        chR.forEach(function(r){ rtHtml += routineRow(r); });
+      }
+    }
+    html += '<div class="sect">주간·반복 루틴</div><div class="card">' + rtHtml + '</div>';
+  }
+
+  /* 4) KDP 주간 한도 · 연도 규칙 */
+  var rules = sc.rules || [];
+  if (rules.length) {
+    var ruleHtml = '<div class="rulelist">';
+    rules.forEach(function(r){ ruleHtml += '<div><b>' + esc(r.label) + '</b><span>' + esc(r.text) + '</span></div>'; });
+    ruleHtml += '</div>';
+    html += '<div class="sect">KDP 한도 · 연도 규칙</div><div class="card">' + ruleHtml + '</div>';
+  }
+
+  /* 5) KDP 대기열 현황 */
+  var qs = sc.queues || {};
+  ['coloring', 'storybook_child', 'storybook_toddler'].forEach(function(qk){
+    var q = qs[qk];
+    if (!q || !(q.items || []).length) return;
+    var qh = '';
+    q.items.forEach(function(it, qi){
+      qh += '<div class="qrow">' +
+        '<span class="qrank' + (qi === 0 ? ' first' : '') + '">' + (qi + 1) + '</span>' +
+        '<div class="qbody"><div class="qtitle">' + esc(it.title) + '</div>' +
+          (it.sub ? '<div class="qsub">' + esc(it.sub) + '</div>' : '') + '</div>' +
+        '<span class="qwhen' + (qi === 0 ? ' next' : '') + '">' + esc(it.when || '') + '</span></div>';
+    });
+    html += '<div class="sect">' + esc(q.label || 'KDP 대기열') + (q.note ? '<em>' + esc(q.note) + '</em>' : '') + '</div><div class="card">' + qh + '</div>';
+  });
+
+  /* 6) 등록 캘린더 */
   var cal = sc.calendar || [];
   if (cal.length) {
-    var calDone = calSort(cal.filter(function(e){ return e.done === true; }), true);   /* 최신 먼저 */
-    var calUp = calSort(cal.filter(function(e){ return e.done !== true; }), false);    /* 가까운 먼저 */
+    var calDone = calSort(cal.filter(function(e){ return e.done === true; }), true);
+    var calUp = calSort(cal.filter(function(e){ return e.done !== true; }), false);
     var DONE_TOP = 2, UP_TOP = 5;
     var doneTop = calDone.slice(0, DONE_TOP);
     var doneRest = calDone.slice(DONE_TOP);
@@ -1080,9 +1279,27 @@ function viewPlan(d){
     }
     html += '<div class="sect">등록 캘린더<em>예정 ' + calUp.length + '건 · 완료 ' + calDone.length + '건</em></div><div class="card">' + cl + '</div>';
   }
-  html += '<div class="sect">정산</div><div class="card"><div class="todo"><div><div class="tt">' + esc((d.summary && d.summary.expected_payout) || '') + '</div><div class="td">KDP $100 · Gumroad ₩40,000 이상 누적 시 지급</div></div></div></div>';
+
+  /* 7) 오늘 일정 · 지급 일정 */
+  var today = sc.today || [];
+  if (today.length) {
+    html += '<div class="sect">오늘 일정</div><div class="card">';
+    today.forEach(function(t){
+      html += '<div class="todo"><div class="tm">' + esc(t.time) + '</div><div><div class="tt">' + esc(t.title) + '</div><div class="td">' + esc(t.detail) + '</div></div></div>';
+    });
+    html += '</div>';
+  }
+  var pay = [];
+  if (s.expected_payout) pay.push('<div class="todo" style="padding-top:0"><div><div class="tt">KDP · Gumroad 지급</div><div class="td">' + esc(s.expected_payout) + '</div></div></div>');
+  var st = d.settlement || {};
+  if ((st.summary || {}).next_payout_display) {
+    pay.push('<div class="todo" style="border:0;padding-bottom:0"><div><div class="tt">다음 입금</div><div class="td">' + esc(st.summary.next_payout_display) + ' · ' + esc(st.summary.next_payout_platform || '') + '</div></div></div>');
+  }
+  if (pay.length) html += '<div class="sect">지급 일정</div><div class="card">' + pay.join('') + '</div>';
+
   return html;
 }
+
 
 /* ── 수익 정산 (입금 예정 · 정산 대기 · 입금 완료) ── */
 function usd(n){
@@ -1365,6 +1582,7 @@ document.getElementById('view').addEventListener('click', function(ev){
   var k = node.getAttribute('data-cal-toggle');
   if (k === 'up') CAL_UI.up = !CAL_UI.up;
   else if (k === 'done') CAL_UI.done = !CAL_UI.done;
+  else if (k === 'ch') CAL_UI.ch = !CAL_UI.ch;
   else return;
   render();
   var again = document.querySelector('[data-cal-toggle="' + k + '"]');
