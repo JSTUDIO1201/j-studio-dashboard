@@ -1638,7 +1638,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(2026-12-23 05:05 KST): Total earnings $0 · Balance $0 · Analytics(2026.11.22~12.22) Views 231 · Sales 1건($0 무료 상품) → 유료 0 · Downloads cozy-rooms-free-sample-5p 2 · Products 3페이지 합계 Published 110 · Unpublished 6(합계 116) · products_count 은 배열 길이 120 유지.",
+  "note": "Gumroad(2026-12-23 화면): Total earnings $0 · Balance $0 · Products 116개(Published 110 · Unpublished 6). Analytics 기간 2026.11.22~12.22, Views·Sales 합계는 화면 출력에서 확정하지 못함; 기존 지표 유지. 다운로드 표에서 무료 샘플 2건 확인. products_count는 기존 배열 길이 120 유지.",
   "paid_sales": 0,
   "products": [
    {
@@ -3401,17 +3401,17 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(2026-12-23 05:05 KST, This month / December): Estimated royalties $0.00 · Orders 0 · KENP Pages read 0 · Top royalty sources No data",
+  "reports_note": "KDP Reports(2026-12-23, December / This month): Orders 0 · KENP Pages read 0 · Estimated royalties $0.00 · You have no sales to report. 보고서 기준 시각은 화면에 미표시; 마켓플레이스 구매 시간대 기준.",
   "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 25권 · 기존 20권 $3.99 · 1~7권 Live · 6권 The Little Rainy-Day Mushroom House Live(12/22 03:11 확인, ASIN B0HWZQBDGY, 시리즈 Book 6) · 7~20권 등록 대기 · 1~3세 그림동화 5권(12p·Ages 1–3): 3권 Goodnight, Sleepy Bunny Live(12/13 13:18, Title ID A2M9PIFE5QE00C → ASIN B0HTKBY9H5, 시리즈 Book 3) · 1권 Moo, Woof, Hello! Live(12/22 03:11 확인, ASIN B0HWZJM2R1, 시리즈 Book 1) · 2·4·5권 KDP 대기.",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-23 05:09 KST",
+  "as_of": "2026-12-23 06:20 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영 · 12/20 09:52~09:59 KDP 동화책 2권 제출(In review: 아동 6권 A1KD4CSATXFCPE · 유아 1권 A3ILWIW8FTFM4Y) 반영 · 12/20 09:38 컬러링북 회차 Baby Garden & Backyard Friends(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/21 12:30 컬러링북 회차 Magic Circus & Carnival Parade(4~7세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/22 컬러링북 회차 The Cozy Village Library(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/22 저녁 작은방 무드연구소 9편 예약 업로드·6편 공개·조회수 갱신 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-23T05:09:39+09:00"
+  "updated_at": "2026-12-23T06:20:52+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -3419,7 +3419,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 25,
-  "note": "Pinterest(2026-12-23 05:05 KST, 지난 24시간 12.21~12.22): 노출 25 · 핀 클릭 0 · 아웃바운드 0 · 저장 0 · 참여 0. 지난 30일(11.22~12.22) 노출 1,172 · 핀 클릭 17 · 아웃바운드 0 · 저장 0. 핀 총수는 화면에 안 나와 기존 127 유지.",
+  "note": "Pinterest(2026-12-23, 지난 24시간 12.21~12.22): 노출 25 · 참여 0 · 아웃바운드 0 · 저장 0. 핀 클릭 및 핀 총수는 화면에 미표시. 10초 간격 2회 같은 값 확인.",
   "outbound_clicks_24h": 0,
   "pins": 127,
   "saves_24h": 0
@@ -3896,6 +3896,11 @@
   ],
   "today": [
    {
+    "time": "06:20",
+    "title": "06시 점검 — 판매·구독 변화 없음",
+    "detail": "KDP 0 units·0 KENP·$0.00 · Pinterest 24h 노출 25 · YT 28일 조회 14 / 1,157 / 3,015"
+   },
+   {
     "time": "05:09",
     "title": "05시 점검 — 판매·구독 변화 없음",
     "detail": "KDP units 0·KENP 0·로열티 $0.00(Dec) · Gumroad views 231($0) · Pinterest 24h 노출 25 · YT 28일 조회 14 / 1,157 / 3,015"
@@ -4089,11 +4094,6 @@
     "detail": "KDP 0건·$0.00, Gumroad 조회 165·유료 0, Pinterest 24시간 노출 18, Stories 28일 11·로켓 1,139·주방 2,680",
     "time": "15:38",
     "title": "15시 점검 — 판매·정산 지표 변화 없음"
-   },
-   {
-    "detail": "KDP units 0 · KENP 0 · 로열티 $0.00 / Gumroad 조회 165 · 유료 0 · 무료 2 · 수익 $0 / Pinterest 24h 노출 20 · 핀 122 / YouTube 28일 조회 stories 11 · rocket 1,139 · kitchen 2,680 (구독 전부 0)",
-    "time": "14:05",
-    "title": "14시 점검 — 판매·수익 변화 없음"
    }
   ],
   "upcoming": [
@@ -4146,7 +4146,7 @@
   "updated": "2026-12-23 04:08 KST"
  },
  "settlement": {
-  "as_of": "2026-12-23 05:09 KST",
+  "as_of": "2026-12-23 06:20 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -4701,7 +4701,7 @@
   "storybooks_waiting": 17
  },
  "youtube": {
-  "as_of": "2026-12-23 05:09 KST",
+  "as_of": "2026-12-23 06:20 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -5082,7 +5082,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2026-12-23 05:05 KST, '내 채널 J STUDIO Stories' 확인, 지난 28일 11.24~12.21 합계): 구독자 0 · 28일 조회 14 · 시청 0.3h · 노출 106 · CTR 3.8% · 48시간 3 · 누적(전체 기간)·예상 수익 카드는 화면에 없어 기존값 유지.",
+     "note": "YouTube Studio(2026-12-23, 내 채널 J STUDIO Stories 확인): 지난 28일 조회 14 · 시청 0.3h · 노출 106 · 구독자 0. 전체 기간 조회·28일 예상 수익 미표시.",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -5364,7 +5364,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2026-12-23 05:05 KST, '내 채널 오늘의 로켓특가' 확인, 지난 28일 11.24~12.21 합계): 구독자 0 · 28일 조회 1,157 · 시청 1.3h · 노출 183 · CTR 2.2% · 48시간 16 · 누적·예상 수익 카드는 화면에 없어 기존값 유지.",
+     "note": "YouTube Studio(2026-12-23, 내 채널 오늘의 로켓특가 확인): 지난 28일 조회 1,157 · 시청 1.3h · 노출 183 · 구독자 0. 전체 기간 조회·28일 예상 수익·수익 창출 상태는 확인되지 않음.",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -5624,7 +5624,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2026-12-23 05:05 KST, '내 채널 주방살림 픽' 확인, 지난 28일 11.24~12.21 합계): 구독자 0 · 28일 조회 3,015 · 시청 4.1h · 노출 472 · CTR 2.1% · 48시간 192 · 누적·예상 수익 카드는 화면에 없어 기존값 유지.",
+     "note": "YouTube Studio(2026-12-23, 내 채널 주방살림 픽 확인): 지난 28일 조회 3,015 · 시청 4.1h · 노출 472 · 구독자 0. 전체 기간 조회·28일 예상 수익·수익 창출 상태는 확인되지 않음.",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
