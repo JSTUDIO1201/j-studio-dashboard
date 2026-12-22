@@ -16,19 +16,19 @@
 <style>
 :root{--navy:#0B1B2B;--navy2:#17395C;--ink:#16202B;--muted:#6B7A8C;--line:#EDF1F6;--bg:#F4F6FA;--green:#0F8A44;--greenbg:#E8F7EE;--amber:#B26A00;--amberbg:#FFF4E0;--gray:#6B7A8C;--graybg:#F1F3F6;--blue:#2F6FED}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html{margin:0;padding:0;background:#E7ECF3}
-body{margin:0 auto;width:100%;max-width:480px}
+html{margin:0;padding:0;background:#E7ECF3;overscroll-behavior:none;overscroll-behavior-y:none}
+body{margin:0 auto;width:100%;max-width:480px;overscroll-behavior:none;overscroll-behavior-y:none}
 body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 header{position:sticky;top:0;z-index:30;background:linear-gradient(155deg,#0B1B2B 0%,#17395C 100%);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 8px 24px -12px rgba(11,27,43,.5)}
 .brand{display:flex;align-items:center;gap:11px;min-width:0}
-.logo{width:36px;height:36px;border-radius:11px;background:linear-gradient(140deg,#4C8DFF,#2F6FED);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;letter-spacing:-.5px;box-shadow:0 4px 12px rgba(47,111,237,.4);flex:none}
+.logo{width:36px;height:36px;border-radius:11px;display:block;object-fit:cover;flex:none;background:#1c1b19;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 4px 12px rgba(0,0,0,.35)}
 h1{margin:0;font-size:15px;font-weight:700;letter-spacing:.2px}
 .sub{margin:2px 0 0;font-size:11px;color:rgba(255,255,255,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #refresh{width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.13);color:#fff;font-size:19px;line-height:1;display:flex;align-items:center;justify-content:center;flex:none;transition:background .2s}
 #refresh:active{background:rgba(255,255,255,.26)}
 #refresh.loading svg{animation:spin .9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-main{padding:14px 14px 10px}
+main{padding:14px 14px 10px;overscroll-behavior-y:contain}
 .card{background:#fff;border-radius:18px;padding:16px;margin-bottom:12px;box-shadow:0 1px 2px rgba(16,24,40,.05),0 10px 26px -18px rgba(16,24,40,.28)}
 .sect{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.4px;margin:20px 4px 9px;display:flex;align-items:baseline;justify-content:space-between;gap:8px}
 .sect em{font-style:normal;font-weight:600;font-size:10.5px;letter-spacing:0}
@@ -287,7 +287,7 @@ nav button .n{font-size:9px;color:var(--muted);font-weight:700}
 <body>
 <header>
   <div class="brand">
-    <div class="logo">J</div>
+    <img class="logo" src="./icon-180.png?v=20261222" alt="" width="36" height="36" aria-hidden="true">
     <div style="min-width:0">
       <h1>J STUDIO 업무 대시보드</h1>
       <p class="sub" id="asof">불러오는 중…</p>
@@ -303,16 +303,16 @@ nav button .n{font-size:9px;color:var(--muted);font-weight:700}
 </main>
 
 <nav>
-  <button data-tab="summary" class="on"><span class="ic">▦</span><span>요약</span></button>
+  <button data-tab="summary"><span class="ic">▦</span><span>요약</span></button>
   <button data-tab="books"><span class="ic">▤</span><span>동화책</span></button>
   <button data-tab="coloring"><span class="ic">◐</span><span>컬러링북</span></button>
-  <button data-tab="plan"><span class="ic">◷</span><span>일정</span></button>
+  <button data-tab="plan" class="on"><span class="ic">◷</span><span>일정</span></button>
   <button data-tab="youtube"><span class="ic">▶</span><span>유튜브</span></button>
   <button data-tab="insta"><span class="ic">◙</span><span>인스타</span></button>
   <button data-tab="settle"><span class="ic">₩</span><span>정산</span></button>
 </nav>
 <script>
-var TAB = 'summary';
+var TAB = 'plan';
 var SETTLE_SUB = 'ebook';  /* 정산 하위 탭: 'ebook'(전자책·유튜브) | 'coupang' */
 var CP_CH = 0;             /* 정산 > 쿠팡 파트너스 채널 버튼 위치 */
 var D = null; /* window.D 를 그대로 가리킨다(아래에서 연결) */
@@ -655,7 +655,7 @@ function ytSummaryCard(d){
 }
 var YT_SEL = 0;
 function ytTabsBar(ys){
-  var html = '<div class="yt-tabs">';
+  var html = '<div class="yt-tabs" data-scroll-key="yt">';
   ys.cs.forEach(function(s, i){
     html += '<button type="button" class="yt-tab' + (i === YT_SEL ? ' on' : '') + '" data-yt="' + i + '">' +
       '<span class="em">' + esc(s.ch.emoji || '▶') + '</span>' + esc(s.ch.name) + '</button>';
@@ -1364,7 +1364,7 @@ function settleSummaryCard(d){
 }
 function settleSubTabs(){
   var sub = (SETTLE_SUB === 'coupang') ? 'coupang' : 'ebook';
-  return '<div class="yt-tabs" style="margin:2px 0 12px">' +
+  return '<div class="yt-tabs" data-scroll-key="settle" style="margin:2px 0 12px">' +
     '<button type="button" class="yt-tab' + (sub === 'ebook' ? ' on' : '') + '" data-settle="ebook"><span class="em">📚</span>전자책·유튜브</button>' +
     '<button type="button" class="yt-tab' + (sub === 'coupang' ? ' on' : '') + '" data-settle="coupang"><span class="em">🛒</span>쿠팡 파트너스</button>' +
     '</div>';
@@ -1446,7 +1446,7 @@ function viewCoupang(d){
   var base = ch.metrics || cm;
   var html = '';
 
-  html += '<div class="yt-tabs" style="margin:2px 0 8px">';
+  html += '<div class="yt-tabs" data-scroll-key="cp" style="margin:2px 0 8px">';
   chs.forEach(function(c, i){
     if (c.url) {
       /* 인스타처럼 파트너스 실적 대신 채널 자체로 보내는 운영 채널은 링크 버튼으로 */
@@ -1510,6 +1510,43 @@ function viewCoupang(d){
   return html;
 }
 
+/* ── 가로 스크롤 탭줄(.yt-tabs) 스크롤 위치를 다시 그려도 유지한다 ──
+   하위 탭을 누르면 view 를 통째로 다시 그리면서 scrollLeft 가 0 으로 돌아가던 문제(2026-12-22).
+   그리기 전에 각 탭줄의 scrollLeft 를 저장했다가 새 DOM 에 되돌리고,
+   누른 탭이 잘려 있으면 그 탭만 최소한으로 보이게 맞춘다. */
+function stripScrollKey(s, i){ return s.getAttribute('data-scroll-key') || ('yt-tabs:' + i); }
+function saveStripScroll(){
+  var saved = {}, ss = document.querySelectorAll('.yt-tabs');
+  for (var i = 0; i < ss.length; i++) saved[stripScrollKey(ss[i], i)] = ss[i].scrollLeft;
+  return saved;
+}
+function restoreStripScroll(saved){
+  if (!saved) return;
+  var ss = document.querySelectorAll('.yt-tabs');
+  for (var i = 0; i < ss.length; i++) {
+    var k = stripScrollKey(ss[i], i);
+    if (Object.prototype.hasOwnProperty.call(saved, k)) {
+      try { ss[i].scrollLeft = saved[k]; } catch (e) {}
+    }
+  }
+}
+function keepActiveSubTabInView(){
+  /* 탭줄이 한 화면에 둘일 수 있다(정산: 전자책·유튜브/쿠팡 파트너스 + 쿠팡 채널) — 모든 탭줄을 살핀다 */
+  var strips = document.querySelectorAll('.yt-tabs');
+  for (var i = 0; i < strips.length; i++) {
+    var strip = strips[i];
+    var act = strip.querySelector('.yt-tab.on');
+    if (!act) continue;
+    var sr = strip.getBoundingClientRect(), r = act.getBoundingClientRect();
+    if (r.left >= sr.left - 1 && r.right <= sr.right + 1) continue;   /* 이미 다 보이면 가만히 둔다 */
+    try {
+      act.scrollIntoView({ inline: 'nearest', block: 'nearest', behavior: 'smooth' });
+    } catch (e) {
+      if (r.left < sr.left) strip.scrollLeft -= (sr.left - r.left) + 8;
+      else if (r.right > sr.right) strip.scrollLeft += (r.right - sr.right) + 8;
+    }
+  }
+}
 function render(){
   if (window.D) D = window.D;
   if (!D) return;
@@ -1520,6 +1557,7 @@ function render(){
   }
   var dash = (D.meta && D.meta.as_of) || '';
   document.getElementById('asof').textContent = '기준 ' + dash + ' · 불러옴';
+  var stripScroll = saveStripScroll();
   var html = '';
   if (TAB === 'summary') html = viewSummary(D);
   else if (TAB === 'books') html = viewBooks(D);
@@ -1531,6 +1569,11 @@ function render(){
   document.getElementById('view').innerHTML = html;
   var navs = document.querySelectorAll('nav button');
   for (var i = 0; i < navs.length; i++) navs[i].className = navs[i].getAttribute('data-tab') === TAB ? 'on' : '';
+  restoreStripScroll(stripScroll);
+  requestAnimationFrame(function(){
+    restoreStripScroll(stripScroll);
+    keepActiveSubTabInView();
+  });
 }
 
 function load(){
