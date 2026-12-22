@@ -3623,19 +3623,28 @@
    },
    {
     "date": "2026-12-13 (일)",
-    "items": "동화책 5·6권 등록 · 컬러링북 포근한 숲속 Vol.2·3 등록"
+    "items": "동화책 아동 5권(The Little Sea Turtle’s Starlight Swim)·유아 3권(Goodnight, Sleepy Bunny) → In review(13:18 Live) · 컬러링북 Cozy Forest Vol.2·3 In review",
+    "done": true
    },
    {
     "date": "2026-12-20 (일)",
-    "items": "동화책 7·8권 등록"
+    "items": "동화책 아동 6권(The Little Rainy-Day Mushroom House)·유아 1권(Moo, Woof, Hello!) → In review(12/22 Live) · 컬러링북 Cozy Cats & Dogs Vol.1·2 In review",
+    "done": true
    },
    {
     "date": "2026-12-27 (일)",
-    "items": "동화책 9·10권 등록 (1~10권 완결)"
+    "done": false,
+    "items": "KDP 주간 등록 — 종이책: 귀여운 고양이·강아지의 일상 Vol. 3 · 빵집·디저트가게 Vol. 1 / 전자책: 아동 7권 The Starlight Cloud Train + 유아 2권 Where Is the Red Ball?"
    },
    {
-    "date": "2027-01-31 (일)",
-    "items": "동화책 19·20권 등록 (20권 전체 완료)"
+    "date": "2027-01-03 (일)",
+    "done": false,
+    "items": "KDP 주간 등록 — 종이책: 빵집·디저트가게 Vol. 2 · 빵집·디저트가게 Vol. 3 / 전자책: 아동 8권 Sunny’s Little Garden Picnic + 유아 4권 Beep, Honk, Zoom! (판권 © 2027)"
+   },
+   {
+    "date": "2027-01-10 (일)",
+    "done": false,
+    "items": "KDP 주간 등록 — 종이책: 아기 동물·탈것 Vol. 1 Baby Animals · 아기 동물·탈것 Vol. 2 Little Rides / 전자책: 아동 9권 The Snowman’s Warm Red Scarf + 유아 5권 Yum, Yum, Fruit! (판권 © 2027)"
    }
   ],
   "today": [
@@ -3839,7 +3848,310 @@
     "time": "21:15",
     "title": "21시 점검 — 판매·구독 변동 없음"
    }
-  ]
+  ],
+  "updated": "2026-12-22 12:44 KST",
+  "upcoming": [
+   {
+    "id": "coloring-20261223",
+    "date": "2026-12-23",
+    "time": "09:30",
+    "kind": "coloring",
+    "title": "컬러링북 1~3세 유아용 제작",
+    "detail": "새 테마 1시리즈 3권 · 135장 → 검로드·핀터레스트·드라이브 공개 · 연령대 교대",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
+   },
+   {
+    "id": "storybook-20261223",
+    "date": "2026-12-23",
+    "time": "10:30",
+    "kind": "storybook",
+    "title": "격주 동화책 4권 제작 · 첫 실행",
+    "detail": "유아 2권 + 아동 2권 → KDP 전자책 대기열 보충",
+    "action": "📖-격주-동화책-4권-제작"
+   },
+   {
+    "id": "kdp-paper-20261227",
+    "date": "2026-12-27",
+    "time": "09:05",
+    "kind": "kdp-paper",
+    "title": "KDP 종이책 2권 출간 (컬러링북)",
+    "detail": "귀여운 고양이·강아지의 일상 Vol. 3 · 빵집·디저트가게 Vol. 1",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
+   },
+   {
+    "id": "kdp-ebook-20261227",
+    "date": "2026-12-27",
+    "time": "09:20",
+    "kind": "kdp-ebook",
+    "title": "KDP 전자책 2권 출간 (동화책)",
+    "detail": "아동 7권 The Starlight Cloud Train + 유아 2권 Where Is the Red Ball?",
+    "action": "📚-동화책-3권-kdp-출간-마무리"
+   },
+   {
+    "id": "year-2027",
+    "date": "2027-01-03",
+    "time": "",
+    "kind": "rule",
+    "title": "2027-01-03 (일) 이후 KDP 등록분부터 판권 © 2027 J STUDIO 교체 필수",
+    "detail": "내지·표지·디지털 PDF 모두 © 2027로 재생성 · 2027년에 공개·발행·업로드되는 모든 것이 해당",
+    "action": ""
+   }
+  ],
+  "routines": [
+   {
+    "id": "coloring-daily",
+    "group": "core",
+    "icon": "palette",
+    "short": "컬러링",
+    "title": "컬러링북 1시리즈 제작·출간",
+    "when": "매일 09:30",
+    "every": "매일",
+    "time": "09:30",
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "desc": "3권 · 135장 → 검로드·핀터레스트·드라이브 공개",
+    "next": "2026-12-23 09:30",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
+   },
+   {
+    "id": "storybook-biweekly",
+    "group": "core",
+    "icon": "book",
+    "short": "동화 4권",
+    "title": "동화책 4권 제작",
+    "when": "격주 수 10:30",
+    "every": "격주",
+    "time": "10:30",
+    "days": [
+     3
+    ],
+    "desc": "유아 2권 + 아동 2권 → KDP 전자책 대기열 보충",
+    "next": "2026-12-23 10:30",
+    "action": "📖-격주-동화책-4권-제작",
+    "next_note": "첫 실행"
+   },
+   {
+    "id": "kdp-paper-weekly",
+    "group": "core",
+    "icon": "paper",
+    "short": "종이책",
+    "title": "KDP 종이책 (컬러링북)",
+    "when": "매주 일 09:05",
+    "every": "매주",
+    "time": "09:05",
+    "days": [
+     7
+    ],
+    "desc": "최대 2권 · KDP 주간 한도 리셋(09:00) 직후 제출",
+    "next": "2026-12-27 09:05",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
+   },
+   {
+    "id": "kdp-ebook-weekly",
+    "group": "core",
+    "icon": "ebook",
+    "short": "전자책",
+    "title": "KDP 전자책 (동화책)",
+    "when": "매주 일 09:20",
+    "every": "매주",
+    "time": "09:20",
+    "days": [
+     7
+    ],
+    "desc": "2권 · 유아 1 + 아동 1 짝지어 등록",
+    "next": "2026-12-27 09:20",
+    "action": "📚-동화책-3권-kdp-출간-마무리"
+   },
+   {
+    "id": "rocket-daily",
+    "group": "channel",
+    "icon": "video",
+    "short": "로켓특가",
+    "title": "오늘의 로켓특가 쇼츠",
+    "when": "매일 07:20",
+    "every": "매일",
+    "time": "07:20",
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "desc": "쿠팡 골드박스 오픈에 맞춰 상품 5종 쇼츠 업로드",
+    "next": "2026-12-23 07:20",
+    "action": "🚀-오늘의-로켓특가-매일-쇼츠-제작-및-업로드"
+   },
+   {
+    "id": "kitchen-daily",
+    "group": "channel",
+    "icon": "video",
+    "short": "주방살림",
+    "title": "주방살림 픽 쇼츠",
+    "when": "매일 18:30",
+    "every": "매일",
+    "time": "18:30",
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "desc": "주방·살림 꿀템 4~5종 · 5일 치 예약 업로드",
+    "next": "2026-12-22 18:30",
+    "action": "🍳-주방살림-픽-매일-쇼츠-제작-및-업로드"
+   },
+   {
+    "id": "mood-twice",
+    "group": "channel",
+    "icon": "music",
+    "short": "무드",
+    "title": "작은방 무드연구소 플레이리스트",
+    "when": "화·금 19:30",
+    "every": "주 2회",
+    "time": "19:30",
+    "days": [
+     2,
+     5
+    ],
+    "desc": "한국·동양풍 전통 연주곡 플레이리스트",
+    "next": "2026-12-22 19:30",
+    "action": "🏮-작은방-무드연구소-플레이리스트-업로드"
+   }
+  ],
+  "rules": [
+   {
+    "label": "주간 한도",
+    "text": "포맷별 주 2권 생성 + 주 2권 제출 (두 한도는 별개)"
+   },
+   {
+    "label": "한도 리셋",
+    "text": "매주 일요일 00:00 UTC = 09:00 KST"
+   },
+   {
+    "label": "연도 표기",
+    "text": "2027년에 공개·발행·업로드되는 모든 것은 © 2027 J STUDIO"
+   }
+  ],
+  "queues": {
+   "coloring": {
+    "label": "컬러링북 · KDP 페이퍼백",
+    "note": "남은 대기 55권 중 상위 6권",
+    "total": 55,
+    "items": [
+     {
+      "when": "12/27 1순위",
+      "date": "2026-12-27",
+      "title": "귀여운 고양이·강아지의 일상 Vol. 3"
+     },
+     {
+      "when": "12/27 2순위",
+      "date": "2026-12-27",
+      "title": "빵집·디저트가게 Vol. 1"
+     },
+     {
+      "when": "1/3 1순위",
+      "date": "2027-01-03",
+      "title": "빵집·디저트가게 Vol. 2"
+     },
+     {
+      "when": "1/3 2순위",
+      "date": "2027-01-03",
+      "title": "빵집·디저트가게 Vol. 3"
+     },
+     {
+      "when": "1/10 1순위",
+      "date": "2027-01-10",
+      "title": "아기 동물·탈것 Vol. 1 Baby Animals"
+     },
+     {
+      "when": "1/10 2순위",
+      "date": "2027-01-10",
+      "title": "아기 동물·탈것 Vol. 2 Little Rides"
+     }
+    ]
+   },
+   "storybook_child": {
+    "label": "동화책 · 아동 (3~6세)",
+    "note": "대기 14권 중 다음 차례 6권",
+    "total": 14,
+    "items": [
+     {
+      "when": "12/27 배정",
+      "date": "2026-12-27",
+      "title": "아동 7권 · The Starlight Cloud Train",
+      "sub": "꿈나라 역으로 떠나는 마지막 구름 기차"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "아동 8권 · Sunny’s Little Garden Picnic",
+      "sub": "해바라기 정원에서 연 여름 소풍"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "아동 9권 · The Snowman’s Warm Red Scarf",
+      "sub": "눈사람에게 찾아온 가장 따뜻한 겨울밤"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "아동 10권 · Ollie’s First Moonlit Flight",
+      "sub": "작은 날개로 처음 밤하늘을 나는 부엉이"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "아동 11권 · Maple and the Acorn Post Office",
+      "sub": "도토리 우체국에 도착한 가을 편지들"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "아동 12권 · Pebble’s Little Paper Boat",
+      "sub": "저녁 강에 종이배를 띄우는 개구리"
+     }
+    ]
+   },
+   "storybook_toddler": {
+    "label": "동화책 · 유아 (1~3세)",
+    "note": "남은 대기 3권",
+    "total": 3,
+    "items": [
+     {
+      "when": "12/27 배정",
+      "date": "2026-12-27",
+      "title": "유아 2권 · Where Is the Red Ball?",
+      "sub": "빨간 공을 찾으며 색깔을 하나씩 만나는 첫 색깔 책"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "유아 4권 · Beep, Honk, Zoom!",
+      "sub": "소리로 배우는 탈것 아홉 가지와 하루의 끝"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "유아 5권 · Yum, Yum, Fruit!",
+      "sub": "과일을 하나씩 맛보는 첫 과일·색깔 책"
+     }
+    ]
+   }
+  }
  },
  "settlement": {
   "as_of": "2026-12-22 12:08 KST",
