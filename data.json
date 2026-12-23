@@ -1704,7 +1704,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(2026-12-24 05:02 KST 화면): Analytics 2026.11.23~12.23 Views 244 · Sales 1건(무료 샘플 FREE Cozy Rooms Sample Pack, $0) → 유료 0 · Downloads 2건 · Total $0 · Total earnings $0 · Balance $0. Products Published 115 · Unpublished 6 (합 121) → products_count 125 유지.",
+  "note": "Gumroad(2026-12-24 06:02 KST 화면): Analytics 2026.11.23~12.23 Views 244 · Sales 1건(무료 샘플 FREE Cozy Rooms Sample Pack, $0) → 유료 0 · Downloads 2건 · Total $0 · Total earnings $0 · Balance $0. Products Published 115 · Unpublished 6 (합 121) → products_count 125 유지.",
   "paid_sales": 0,
   "products": [
    {
@@ -3539,11 +3539,11 @@
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-24 05:05 KST",
+  "as_of": "2026-12-24 06:10 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영 · 12/20 09:52~09:59 KDP 동화책 2권 제출(In review: 아동 6권 A1KD4CSATXFCPE · 유아 1권 A3ILWIW8FTFM4Y) 반영 · 12/20 09:38 컬러링북 회차 Baby Garden & Backyard Friends(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/21 12:30 컬러링북 회차 Magic Circus & Carnival Parade(4~7세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/22 컬러링북 회차 The Cozy Village Library(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/22 저녁 작은방 무드연구소 9편 예약 업로드·6편 공개·조회수 갱신 반영 · 12/23 10:50 격주 동화책 4권 제작(© 2027, 아동 21·22권 + 유아 6·7권) → Drive 업로드·정산표·대기열 반영 · 12/23 컬러링북 회차 Baby's First Winter(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/23 밤 작은방 무드연구소 ASMR 6편 예약 업로드·조회수 갱신 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-24T05:45:40+09:00"
+  "updated_at": "2026-12-24T06:11:08+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
@@ -3551,7 +3551,7 @@
   "clicks_24h": 0,
   "engagement_24h": 0,
   "impressions_24h": 135,
-  "note": "Pinterest 분석(2026-12-24 05:03 KST, @JSTUDIO1201 확인): 지난 24시간(12.22~12.23) 노출 135(101→135) · 참여 0 · 아웃바운드 0 · 저장 0 · 핀 클릭 0. 지난 30일(11.23~12.23) 노출 1,308 · 참여 17 · 핀 클릭 17 · 총 독자 122 · 참여 독자 3. 프로필 모든 핀 131개 표시 → 기존 132 유지. 팔로워 0명.",
+  "note": "Pinterest 분석(2026-12-24 06:03 KST, JSTUDIO1201 확인): 지난 24시간(12.22~12.23) 카드가 '표시할 데이터가 충분하지 않습니다'라 노출·참여·아웃바운드·저장·핀 클릭 모두 '-' → 못 읽음, 기존값 유지. 지난 30일(11.17~12.17) 노출 1,059 · 참여 17 · 아웃바운드 0 · 저장 0 · 총 독자 81 · 참여 독자 3. 프로필 핀 총개수 표시 없음 → 기존 132 유지. 팔로워 0명.",
   "outbound_clicks_24h": 0,
   "pins": 132,
   "saves_24h": 0
@@ -4027,6 +4027,11 @@
   ],
   "today": [
    {
+    "time": "06:11",
+    "title": "06시 점검 — 클라우드 갱신 (KDP 로그인 막힘)",
+    "detail": "KDP Amazon 로그인 막힘(기존값 유지) · Gumroad Views 244·유료 0·무료 2 · Pinterest 24h 카드 빈값(기존값 유지)·30일 1,059·핀 132 유지 · YT stories 14·0.3h / rocket 1,158·1.3h·48h 6 / kitchen 3,037·4.1h · 12/23 쇼츠 24→27회·조회율 56.3%"
+   },
+   {
     "detail": "Gumroad Views 244·유료 0·무료 2 / Pinterest 24h 노출 135(101→135)·30일 1,308 / YT stories 14·0.3h, rocket 1,158·1.3h·48h 6, kitchen 3,037·4.1h·48h 60. KDP는 Amazon 로그인에서 막혀 기존값 유지.",
     "time": "05:45",
     "title": "05시 점검 — 클라우드 갱신 (KDP 로그인 막힘)"
@@ -4220,11 +4225,6 @@
     "detail": "KDP units 0·KENP 0·로열티 $0.00 · Gumroad Total earnings $0·무료 2 · Pinterest 24시간 노출 18·클릭 0 · YouTube 3채널 구독자 0·28일 조회 12/1.1천/2.8천 그대로",
     "time": "11:14",
     "title": "11시 점검 — 판매·정산 변화 없음, Pinterest 24시간 노출 18"
-   },
-   {
-    "detail": "KDP Reports 수치 카드 미표시(판매 문구도 안 뜸) · Gumroad Views 187·Revenue $0·다운로드 2 · Pinterest 24시간 지표 미표시 · YouTube Studio 3채널 인사이트 미로딩(구독자 0 유지)",
-    "time": "10:09",
-    "title": "10시 점검 — Gumroad 조회 184→187, 판매·정산 변화 없음"
    }
   ],
   "upcoming": [
@@ -4277,7 +4277,7 @@
   "updated": "2026-12-24 04:07 KST"
  },
  "settlement": {
-  "as_of": "2026-12-24 05:05 KST",
+  "as_of": "2026-12-24 06:10 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -4906,7 +4906,7 @@
   "storybooks_waiting": 21
  },
  "youtube": {
-  "as_of": "2026-12-24 05:05 KST",
+  "as_of": "2026-12-24 06:10 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -5303,7 +5303,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-24 05:20 KST, 내 채널 J STUDIO Stories 확인): 구독자 0 · 지난 28일 조회 14 · 시청 0.3h · 48시간 없음 · 노출·누적·예상 수익은 화면 렌더가 비어 못 읽음 → 기존값 유지. 최신 Shorts The Blanket Fort 1회·평균 조회율 11.7%·좋아요 0.",
+     "note": "YouTube Studio(2026-12-24 06:04 KST, 내 채널 J STUDIO Stories 확인): 구독자 0 · 지난 28일 조회 14 · 시청 0.3h · 48시간 0 · 수익 창출 시작 전. 노출·누적·예상 수익·최근 영상별 평균 조회율·좋아요는 화면에서 못 읽음 → 기존값 유지.",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -5585,7 +5585,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-24 05:36 KST, 내 채널 오늘의 로켓특가 확인): 구독자 0 · 지난 28일(11.25~12.22) 조회 1,158 · 시청 1.3h · 노출 191 · CTR 2.1% · 48시간 6. 예상 수익 카드 없음 · 수익 창출 시작 전(유효 Shorts 조회수 140회). 최신 12/23 겨울 데일리 케어 5종 1회·평균 조회율 92.8%·좋아요 0.",
+     "note": "YouTube Studio(2026-12-24 06:04 KST, 내 채널 오늘의 로켓특가 확인): 구독자 0 · 지난 28일 조회 1.1천회(약, 기존 1,158 유지) · 시청 1.3h · 48시간 6 · 수익 창출 시작 전. 노출·예상 수익은 못 읽음 → 기존값 유지. 최신 12/23 겨울 데일리 케어 5종 1회, 12/22 5회, 12/21 8회, 12/20 34회, 12/19 7회(변동 없음).",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -5855,7 +5855,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "YouTube Studio(2026-12-24 05:44 KST, 내 채널 주방살림 픽 확인): 구독자 0 · 지난 28일(11.25~12.22) 조회 3,037 · 시청 4.1h · 노출 485 · CTR 2.1% · 48시간 60(49→60). 예상 수익 카드 없음 · 수익 창출 시작 전(유효 Shorts 조회수 491회). 최신 12/23 설거지 주방세제·세제통 4종 목록 24회(실적 카드 31)·평균 조회율 58%·좋아요 0, 12/22 23회, 12/21 166회.",
+     "note": "YouTube Studio(2026-12-24 06:04 KST, 내 채널 주방살림 픽 확인): 구독자 0 · 지난 28일 조회 3천회(약, 기존 3,037 유지) · 시청 4.1h · 수익 창출 시작 전(유효 Shorts 조회수 491회). 노출·예상 수익·48시간 총계는 못 읽음 → 기존값 유지. 최신 12/22 23회, 12/21 166회.",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -6064,14 +6064,14 @@
       "views": 23
      },
      {
-      "avg_view_pct": 58,
+      "avg_view_pct": 56.3,
       "date": "2026-12-23",
       "likes": 0,
-      "note": "2026-12-24 05:44 KST Studio 콘텐츠 목록 24회(최근 Shorts 실적 카드 31회) · 평균 조회율 58% · 좋아요 0",
+      "note": "2026-12-24 06:04 KST Studio 콘텐츠 목록 27회(최근 Shorts 실적 카드 32회) · 평균 조회율 56.3% · 좋아요 0",
       "published": "2026-12-23",
       "status": "공개",
       "title": "설거지 주방세제·세제통 4종 | 3만원이면 설거지 준비 끝 #shorts #주방꿀템 #살림템",
-      "views": 24
+      "views": 27
      },
      {
       "date": "2026-12-24",
