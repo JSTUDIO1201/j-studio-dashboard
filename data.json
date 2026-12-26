@@ -3913,181 +3913,188 @@
   ],
   "queues": {
    "coloring": {
-    "items": [
-     {
-      "date": "2026-12-27",
-      "title": "귀여운 고양이·강아지의 일상 Vol. 3",
-      "when": "12/27 1순위"
-     },
-     {
-      "date": "2026-12-27",
-      "title": "빵집·디저트가게 Vol. 1",
-      "when": "12/27 2순위"
-     },
-     {
-      "date": "2027-01-03",
-      "title": "빵집·디저트가게 Vol. 2",
-      "when": "1/3 1순위"
-     },
-     {
-      "date": "2027-01-03",
-      "title": "빵집·디저트가게 Vol. 3",
-      "when": "1/3 2순위"
-     },
-     {
-      "date": "2027-01-10",
-      "title": "아기 동물·탈것 Vol. 1 Baby Animals",
-      "when": "1/10 1순위"
-     },
-     {
-      "date": "2027-01-10",
-      "title": "아기 동물·탈것 Vol. 2 Little Rides",
-      "when": "1/10 2순위"
-     }
-    ],
     "label": "컬러링북 · KDP 페이퍼백",
     "note": "남은 대기 61권 중 상위 6권",
-    "total": 61
+    "total": 61,
+    "items": [
+     {
+      "when": "12/27 1순위",
+      "date": "2026-12-27",
+      "title": "귀여운 고양이·강아지의 일상 Vol. 3"
+     },
+     {
+      "when": "12/27 2순위",
+      "date": "2026-12-27",
+      "title": "빵집·디저트가게 Vol. 1"
+     },
+     {
+      "when": "1/3 1순위",
+      "date": "2027-01-03",
+      "title": "빵집·디저트가게 Vol. 2"
+     },
+     {
+      "when": "1/3 2순위",
+      "date": "2027-01-03",
+      "title": "빵집·디저트가게 Vol. 3"
+     },
+     {
+      "when": "1/10 1순위",
+      "date": "2027-01-10",
+      "title": "아기 동물·탈것 Vol. 1 Baby Animals"
+     },
+     {
+      "when": "1/10 2순위",
+      "date": "2027-01-10",
+      "title": "아기 동물·탈것 Vol. 2 Little Rides"
+     }
+    ]
    },
    "storybook_child": {
-    "items": [
-     {
-      "date": "2026-12-27",
-      "sub": "꿈나라 역으로 떠나는 마지막 구름 기차",
-      "title": "아동 7권 · The Starlight Cloud Train",
-      "when": "12/27 배정"
-     },
-     {
-      "date": "",
-      "sub": "해바라기 정원에서 연 여름 소풍",
-      "title": "아동 8권 · Sunny’s Little Garden Picnic",
-      "when": "다음 차례"
-     },
-     {
-      "date": "",
-      "sub": "눈사람에게 찾아온 가장 따뜻한 겨울밤",
-      "title": "아동 9권 · The Snowman’s Warm Red Scarf",
-      "when": "다음 차례"
-     },
-     {
-      "date": "",
-      "sub": "작은 날개로 처음 밤하늘을 나는 부엉이",
-      "title": "아동 10권 · Ollie’s First Moonlit Flight",
-      "when": "다음 차례"
-     },
-     {
-      "date": "",
-      "sub": "도토리 우체국에 도착한 가을 편지들",
-      "title": "아동 11권 · Maple and the Acorn Post Office",
-      "when": "다음 차례"
-     },
-     {
-      "date": "",
-      "sub": "저녁 강에 종이배를 띄우는 개구리",
-      "title": "아동 12권 · Pebble’s Little Paper Boat",
-      "when": "다음 차례"
-     }
-    ],
     "label": "동화책 · 아동 (3~6세)",
     "note": "대기 16권 중 다음 차례 6권",
-    "total": 16
-   },
-   "storybook_toddler": {
+    "total": 16,
     "items": [
      {
+      "when": "12/27 배정",
       "date": "2026-12-27",
-      "sub": "빨간 공을 찾으며 색깔을 하나씩 만나는 첫 색깔 책",
-      "title": "유아 2권 · Where Is the Red Ball?",
-      "when": "12/27 배정"
+      "title": "아동 7권 · The Starlight Cloud Train",
+      "sub": "꿈나라 역으로 떠나는 마지막 구름 기차"
      },
      {
+      "when": "다음 차례",
       "date": "",
-      "sub": "소리로 배우는 탈것 아홉 가지와 하루의 끝",
-      "title": "유아 4권 · Beep, Honk, Zoom!",
-      "when": "다음 차례"
+      "title": "아동 8권 · Sunny’s Little Garden Picnic",
+      "sub": "해바라기 정원에서 연 여름 소풍"
      },
      {
+      "when": "다음 차례",
       "date": "",
-      "sub": "과일을 하나씩 맛보는 첫 과일·색깔 책",
-      "title": "유아 5권 · Yum, Yum, Fruit!",
-      "when": "다음 차례"
+      "title": "아동 9권 · The Snowman’s Warm Red Scarf",
+      "sub": "눈사람에게 찾아온 가장 따뜻한 겨울밤"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "아동 10권 · Ollie’s First Moonlit Flight",
+      "sub": "작은 날개로 처음 밤하늘을 나는 부엉이"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "아동 11권 · Maple and the Acorn Post Office",
+      "sub": "도토리 우체국에 도착한 가을 편지들"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "아동 12권 · Pebble’s Little Paper Boat",
+      "sub": "저녁 강에 종이배를 띄우는 개구리"
      }
-    ],
+    ]
+   },
+   "storybook_toddler": {
     "label": "동화책 · 유아 (1~3세)",
     "note": "남은 대기 5권",
-    "total": 5
+    "total": 5,
+    "items": [
+     {
+      "when": "12/27 배정",
+      "date": "2026-12-27",
+      "title": "유아 2권 · Where Is the Red Ball?",
+      "sub": "빨간 공을 찾으며 색깔을 하나씩 만나는 첫 색깔 책"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "유아 4권 · Beep, Honk, Zoom!",
+      "sub": "소리로 배우는 탈것 아홉 가지와 하루의 끝"
+     },
+     {
+      "when": "다음 차례",
+      "date": "",
+      "title": "유아 5권 · Yum, Yum, Fruit!",
+      "sub": "과일을 하나씩 맛보는 첫 과일·색깔 책"
+     }
+    ]
    }
   },
   "routines": [
    {
-    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간",
+    "id": "coloring-daily",
+    "group": "core",
+    "icon": "palette",
+    "short": "컬러링",
+    "title": "컬러링북 1시리즈 제작·출간",
+    "when": "월·수·금 09:30",
+    "every": "매일",
+    "time": "09:30",
     "days": [
      1,
      3,
      5
     ],
     "desc": "3권 · 135장 → 검로드·핀터레스트·드라이브 공개",
-    "every": "매일",
-    "group": "core",
-    "icon": "palette",
-    "id": "coloring-daily",
     "next": "2026-12-28 09:30",
-    "short": "컬러링",
-    "time": "09:30",
-    "title": "컬러링북 1시리즈 제작·출간",
-    "when": "월·수·금 09:30"
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
    },
    {
-    "action": "📖-격주-동화책-4권-제작",
+    "id": "storybook-biweekly",
+    "group": "core",
+    "icon": "book",
+    "short": "동화 4권",
+    "title": "동화책 4권 제작",
+    "when": "격주 수 10:30",
+    "every": "격주",
+    "time": "10:30",
     "days": [
      3
     ],
     "desc": "유아 2권 + 아동 2권 → KDP 전자책 대기열 보충",
-    "every": "격주",
-    "group": "core",
-    "icon": "book",
-    "id": "storybook-biweekly",
     "next": "2027-01-06 10:30",
-    "next_note": "12/30은 건너뛰기 주",
-    "short": "동화 4권",
-    "time": "10:30",
-    "title": "동화책 4권 제작",
-    "when": "격주 수 10:30"
+    "action": "📖-격주-동화책-4권-제작",
+    "next_note": "12/30은 건너뛰기 주"
    },
    {
-    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간",
+    "id": "kdp-paper-weekly",
+    "group": "core",
+    "icon": "paper",
+    "short": "종이책",
+    "title": "KDP 종이책 (컬러링북)",
+    "when": "매주 일 09:05",
+    "every": "매주",
+    "time": "09:05",
     "days": [
      7
     ],
     "desc": "최대 2권 · KDP 주간 한도 리셋(09:00) 직후 제출",
-    "every": "매주",
-    "group": "core",
-    "icon": "paper",
-    "id": "kdp-paper-weekly",
     "next": "2026-12-27 09:05",
-    "short": "종이책",
-    "time": "09:05",
-    "title": "KDP 종이책 (컬러링북)",
-    "when": "매주 일 09:05"
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
    },
    {
-    "action": "📚-동화책-3권-kdp-출간-마무리",
+    "id": "kdp-ebook-weekly",
+    "group": "core",
+    "icon": "ebook",
+    "short": "전자책",
+    "title": "KDP 전자책 (동화책)",
+    "when": "매주 일 09:20",
+    "every": "매주",
+    "time": "09:20",
     "days": [
      7
     ],
     "desc": "2권 · 유아 1 + 아동 1 짝지어 등록",
-    "every": "매주",
-    "group": "core",
-    "icon": "ebook",
-    "id": "kdp-ebook-weekly",
     "next": "2026-12-27 09:20",
-    "short": "전자책",
-    "time": "09:20",
-    "title": "KDP 전자책 (동화책)",
-    "when": "매주 일 09:20"
+    "action": "📚-동화책-3권-kdp-출간-마무리"
    },
    {
-    "action": "🚀-오늘의-로켓특가-매일-쇼츠-제작-및-업로드",
+    "id": "rocket-daily",
+    "group": "channel",
+    "icon": "video",
+    "short": "로켓특가",
+    "title": "오늘의 로켓특가 쇼츠",
+    "when": "매일 07:20",
+    "every": "매일",
+    "time": "07:20",
     "days": [
      1,
      2,
@@ -4098,50 +4105,43 @@
      7
     ],
     "desc": "쿠팡 골드박스 오픈에 맞춰 상품 5종 쇼츠 업로드",
-    "every": "매일",
-    "group": "channel",
-    "icon": "video",
-    "id": "rocket-daily",
     "next": "2026-12-27 07:20",
-    "short": "로켓특가",
-    "time": "07:20",
-    "title": "오늘의 로켓특가 쇼츠",
-    "when": "매일 07:20"
+    "action": "🚀-오늘의-로켓특가-매일-쇼츠-제작-및-업로드"
    },
    {
-    "action": "🍳-주방살림-픽-매일-쇼츠-제작-및-업로드",
+    "id": "kitchen-daily",
+    "group": "channel",
+    "icon": "video",
+    "short": "주방살림",
+    "title": "주방살림 픽 쇼츠",
+    "when": "화·목·토 18:30",
+    "every": "매일",
+    "time": "18:30",
     "days": [
      2,
      4,
      6
     ],
     "desc": "주방·살림 꿀템 4~5종 · 5일 치 예약 업로드",
-    "every": "매일",
-    "group": "channel",
-    "icon": "video",
-    "id": "kitchen-daily",
     "next": "2026-12-29 18:30",
-    "short": "주방살림",
-    "time": "18:30",
-    "title": "주방살림 픽 쇼츠",
-    "when": "화·목·토 18:30"
+    "action": "🍳-주방살림-픽-매일-쇼츠-제작-및-업로드"
    },
    {
-    "action": "🏮-작은방-무드연구소-플레이리스트-업로드",
+    "id": "mood-twice",
+    "group": "channel",
+    "icon": "music",
+    "short": "무드",
+    "title": "작은방 무드연구소 플레이리스트",
+    "when": "화·금 19:30",
+    "every": "주 2회",
+    "time": "19:30",
     "days": [
      2,
      5
     ],
     "desc": "한국·동양풍 전통 연주곡 플레이리스트",
-    "every": "주 2회",
-    "group": "channel",
-    "icon": "music",
-    "id": "mood-twice",
     "next": "2026-12-29 19:30",
-    "short": "무드",
-    "time": "19:30",
-    "title": "작은방 무드연구소 플레이리스트",
-    "when": "화·금 19:30"
+    "action": "🏮-작은방-무드연구소-플레이리스트-업로드"
    }
   ],
   "rules": [
@@ -4362,52 +4362,52 @@
   ],
   "upcoming": [
    {
-    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간",
-    "date": "2026-12-27",
-    "detail": "귀여운 고양이·강아지의 일상 Vol. 3 · 빵집·디저트가게 Vol. 1",
     "id": "kdp-paper-20261227",
-    "kind": "kdp-paper",
-    "time": "09:05",
-    "title": "KDP 종이책 2권 출간 (컬러링북)"
-   },
-   {
-    "action": "📚-동화책-3권-kdp-출간-마무리",
     "date": "2026-12-27",
-    "detail": "아동 7권 The Starlight Cloud Train + 유아 2권 Where Is the Red Ball?",
+    "time": "09:05",
+    "kind": "kdp-paper",
+    "title": "KDP 종이책 2권 출간 (컬러링북)",
+    "detail": "귀여운 고양이·강아지의 일상 Vol. 3 · 빵집·디저트가게 Vol. 1",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
+   },
+   {
     "id": "kdp-ebook-20261227",
-    "kind": "kdp-ebook",
+    "date": "2026-12-27",
     "time": "09:20",
-    "title": "KDP 전자책 2권 출간 (동화책)"
+    "kind": "kdp-ebook",
+    "title": "KDP 전자책 2권 출간 (동화책)",
+    "detail": "아동 7권 The Starlight Cloud Train + 유아 2권 Where Is the Red Ball?",
+    "action": "📚-동화책-3권-kdp-출간-마무리"
    },
    {
-    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간",
-    "date": "2026-12-28",
-    "detail": "새 테마 1시리즈 3권 · 135장 → 검로드·핀터레스트·드라이브 공개 · 연령대 교대",
     "id": "coloring-20261228",
-    "kind": "coloring",
+    "date": "2026-12-28",
     "time": "09:30",
-    "title": "컬러링북 8~13세 초등·주니어용 제작"
+    "kind": "coloring",
+    "title": "컬러링북 8~13세 초등·주니어용 제작",
+    "detail": "새 테마 1시리즈 3권 · 135장 → 검로드·핀터레스트·드라이브 공개 · 연령대 교대",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
    },
    {
-    "action": "",
-    "date": "2027-01-03",
-    "detail": "내지·표지·디지털 PDF 모두 © 2027로 재생성 · 2027년에 공개·발행·업로드되는 모든 것이 해당",
     "id": "year-2027",
-    "kind": "rule",
+    "date": "2027-01-03",
     "time": "",
-    "title": "2027-01-03 (일) 이후 KDP 등록분부터 판권 © 2027 J STUDIO 교체 필수"
+    "kind": "rule",
+    "title": "2027-01-03 (일) 이후 KDP 등록분부터 판권 © 2027 J STUDIO 교체 필수",
+    "detail": "내지·표지·디지털 PDF 모두 © 2027로 재생성 · 2027년에 공개·발행·업로드되는 모든 것이 해당",
+    "action": ""
    },
    {
-    "action": "📖-격주-동화책-4권-제작",
-    "date": "2027-01-06",
-    "detail": "유아 2권 + 아동 2권 → KDP 전자책 대기열 보충",
     "id": "storybook-20270106",
-    "kind": "storybook",
+    "date": "2027-01-06",
     "time": "10:30",
-    "title": "격주 동화책 4권 제작"
+    "kind": "storybook",
+    "title": "격주 동화책 4권 제작",
+    "detail": "유아 2권 + 아동 2권 → KDP 전자책 대기열 보충",
+    "action": "📖-격주-동화책-4권-제작"
    }
   ],
-  "updated": "2026-12-27 02:54 KST"
+  "updated": "2026-12-27 04:10 KST"
  },
  "settlement": {
   "as_of": "2026-12-27 04:07 KST",
