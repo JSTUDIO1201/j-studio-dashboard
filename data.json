@@ -1836,7 +1836,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(2026-12-28 13:01 KST): Analytics 2026.11.27~2026.12.27 (UTC) · Views 299 · Sales 1($0 무료 Cozy Rooms Sample Pack) → 유료 0 · Downloads 2 · Total earnings $0 · Products 122 Published + 7 Unpublished = 129행 → products_count 130 유지",
+  "note": "Gumroad(2026-12-28 14:00 KST): Analytics 2026.11.27~2026.12.27 (UTC) · Views 308(299→) · Sales 1($0 무료 Cozy Rooms Sample Pack) → 유료 0 · Downloads 2 · Total earnings $0 · Products 125 Published + 6 Unpublished = 131행 → products_count 135 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -3273,61 +3273,61 @@
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/cozy-ice-skating-vol1",
     "name": "The Frozen Pond & Skate Rink Vol. 1",
+    "note": "7.6MB(110dpi) 48p · 8~13세 얼어붙은 연못·스케이트 오두막 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/28 공개 · 상품 ID vtsla",
     "platform": "Gumroad",
     "price": "$4.99",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "7.6MB(110dpi) 48p · 8~13세 얼어붙은 연못·스케이트 오두막 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/28 공개 · 상품 ID vtsla"
+    "views": 0
    },
    {
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/cozy-ice-skating-vol2",
     "name": "Lanterns & Cocoa Village Vol. 2",
+    "note": "10.7MB(140dpi) 48p · 8~13세 핫코코아·랜턴 마을 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/28 공개 · 상품 ID fxzhfz",
     "platform": "Gumroad",
     "price": "$4.99",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "10.7MB(140dpi) 48p · 8~13세 핫코코아·랜턴 마을 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/28 공개 · 상품 ID fxzhfz"
+    "views": 0
    },
    {
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/cozy-ice-skating-vol3",
     "name": "Twilight Ice Festival Vol. 3",
+    "note": "10.2MB(140dpi) 48p · 8~13세 별빛 아이스 페스티벌 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/28 공개 · 상품 ID uycuq",
     "platform": "Gumroad",
     "price": "$4.99",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "10.2MB(140dpi) 48p · 8~13세 별빛 아이스 페스티벌 45장 · 태그 10개 · 카테고리 Crafts for Children · 12/28 공개 · 상품 ID uycuq"
+    "views": 0
    },
    {
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/cozy-ice-skating-bundle",
     "name": "Cozy Ice Skating Village 1~3권 합본 번들",
+    "note": "138p PDF 17.1MB(135장, 110dpi) · 개별 대비 33% 할인 · 태그 10개 · 12/28 공개 · 상품 ID omkhm",
     "platform": "Gumroad",
     "price": "$9.99",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "138p PDF 17.1MB(135장, 110dpi) · 개별 대비 33% 할인 · 태그 10개 · 12/28 공개 · 상품 ID omkhm"
+    "views": 0
    },
    {
     "isbn": "",
     "link": "https://kejinny.gumroad.com/l/cozy-ice-skating-free-sample",
     "name": "Cozy Ice Skating Village 무료 샘플 5장",
+    "note": "$0+ · 7p 샘플 PDF 3.1MB · 표지+판권+샘플 5장 · 태그 10개 · 12/28 공개 · 상품 ID acqntp",
     "platform": "Gumroad",
     "price": "$0+",
     "sales": 0,
     "status": "Live",
-    "views": 0,
-    "note": "$0+ · 7p 샘플 PDF 3.1MB · 표지+판권+샘플 5장 · 태그 10개 · 12/28 공개 · 상품 ID acqntp"
+    "views": 0
    }
   ],
   "products_count": 135,
-  "revenue_usd": 0,
-  "views": 299
+  "revenue_usd": 0.0,
+  "views": 308
  },
  "instagram": {
   "account_type": "프로페셔널(크리에이터) · 쇼핑 및 유통",
@@ -3817,25 +3817,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP Reports(2026-12-28 13:00 KST): This month(December, 차트 02 Dec~28 Dec) · Processed orders 0 · KENP Pages 0 · Estimated royalties $0.00 · \"You have no sales to report.\" · \"We are unable to detect any sales activity for this time period.\"",
-  "royalty_usd": 0,
+  "reports_note": "KDP Reports(2026-12-28 14:00 KST): This month(December, 차트 30 Nov~28 Dec) · Processed orders 0 · KENP Pages 0 · Estimated royalties $0.00 · \"You have no sales to report.\" · \"We are unable to detect any sales activity for this time period.\" · Top royalty sources/marketplaces No data",
+  "royalty_usd": 0.0,
   "storybooks_note": "Kindle eBook 29권(아동 1~22권 + 유아 1~7권) · $3.99·70%·KDP Select · Live 8권(아동 1~6권 · 유아 1·3권) · In review 2권(아동 7권 The Starlight Cloud Train 12/27 14:01 A36TPV65IYY1VG · 유아 2권 Where Is the Red Ball? 12/27 14:11 A272TCMT729TQE Book 2) · 등록 대기 19권 · 3권 Pippin’s Snowy Morning Bakery QR 원고 교체 제출(12/27 14:23, Updates in review · youtu.be/K5nIHSJN2AA) · QR 완료: 1·2권(12/11 교체 제출)·유아 3권(QR판 등록·12/13) · QR 대기: 4권(영상 eMaZgTDjU5c 2027-01-01 예약 공개)·5·6권·유아 1권(낭독 영상 없음) · 다음 2027-01-03(일) 09:20 = 유아 4번 Beep, Honk, Zoom! + 아동 8권 Sunny’s Little Garden Picnic",
   "units": 0
  },
  "meta": {
-  "as_of": "2026-12-28 13:48 KST",
+  "as_of": "2026-12-28 14:15 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영 · 12/20 09:52~09:59 KDP 동화책 2권 제출(In review: 아동 6권 A1KD4CSATXFCPE · 유아 1권 A3ILWIW8FTFM4Y) 반영 · 12/20 09:38 컬러링북 회차 Baby Garden & Backyard Friends(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/21 12:30 컬러링북 회차 Magic Circus & Carnival Parade(4~7세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/22 컬러링북 회차 The Cozy Village Library(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/22 저녁 작은방 무드연구소 9편 예약 업로드·6편 공개·조회수 갱신 반영 · 12/23 10:50 격주 동화책 4권 제작(© 2027, 아동 21·22권 + 유아 6·7권) → Drive 업로드·정산표·대기열 반영 · 12/23 컬러링북 회차 Baby's First Winter(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/23 밤 작은방 무드연구소 ASMR 6편 예약 업로드·조회수 갱신 반영 · 12/25 컬러링북 회차 Little Pirates & Treasure Island(4~7세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/27 13:26/13:37 KDP 주간 등록(오전 터널 장애 후 재개): Cats&Dogs Vol.3 In review(ISBN 979-8-15-718632-6, 시리즈 #03) · The Cozy Bakery & Dessert Shop Vol.1 In review(ISBN 979-8-15-719245-7, 신규 시리즈 JXJJPTG1K2R #01) · Cats&Dogs Vol.1 Live(ASIN B0HX7XB2QL) 확인 · 정산표 46·47·48·54행 반영 · 12/27 14:01/14:11 KDP 동화책 2권 제출(In review: 아동 7권 A36TPV65IYY1VG Book 7 · 유아 2권 A272TCMT729TQE Book 2) · 3권 Snowy Morning Bakery QR 원고 교체 제출(14:23) · Live 확인(2권 B0HTKFL6Q8·3권 B0HTZTGZLR·6권 B0HWZQBDGY·유아1권 B0HWZJM2R1) · 정산표 15·16·57·58·21·22·115·116행 반영 · 12/27 밤 작은방 무드연구소 ASMR 7편(밤바다 파도) 예약 업로드·조회수 갱신 반영 · 12/28 컬러링북 회차 Cozy Ice Skating Village(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 정산표 240~247행 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2026-12-28T13:48:07+09:00"
+  "updated_at": "2026-12-28T14:05:35+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring / Baby Zoo Friends · Coloring / Cozy Farm & Barnyard Friends · Coloring / Printable Coloring Pages · Cozy Forest (아마존 페이퍼백 3핀) / Cozy Train Station & Winter Express · Coloring / Baby's Bath Time & Bedtime · Coloring / Cozy Toy Workshop · Coloring / Cozy Art Studio & Craft Room · Coloring / Baby Garden & Backyard Friends · Coloring / Magic Circus & Carnival Parade · Coloring / The Cozy Village Library · Coloring / Baby's First Winter · Coloring / Little Pirates & Treasure Island · Coloring / Cozy Ice Skating Village · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 0,
-  "impressions_24h": 390,
-  "note": "Pinterest(2026-12-28 13:48 KST): 12/28 Cozy Ice Skating Village 보드 5핀 게시(핀 ID …548818·…548844·…548860·…548880·…548905) → 기존 136 + 신규 5 = 141 · 보드에 핀 5개 실측 확인(중복 없음) · 링크 utm_source=Pinterest 확인 · AI 수정 표시 체크 · 대체 텍스트 입력 · 지난 24시간(12.27~12.28) 노출 390 · 참여 0 · 핀 클릭 0 · 저장 0 · 팔로워 0 · 월별 조회수 1,859",
+  "impressions_24h": 392,
+  "note": "Pinterest(2026-12-28 14:01 KST): 지난 24시간(12.27~12.28) 노출 392(390→) · 참여 0 · 핀 클릭 0 · 저장 0 · 아웃바운드 0 · 지난 30일(11.28~12.28) 노출 2,698 · 참여 18 · 핀 클릭 18 · 저장 0 · 아웃바운드 0 · 총 독자 153 · 참여 독자 4 · 팔로워 0 · 월별 조회수 1,859 · 총 핀 수 141 유지(12/28 컬러링북 회차 5핀 게시)",
   "outbound_clicks_24h": 0,
   "pins": 141,
   "saves_24h": 0
@@ -4065,188 +4065,181 @@
   ],
   "queues": {
    "coloring": {
+    "items": [
+     {
+      "date": "2027-01-03",
+      "title": "빵집·디저트가게 Vol. 2 The Sweet Cake Shop",
+      "when": "1/3 1순위"
+     },
+     {
+      "date": "2027-01-03",
+      "title": "빵집·디저트가게 Vol. 3 The Winter Dessert Cafe",
+      "when": "1/3 2순위"
+     },
+     {
+      "date": "2027-01-10",
+      "title": "아기 동물·탈것 Vol. 1 Baby Animals",
+      "when": "1/10 1순위"
+     },
+     {
+      "date": "2027-01-10",
+      "title": "아기 동물·탈것 Vol. 2 Little Rides",
+      "when": "1/10 2순위"
+     },
+     {
+      "date": "2027-01-17",
+      "title": "아기 동물·탈것 Vol. 3 Animals on the Move",
+      "when": "1/17 1순위"
+     },
+     {
+      "date": "2027-01-17",
+      "title": "Dino Valley Adventure Vol. 1 Dino Valley Friends",
+      "when": "1/17 2순위"
+     }
+    ],
     "label": "컬러링북 · KDP 페이퍼백",
     "note": "남은 대기 59권 중 상위 6권",
-    "total": 59,
-    "items": [
-     {
-      "when": "1/3 1순위",
-      "date": "2027-01-03",
-      "title": "빵집·디저트가게 Vol. 2 The Sweet Cake Shop"
-     },
-     {
-      "when": "1/3 2순위",
-      "date": "2027-01-03",
-      "title": "빵집·디저트가게 Vol. 3 The Winter Dessert Cafe"
-     },
-     {
-      "when": "1/10 1순위",
-      "date": "2027-01-10",
-      "title": "아기 동물·탈것 Vol. 1 Baby Animals"
-     },
-     {
-      "when": "1/10 2순위",
-      "date": "2027-01-10",
-      "title": "아기 동물·탈것 Vol. 2 Little Rides"
-     },
-     {
-      "when": "1/17 1순위",
-      "date": "2027-01-17",
-      "title": "아기 동물·탈것 Vol. 3 Animals on the Move"
-     },
-     {
-      "when": "1/17 2순위",
-      "date": "2027-01-17",
-      "title": "Dino Valley Adventure Vol. 1 Dino Valley Friends"
-     }
-    ]
+    "total": 59
    },
    "storybook_child": {
+    "items": [
+     {
+      "date": "",
+      "sub": "해바라기 정원에서 연 여름 소풍",
+      "title": "아동 8권 · Sunny’s Little Garden Picnic",
+      "when": "다음 차례"
+     },
+     {
+      "date": "",
+      "sub": "눈사람에게 찾아온 가장 따뜻한 겨울밤",
+      "title": "아동 9권 · The Snowman’s Warm Red Scarf",
+      "when": "다음 차례"
+     },
+     {
+      "date": "",
+      "sub": "작은 날개로 처음 밤하늘을 나는 부엉이",
+      "title": "아동 10권 · Ollie’s First Moonlit Flight",
+      "when": "다음 차례"
+     },
+     {
+      "date": "",
+      "sub": "도토리 우체국에 도착한 가을 편지들",
+      "title": "아동 11권 · Maple and the Acorn Post Office",
+      "when": "다음 차례"
+     },
+     {
+      "date": "",
+      "sub": "저녁 강에 종이배를 띄우는 개구리",
+      "title": "아동 12권 · Pebble’s Little Paper Boat",
+      "when": "다음 차례"
+     },
+     {
+      "date": "",
+      "sub": "언덕에 올라 별을 세는 아기 양",
+      "title": "아동 13권 · Woolly’s Starry Hilltop",
+      "when": "다음 차례"
+     }
+    ],
     "label": "동화책 · 아동 (3~6세)",
     "note": "대기 15권 중 다음 차례 6권",
-    "total": 15,
-    "items": [
-     {
-      "when": "다음 차례",
-      "date": "",
-      "title": "아동 8권 · Sunny’s Little Garden Picnic",
-      "sub": "해바라기 정원에서 연 여름 소풍"
-     },
-     {
-      "when": "다음 차례",
-      "date": "",
-      "title": "아동 9권 · The Snowman’s Warm Red Scarf",
-      "sub": "눈사람에게 찾아온 가장 따뜻한 겨울밤"
-     },
-     {
-      "when": "다음 차례",
-      "date": "",
-      "title": "아동 10권 · Ollie’s First Moonlit Flight",
-      "sub": "작은 날개로 처음 밤하늘을 나는 부엉이"
-     },
-     {
-      "when": "다음 차례",
-      "date": "",
-      "title": "아동 11권 · Maple and the Acorn Post Office",
-      "sub": "도토리 우체국에 도착한 가을 편지들"
-     },
-     {
-      "when": "다음 차례",
-      "date": "",
-      "title": "아동 12권 · Pebble’s Little Paper Boat",
-      "sub": "저녁 강에 종이배를 띄우는 개구리"
-     },
-     {
-      "when": "다음 차례",
-      "date": "",
-      "title": "아동 13권 · Woolly’s Starry Hilltop",
-      "sub": "언덕에 올라 별을 세는 아기 양"
-     }
-    ]
+    "total": 15
    },
    "storybook_toddler": {
-    "label": "동화책 · 유아 (1~3세)",
-    "note": "남은 대기 4권",
-    "total": 4,
     "items": [
      {
-      "when": "다음 차례",
       "date": "",
+      "sub": "소리로 배우는 탈것 아홉 가지와 하루의 끝",
       "title": "유아 4권 · Beep, Honk, Zoom!",
-      "sub": "소리로 배우는 탈것 아홉 가지와 하루의 끝"
+      "when": "다음 차례"
      },
      {
-      "when": "다음 차례",
       "date": "",
+      "sub": "과일을 하나씩 맛보는 첫 과일·색깔 책",
       "title": "유아 5권 · Yum, Yum, Fruit!",
-      "sub": "과일을 하나씩 맛보는 첫 과일·색깔 책"
+      "when": "다음 차례"
      },
      {
-      "when": "다음 차례",
       "date": "",
+      "sub": "연못 친구들을 하나씩 세는 첫 숫자 책 (개구리 Hoppy)",
       "title": "유아 6권 · One, Two, Three, Hop!",
-      "sub": "연못 친구들을 하나씩 세는 첫 숫자 책 (개구리 Hoppy)"
+      "when": "다음 차례"
      }
-    ]
+    ],
+    "label": "동화책 · 유아 (1~3세)",
+    "note": "남은 대기 4권",
+    "total": 4
    }
   },
   "routines": [
    {
-    "id": "coloring-daily",
-    "group": "core",
-    "icon": "palette",
-    "short": "컬러링",
-    "title": "컬러링북 1시리즈 제작·출간",
-    "when": "월·수·금 09:30",
-    "every": "매일",
-    "time": "09:30",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간",
     "days": [
      1,
      3,
      5
     ],
     "desc": "3권 · 135장 → 검로드·핀터레스트·드라이브 공개",
+    "every": "매일",
+    "group": "core",
+    "icon": "palette",
+    "id": "coloring-daily",
     "next": "2026-12-30 09:30",
-    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
+    "short": "컬러링",
+    "time": "09:30",
+    "title": "컬러링북 1시리즈 제작·출간",
+    "when": "월·수·금 09:30"
    },
    {
-    "id": "storybook-biweekly",
-    "group": "core",
-    "icon": "book",
-    "short": "동화 4권",
-    "title": "동화책 4권 제작",
-    "when": "격주 수 10:30",
-    "every": "격주",
-    "time": "10:30",
+    "action": "📖-격주-동화책-4권-제작",
     "days": [
      3
     ],
     "desc": "유아 2권 + 아동 2권 → KDP 전자책 대기열 보충",
+    "every": "격주",
+    "group": "core",
+    "icon": "book",
+    "id": "storybook-biweekly",
     "next": "2027-01-06 10:30",
-    "action": "📖-격주-동화책-4권-제작",
-    "next_note": "12/30은 건너뛰기 주"
+    "next_note": "12/30은 건너뛰기 주",
+    "short": "동화 4권",
+    "time": "10:30",
+    "title": "동화책 4권 제작",
+    "when": "격주 수 10:30"
    },
    {
-    "id": "kdp-paper-weekly",
-    "group": "core",
-    "icon": "paper",
-    "short": "종이책",
-    "title": "KDP 종이책 (컬러링북)",
-    "when": "매주 일 09:05",
-    "every": "매주",
-    "time": "09:05",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간",
     "days": [
      7
     ],
     "desc": "최대 2권 · KDP 주간 한도 리셋(09:00) 직후 제출",
+    "every": "매주",
+    "group": "core",
+    "icon": "paper",
+    "id": "kdp-paper-weekly",
     "next": "2027-01-03 09:05",
-    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
+    "short": "종이책",
+    "time": "09:05",
+    "title": "KDP 종이책 (컬러링북)",
+    "when": "매주 일 09:05"
    },
    {
-    "id": "kdp-ebook-weekly",
-    "group": "core",
-    "icon": "ebook",
-    "short": "전자책",
-    "title": "KDP 전자책 (동화책)",
-    "when": "매주 일 09:20",
-    "every": "매주",
-    "time": "09:20",
+    "action": "📚-동화책-3권-kdp-출간-마무리",
     "days": [
      7
     ],
     "desc": "2권 · 유아 1 + 아동 1 짝지어 등록",
+    "every": "매주",
+    "group": "core",
+    "icon": "ebook",
+    "id": "kdp-ebook-weekly",
     "next": "2027-01-03 09:20",
-    "action": "📚-동화책-3권-kdp-출간-마무리"
+    "short": "전자책",
+    "time": "09:20",
+    "title": "KDP 전자책 (동화책)",
+    "when": "매주 일 09:20"
    },
    {
-    "id": "rocket-daily",
-    "group": "channel",
-    "icon": "video",
-    "short": "로켓특가",
-    "title": "오늘의 로켓특가 쇼츠",
-    "when": "매일 07:20",
-    "every": "매일",
-    "time": "07:20",
+    "action": "🚀-오늘의-로켓특가-매일-쇼츠-제작-및-업로드",
     "days": [
      1,
      2,
@@ -4257,43 +4250,50 @@
      7
     ],
     "desc": "쿠팡 골드박스 오픈에 맞춰 상품 5종 쇼츠 업로드",
-    "next": "2026-12-29 07:20",
-    "action": "🚀-오늘의-로켓특가-매일-쇼츠-제작-및-업로드"
-   },
-   {
-    "id": "kitchen-daily",
+    "every": "매일",
     "group": "channel",
     "icon": "video",
-    "short": "주방살림",
-    "title": "주방살림 픽 쇼츠",
-    "when": "화·목·토 18:30",
-    "every": "매일",
-    "time": "18:30",
+    "id": "rocket-daily",
+    "next": "2026-12-29 07:20",
+    "short": "로켓특가",
+    "time": "07:20",
+    "title": "오늘의 로켓특가 쇼츠",
+    "when": "매일 07:20"
+   },
+   {
+    "action": "🍳-주방살림-픽-매일-쇼츠-제작-및-업로드",
     "days": [
      2,
      4,
      6
     ],
     "desc": "주방·살림 꿀템 4~5종 · 5일 치 예약 업로드",
+    "every": "매일",
+    "group": "channel",
+    "icon": "video",
+    "id": "kitchen-daily",
     "next": "2026-12-29 18:30",
-    "action": "🍳-주방살림-픽-매일-쇼츠-제작-및-업로드"
+    "short": "주방살림",
+    "time": "18:30",
+    "title": "주방살림 픽 쇼츠",
+    "when": "화·목·토 18:30"
    },
    {
-    "id": "mood-twice",
-    "group": "channel",
-    "icon": "music",
-    "short": "무드",
-    "title": "작은방 무드연구소 플레이리스트",
-    "when": "화·금 19:30",
-    "every": "주 2회",
-    "time": "19:30",
+    "action": "🏮-작은방-무드연구소-플레이리스트-업로드",
     "days": [
      2,
      5
     ],
     "desc": "한국·동양풍 전통 연주곡 플레이리스트",
+    "every": "주 2회",
+    "group": "channel",
+    "icon": "music",
+    "id": "mood-twice",
     "next": "2026-12-29 19:30",
-    "action": "🏮-작은방-무드연구소-플레이리스트-업로드"
+    "short": "무드",
+    "time": "19:30",
+    "title": "작은방 무드연구소 플레이리스트",
+    "when": "화·금 19:30"
    }
   ],
   "rules": [
@@ -4312,14 +4312,19 @@
   ],
   "today": [
    {
-    "time": "13:48",
-    "title": "컬러링북 #26 Cozy Ice Skating Village 제작·출간 완료(8~13세 · © 2026)",
-    "detail": "3권 135장 · 내지 94p(1비트 업로드본 7.18/7.77/7.68MB)·표지 PDF · 디지털 48p 7.6/10.7/10.2MB · 번들 138p 17.1MB · 무료샘플 7p 3.1MB · Drive 업로드 · Gumroad 5종 공개(Vol.1~3 $4.99·번들 $9.99·샘플 $0+) · Pinterest 보드 5핀 · 정산표 240~247행 · KDP 등록 대기열(+3권, 2027 등록 시 © 2027)"
+    "time": "14:05",
+    "title": "14시 점검 — 4곳 지표 실측·갱신",
+    "detail": "KDP units 0·royalty $0.00 · Gumroad views 308(299→)·유료 0 · Pinterest 24h 노출 392(390→)·30일 2,698 · YouTube stories 28일 59·1.0h / rocket 1,194·1.5h·48h 98 / kitchen 3,581·5.5h·48h 152 · 판매 0·구독 변동 없음"
    },
    {
+    "detail": "3권 135장 · 내지 94p(1비트 업로드본 7.18/7.77/7.68MB)·표지 PDF · 디지털 48p 7.6/10.7/10.2MB · 번들 138p 17.1MB · 무료샘플 7p 3.1MB · Drive 업로드 · Gumroad 5종 공개(Vol.1~3 $4.99·번들 $9.99·샘플 $0+) · Pinterest 보드 5핀 · 정산표 240~247행 · KDP 등록 대기열(+3권, 2027 등록 시 © 2027)",
+    "time": "13:48",
+    "title": "컬러링북 #26 Cozy Ice Skating Village 제작·출간 완료(8~13세 · © 2026)"
+   },
+   {
+    "detail": "KDP 0/0/$0 · Gumroad Views 299·유료 0·다운로드 2 · Pinterest 24h 노출 390(377→)·30일 카드 기간 어긋나 미확인·총 핀 136 · stories 28일 59·노출 1,991(2,191→) · rocket 1,194·12/28 Shorts 75(65→) · kitchen 3,581·최신 Shorts 91회",
     "time": "13:07",
-    "title": "13시 점검 — 판매 0·Pinterest 24h 390 | YT 3채널 읽음",
-    "detail": "KDP 0/0/$0 · Gumroad Views 299·유료 0·다운로드 2 · Pinterest 24h 노출 390(377→)·30일 카드 기간 어긋나 미확인·총 핀 136 · stories 28일 59·노출 1,991(2,191→) · rocket 1,194·12/28 Shorts 75(65→) · kitchen 3,581·최신 Shorts 91회"
+    "title": "13시 점검 — 판매 0·Pinterest 24h 390 | YT 3채널 읽음"
    },
    {
     "detail": "KDP 0/0/$0 · Gumroad Views 299(298→)·유료 0·다운로드 2 · Pinterest 24h 노출 377(370→)·30일 2,650(2,636→)·총 핀 136 · stories 28일 59·48h 2 · rocket 1,194·12/28 Shorts 65(56→) · kitchen 3,581·48h 기존 유지(인사이트 오류)",
@@ -4505,69 +4510,59 @@
     "detail": "KDP units 0·로열티 $0.00 · Gumroad Views 295 · Pinterest 24h 노출 275(30일 2,098) · stories 28일 58 · rocket 1,177 · kitchen 3,458(48h 411)",
     "time": "02:06",
     "title": "02시 점검 — 전자책 판매 0 · 24h 노출 275"
-   },
-   {
-    "detail": "KDP units 0·로열티 $0.00 · Gumroad Views 295 · Pinterest 24h 노출 274(30일 2,090) · stories 28일 58 · rocket 1,177 · kitchen 3,458(48h 412)",
-    "time": "01:06",
-    "title": "01시 점검 — 전자책 판매 0 · 24h 노출 274"
-   },
-   {
-    "detail": "KDP units 0·로열티 $0.00 · Gumroad Views 294 · Pinterest 24h 노출 268(30일 2,076) · stories 28일 58 · rocket 1,177 · kitchen 3,458(48h 410)",
-    "time": "00:06",
-    "title": "00시 점검 — 전자책 판매 0 · 24h 노출 268"
    }
   ],
   "upcoming": [
    {
-    "id": "coloring-20261230",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간",
     "date": "2026-12-30",
-    "time": "09:30",
-    "kind": "coloring",
-    "title": "컬러링북 1~3세 유아용 제작",
     "detail": "새 테마 1시리즈 3권 · 135장 → 검로드·핀터레스트·드라이브 공개 · 연령대 교대",
-    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
+    "id": "coloring-20261230",
+    "kind": "coloring",
+    "time": "09:30",
+    "title": "컬러링북 1~3세 유아용 제작"
    },
    {
-    "id": "year-2027",
+    "action": "",
     "date": "2027-01-03",
-    "time": "",
-    "kind": "rule",
-    "title": "2027-01-03 (일) 이후 KDP 등록분부터 판권 © 2027 J STUDIO 교체 필수",
     "detail": "내지·표지·디지털 PDF 모두 © 2027로 재생성 · 2027년에 공개·발행·업로드되는 모든 것이 해당",
-    "action": ""
+    "id": "year-2027",
+    "kind": "rule",
+    "time": "",
+    "title": "2027-01-03 (일) 이후 KDP 등록분부터 판권 © 2027 J STUDIO 교체 필수"
    },
    {
-    "id": "kdp-paper-20270103",
+    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간",
     "date": "2027-01-03",
-    "time": "09:05",
-    "kind": "kdp-paper",
-    "title": "KDP 종이책 2권 출간 (컬러링북)",
     "detail": "빵집·디저트가게 Vol. 2 The Sweet Cake Shop · 빵집·디저트가게 Vol. 3 The Winter Dessert Cafe",
-    "action": "🎨-컬러링북-시리즈-일일-제작-및-출간"
+    "id": "kdp-paper-20270103",
+    "kind": "kdp-paper",
+    "time": "09:05",
+    "title": "KDP 종이책 2권 출간 (컬러링북)"
    },
    {
-    "id": "kdp-ebook-20270103",
+    "action": "📚-동화책-3권-kdp-출간-마무리",
     "date": "2027-01-03",
-    "time": "09:20",
-    "kind": "kdp-ebook",
-    "title": "KDP 전자책 2권 출간 (동화책)",
     "detail": "아동 8권 Sunny’s Little Garden Picnic + 유아 4권 Beep, Honk, Zoom!",
-    "action": "📚-동화책-3권-kdp-출간-마무리"
+    "id": "kdp-ebook-20270103",
+    "kind": "kdp-ebook",
+    "time": "09:20",
+    "title": "KDP 전자책 2권 출간 (동화책)"
    },
    {
-    "id": "storybook-20270106",
+    "action": "📖-격주-동화책-4권-제작",
     "date": "2027-01-06",
-    "time": "10:30",
-    "kind": "storybook",
-    "title": "격주 동화책 4권 제작",
     "detail": "유아 2권 + 아동 2권 → KDP 전자책 대기열 보충",
-    "action": "📖-격주-동화책-4권-제작"
+    "id": "storybook-20270106",
+    "kind": "storybook",
+    "time": "10:30",
+    "title": "격주 동화책 4권 제작"
    }
   ],
   "updated": "2026-12-28 13:51 KST"
  },
  "settlement": {
-  "as_of": "2026-12-28 13:15 KST",
+  "as_of": "2026-12-28 14:15 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -5183,22 +5178,22 @@
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0,
-  "gumroad_views": 299,
-  "kdp_royalty_usd": 0,
+  "gumroad_revenue_usd": 0.0,
+  "gumroad_views": 308,
+  "kdp_royalty_usd": 0.0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2027-01-03 (일) 09:05 KST",
   "next_kdp_items": "12/27 완료 — 아동 7권 The Starlight Cloud Train(A36TPV65IYY1VG·Book 7)·유아 2권 Where Is the Red Ball?(A272TCMT729TQE·Book 2) 둘 다 In review(14:01·14:11) · 3권 Pippin’s Snowy Morning Bakery QR 원고 교체 제출(Updates in review) · 다음 2027-01-03: 유아 4번 Beep, Honk, Zoom! + 아동 8권 Sunny’s Little Garden Picnic · 이후 매주 같은 방식으로 유아 5·6·7번 + 아동 9~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번) · 12/20 완료 — Cozy Cats & Dogs Daily Life Vol.1(In review)·Vol.2(Live, ASIN B0HWZNW92Z)(ISBN 979-8-15-439161-7 / 979-8-15-441611-2) · 다음 12/27(일): Cozy Cats & Dogs Vol.3 + 빵집·디저트가게 Vol.1 · Baby Garden & Backyard Friends Vol.1~3 (2027-05월 이후 대기열, KDP 52~54번) · Magic Circus & Carnival Parade Vol.1~3 (KDP 등록 대기열 추가 예정 · 4비트 업로드본 준비됨) · The Cozy Village Library Vol.1~3 (KDP 등록 대기열 추가 예정 · 1비트 업로드본 준비됨) · 12/23 격주 4권 대기열 보충(© 2027): 아동 21·22권 The Lighthouse Kitten’s Bedtime Light·The Sleepy Sloth’s Bedtime Song + 유아 6·7권 One, Two, Three, Hop!·Round, Square, Star! · Baby's First Winter Vol.1~3 (KDP 등록 대기열 추가 예정 · 94p 9.30~10.35MB 원본 그대로 업로드 가능) · Little Pirates & Treasure Island Vol.1~3 (KDP 등록 대기열 추가 예정 · 94p 4비트 업로드본 10.5~11.0MB 사용) · 12/27 완료 — Cozy Cats & Dogs Vol.3 In review(ISBN 979-8-15-718632-6) · The Cozy Bakery & Dessert Shop Vol.1 In review(ISBN 979-8-15-719245-7, 신규 시리즈 the cozy bakery & dessert shop #01) · Cats&Dogs Vol.1 Live(ASIN B0HX7XB2QL) · 다음 2027-01-03(일) 컬러링북: 빵집 Vol.2 + 빵집 Vol.3(판권 © 2027 재생성 필요) · Cozy Ice Skating Village Vol.1~3 (KDP 등록 대기열 추가 예정 · 94p 1비트 업로드본 7.2~7.8MB 사용 · 12/28 공개분은 판권 © 2026 → 2027 등록 시 © 2027 재생성 필요)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 390,
+  "pinterest_impressions_24h": 392,
   "storybooks_in_review": 2,
   "storybooks_live": 8,
   "storybooks_total": 29,
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2026-12-28 13:15 KST",
+  "as_of": "2026-12-28 14:15 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -5611,7 +5606,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "2026-12-28 13:05 KST Studio 실측(계정 전환, '내 채널 J STUDIO Stories' 확인): 구독자 1 · 누적 조회 화면에 없음(기존 59 유지) · 지난 28일 59 · 시청 1.0h · 48시간 확인 못함(기존 2 유지) · 28일 노출 1,991(고급 모드 합계, CTR 2.1% · 기존 2,191→1,991) · 28일 예상 수익 화면에 없음(기존 유지) · 최신 Shorts Warm Cinnamon Buns 실적 카드 0회(목록 2회·평균 조회율 0%·좋아요 0) · 최신 풀영상 Pippin's Snowy Morning Bakery 44회 · 수익 창출 '수익 창출 시작하기 — 자격 미충족'",
+     "note": "2026-12-28 14:02 KST Studio 실측(계정 전환, '내 채널 J STUDIO Stories' 확인): 구독자 1 · 누적 조회 화면에 없음(기존 59 유지) · 지난 28일 59 · 시청 1.0h · 48시간 2 · 28일 노출 1,991(CTR 2.1%) · 28일 예상 수익 화면에 없음(기존 유지) · 최신 Shorts Warm Cinnamon Buns 실적 카드 0회(목록 2회·평균 조회율 0%·좋아요 0) · 최신 풀영상 Pippin's Snowy Morning Bakery 44회 · 수익 창출 '수익 창출 시작하기 — 자격 미충족'",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 1,
@@ -5620,7 +5615,7 @@
      "views_partial": true,
      "views_total": 59,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
-     "watch_hours": 1
+     "watch_hours": 1.0
     },
     "name": "J STUDIO Stories",
     "playlists": [
@@ -5667,7 +5662,7 @@
       "avg_view_pct": 33.3,
       "date": "2026-12-26 09:30",
       "likes": 0,
-      "note": "2026-12-28 13:05 KST Studio 실적 카드 0회 · 평균 조회율 0% · 좋아요 0 · 콘텐츠 목록 2회",
+      "note": "2026-12-28 14:02 KST Studio 실적 카드 0회 · 평균 조회율 0% · 좋아요 0 · 콘텐츠 목록 2회",
       "published": "2026-12-26",
       "status": "공개",
       "title": "Warm Cinnamon Buns 🥐 | Pippin's Snowy Morning Bakery #Shorts #BedtimeStory",
@@ -5904,12 +5899,12 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "2026-12-28 13:05 KST Studio 실측(계정 전환, '내 채널 오늘의 로켓특가' 확인): 구독자 0 · 누적 조회 1.1천(고급 모드 합계 1,194) · 지난 28일 1.1천(1,194) · 시청 1.5h · 48시간 확인 못함(기존 78 유지) · 28일 노출 224(CTR 1.8%) · 28일 예상 수익 화면에 없음(기존 유지) · 최신 Shorts 12/28 겨울 차량 케어 5종 실적 카드 75회(목록 61회)·평균 조회율 59%·좋아요 0 · 12/27 주방·집밥 14회 · 수익 창출 '수익 창출 시작하기 — 자격 미충족'",
+     "note": "2026-12-28 14:03 KST Studio 실측(계정 전환, '내 채널 오늘의 로켓특가' 확인): 구독자 0 · 누적 조회 화면에 없음(기존 1,194 유지) · 지난 28일 1,194 · 시청 1.5h · 48시간 98(78→) · 28일 노출 224(CTR 1.8%) · 28일 예상 수익 화면에 없음(기존 유지) · 최신 Shorts 12/28 겨울 차량 케어 5종 실적 카드 76회(목록 66회)·평균 조회율 59%·좋아요 0 · 12/27 주방·집밥 14회 · 12/26 12회 · 수익 창출 '수익 창출 시작하기 — 자격 미충족'",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
      "views_28d": 1194,
-     "views_48h": 78,
+     "views_48h": 98,
      "views_total": 1194,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
      "watch_hours": 1.5
@@ -6157,7 +6152,7 @@
       "avg_view_pct": 47.5,
       "date": "2026-12-27",
       "likes": 0,
-      "note": "2026-12-28 13:05 KST Studio 콘텐츠 목록 14회",
+      "note": "2026-12-28 14:03 KST Studio 콘텐츠 목록 14회(48시간 인기 16회)",
       "published": "2026-12-27",
       "status": "공개",
       "title": "12/27 주방·집밥 5종｜휘슬러 냄비·쭈꾸미·미역줄기·곤드레·파래김 최대 38% #shorts #로켓특가 #쿠팡특가",
@@ -6169,11 +6164,11 @@
       "avg_view_pct": 59,
       "date": "2026-12-28",
       "likes": 0,
-      "note": "2026-12-28 13:05 KST Studio 실적 카드 75회(콘텐츠 목록 61회) · 평균 조회율 59% · 좋아요 0",
+      "note": "2026-12-28 14:03 KST Studio 실적 카드 76회(콘텐츠 목록 66회) · 평균 조회율 59% · 좋아요 0",
       "published": "2026-12-28",
       "status": "공개",
       "title": "12/28 겨울 차량 케어 5종｜성에제거제·스크래퍼·코팅워셔액·김서림방지·성에커버 최대 57% #shorts #로켓특가 #쿠팡특가",
-      "views": 75
+      "views": 76
      }
     ],
     "tagline": "쿠팡 파트너스 · 매일 로켓특가 5종",
@@ -6218,12 +6213,12 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "2026-12-28 13:05 KST Studio 실측(계정 전환, '내 채널 주방살림 픽' 확인): 구독자 0 · 누적 조회 3.5천(고급 모드 합계 3,581) · 지난 28일 3.5천(고급 모드 합계 3,581) · 시청 5.5h · 48시간 확인 못함(기존 164 유지) · 28일 노출 613(CTR 1.6%) · 28일 예상 수익 화면에 없음(기존 유지) · 최신 Shorts 주방 행주·수세미 위생 4종 실적 카드 91회(목록 90회)·평균 조회율 147%(기존 148.0 유지)·좋아요 0 · 냉장고 자석 392회 · 수익 창출 '수익 창출 시작하기 — 자격 미충족'",
+     "note": "2026-12-28 14:04 KST Studio 실측(계정 전환, '내 채널 주방살림 픽' 확인): 구독자 0 · 누적 조회 화면에 없음(기존 3,581 유지) · 지난 28일 3,581 · 시청 5.5h · 48시간 152(164→) · 28일 노출 613(CTR 1.6%) · 28일 예상 수익 화면에 없음(기존 유지) · 최신 Shorts 주방 행주·수세미 위생 4종 실적 카드 91회(목록 90회)·평균 조회율 147%(기존 148.0 유지)·좋아요 0 · 냉장고 자석 394회 · 텀블러 19회 · 수익 창출 '수익 창출 시작하기 — 자격 미충족'",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
      "views_28d": 3581,
-     "views_48h": 164,
+     "views_48h": 152,
      "views_total": 3581,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
      "watch_hours": 5.5
@@ -6439,29 +6434,29 @@
      {
       "date": "2026-12-24",
       "likes": 0,
-      "note": "2026-12-27 23:04 KST Studio 콘텐츠 목록 18회",
+      "note": "2026-12-28 14:04 KST Studio 콘텐츠 목록 19회",
       "published": "2026-12-24",
       "status": "공개",
       "title": "겨울 보온 텀블러 4종 비교 | 5.4만원이면 겨울 준비 끝 #shorts #주방꿀템 #살림템",
       "video_id": "TMA6raqJemY",
-      "views": 18
+      "views": 19
      },
      {
       "avg_view_pct": 53.1,
       "date": "2026-12-25",
       "likes": 1,
-      "note": "2026-12-28 05:06 KST Studio 콘텐츠 목록 392회",
+      "note": "2026-12-28 14:04 KST Studio 콘텐츠 목록 394회",
       "published": "2026-12-25",
       "status": "공개",
       "title": "냉장고 자석 수납 4종",
       "video_id": "PBx7PGAKAyU",
-      "views": 392
+      "views": 394
      },
      {
-      "avg_view_pct": 148,
+      "avg_view_pct": 148.0,
       "date": "2026-12-26",
       "likes": 0,
-      "note": "2026-12-28 13:05 KST Studio 실적 카드 91회(콘텐츠 목록 90회) · 평균 조회율 147%(기존 148.0 유지) · 좋아요 0",
+      "note": "2026-12-28 14:04 KST Studio 실적 카드 91회(콘텐츠 목록 90회) · 평균 조회율 147%(기존 148.0 유지) · 좋아요 0",
       "published": "2026-12-26",
       "status": "공개",
       "title": "주방 행주·수세미 위생 4종 | 3.2만원이면 주방 위생 끝 #shorts #주방꿀템 #살림템",
