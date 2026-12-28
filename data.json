@@ -3812,7 +3812,8 @@
     "platform": "Amazon KDP",
     "price": "$9.99",
     "sales": 0,
-    "status": "KDP 등록 대기"
+    "status": "KDP 등록 대기",
+    "views": 0
    }
   ],
   "kenp_pages": 0,
