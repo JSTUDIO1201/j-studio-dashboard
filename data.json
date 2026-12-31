@@ -1831,7 +1831,7 @@
    "payout": "지급 리포트: 데이터 없음 (지급일자·지급예정금액 행 없음)",
    "settlement": "정산 리포트: '실적 발생일 기준 익월 25일에 업데이트 됩니다' · 데이터 없음"
   },
-  "source": "partners.coupang.com &gt; 리포트 &gt; 실적 리포트(기간별) · 수익 리포트 · 정산 리포트 · 지급 리포트",
+  "source": "partners.coupang.com > 리포트 > 실적 리포트(기간별) · 수익 리포트 · 정산 리포트 · 지급 리포트",
   "status": "채널 운영 중 · 아직 실적 없음"
  },
  "gumroad": {
@@ -3538,7 +3538,7 @@
    }
   ],
   "reels_count": 11,
-  "source": "instagram.com/today.pick.note_ 프로필 그리드 + 게시물별 인사이트(/insights/media/&lt;id&gt;/) 실측 (2026-12-15 13:5x KST)",
+  "source": "instagram.com/today.pick.note_ 프로필 그리드 + 게시물별 인사이트(/insights/media/<id>/) 실측 (2026-12-15 13:5x KST)",
   "url": "https://www.instagram.com/today.pick.note_/",
   "views_total": 451
  },
@@ -4730,7 +4730,7 @@
    "format": "Kindle eBook · 16p",
    "kenp": 0,
    "link": "https://www.amazon.com/dp/B0HWZQBDGY",
-   "note": "시리즈 j studio picture book series Book 6 연결 확인 · 12/20 09:52 KDP 제출 → In review · 카테고리 3(Animals &gt; More Animals &gt; Frogs & Toads / Literature & Fiction &gt; Bedtime & Dreaming / Science, Nature & How It Works &gt; Nature &gt; Weather &gt; Fiction) · Reading age 2–7 · Previewer 0 spelling / 0 image · Live(12/22 03:11 Bookshelf 확인 · ASIN B0HWZQBDGY · Submitted December 20, 2026 · KDP Select 등록)",
+   "note": "시리즈 j studio picture book series Book 6 연결 확인 · 12/20 09:52 KDP 제출 → In review · 카테고리 3(Animals > More Animals > Frogs & Toads / Literature & Fiction > Bedtime & Dreaming / Science, Nature & How It Works > Nature > Weather > Fiction) · Reading age 2–7 · Previewer 0 spelling / 0 image · Live(12/22 03:11 Bookshelf 확인 · ASIN B0HWZQBDGY · Submitted December 20, 2026 · KDP Select 등록)",
    "price_usd": 3.99,
    "reg_date": "2026-12-20",
    "royalty_pct": 70,
@@ -4747,7 +4747,7 @@
    "format": "Kindle eBook · 16p",
    "kenp": 0,
    "link": "https://kdp.amazon.com/en_US/bookshelf",
-   "note": "12/27 14:01 KST KDP 등록 완료 → In review (Title ID A36TPV65IYY1VG · 시리즈 j studio picture book series Book 7) · $3.99 · 70%($2.39, 전송료 $0.58) · KDP Select · 카테고리 3(Literature & Fiction &gt; Bedtime & Dreaming / Cars, Trains & Things That Go &gt; Trains &gt; Fiction / Animals &gt; More Animals &gt; Rabbits &gt; Fiction) · 키워드 7 · Reading age 2–7 · EPUB cloud-train-storybook-kindle.epub(8.6MB→3.87MB) · Previewer 0/0",
+   "note": "12/27 14:01 KST KDP 등록 완료 → In review (Title ID A36TPV65IYY1VG · 시리즈 j studio picture book series Book 7) · $3.99 · 70%($2.39, 전송료 $0.58) · KDP Select · 카테고리 3(Literature & Fiction > Bedtime & Dreaming / Cars, Trains & Things That Go > Trains > Fiction / Animals > More Animals > Rabbits > Fiction) · 키워드 7 · Reading age 2–7 · EPUB cloud-train-storybook-kindle.epub(8.6MB→3.87MB) · Previewer 0/0",
    "price_usd": 3.99,
    "reg_date": "2026-12-27",
    "royalty_pct": 70,
@@ -4993,7 +4993,7 @@
    "gumroad": "",
    "kenp": 0,
    "link": "https://kdp.amazon.com/en_US/bookshelf",
-   "note": "12/27 14:11 KST KDP 등록 완료 → In review (Title ID A272TCMT729TQE · 시리즈 First Words & Toddler Stories(PXDS0EHADFC) Book 2 — 자동 #4 → Edit book order로 2 확정) · $3.99 · 70%($2.53, 전송료 $0.37) · KDP Select · 카테고리 3(Early Learning &gt; Basic Concepts &gt; Colors / Early Learning &gt; Basic Concepts &gt; Language / Baby-2 &gt; Animals) · 키워드 7 · Reading age 1–3 · EPUB toddler-02-where-is-red-ball-kindle.epub(5.7MB→2.47MB) · Previewer 0/0",
+   "note": "12/27 14:11 KST KDP 등록 완료 → In review (Title ID A272TCMT729TQE · 시리즈 First Words & Toddler Stories(PXDS0EHADFC) Book 2 — 자동 #4 → Edit book order로 2 확정) · $3.99 · 70%($2.53, 전송료 $0.37) · KDP Select · 카테고리 3(Early Learning > Basic Concepts > Colors / Early Learning > Basic Concepts > Language / Baby-2 > Animals) · 키워드 7 · Reading age 1–3 · EPUB toddler-02-where-is-red-ball-kindle.epub(5.7MB→2.47MB) · Previewer 0/0",
    "pinterest_pin": "https://kr.pinterest.com/pin/678917712626246610/",
    "price_usd": 3.99,
    "reg_date": "2026-12-27",
@@ -5177,7 +5177,7 @@
    {
     "auth": {
      "label": "1·2·3단계 사용 설정됨",
-     "note": "12/9 18:56 KST 설정 &gt; 채널 &gt; 기능 사용 자격 요건에서 1. 표준 · 2. 중급 · 3. 고급 모두 '사용 설정됨' 확인(계정 인증이 이미 끝나 있어 함께 열려 있음).",
+     "note": "12/9 18:56 KST 설정 > 채널 > 기능 사용 자격 요건에서 1. 표준 · 2. 중급 · 3. 고급 모두 '사용 설정됨' 확인(계정 인증이 이미 끝나 있어 함께 열려 있음).",
      "state": "done",
      "steps": [
       {
@@ -5230,7 +5230,7 @@
    {
     "auth": {
      "label": "1단계 표준만 사용 설정됨",
-     "note": "12/10 17:38 KST 설정 &gt; 채널 &gt; 기능 사용 자격 요건 실측 — 1단계 표준 '사용 설정됨', 2단계 중급·3단계 고급은 '요건 충족'(전화 인증 전)이라 맞춤 썸네일·15분 초과 영상은 아직 안 됩니다.",
+     "note": "12/10 17:38 KST 설정 > 채널 > 기능 사용 자격 요건 실측 — 1단계 표준 '사용 설정됨', 2단계 중급·3단계 고급은 '요건 충족'(전화 인증 전)이라 맞춤 썸네일·15분 초과 영상은 아직 안 됩니다.",
      "state": "partial",
      "steps": [
       {
