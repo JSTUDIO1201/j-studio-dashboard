@@ -1836,7 +1836,7 @@
  },
  "gumroad": {
   "free_downloads": 2,
-  "note": "Gumroad(2027-01-01 14:08 KST): Analytics 2026.11.30~12.31(UTC) Views 345(동일) · Sales 1($0 무료 샘플, No paid orders in this date range.) → 유료 0 · Downloads 2 · Total earnings/Balance $0 · 화면 상품 131(Published 125·Unpublished 6), products_count 135 유지",
+  "note": "Gumroad(2027-01-01 15:08 KST): Analytics 2026.11.30~12.31(UTC) Views 345(동일) · Sales 1($0 무료 샘플, No paid orders) → 유료 0 · Downloads 2 · Total earnings/Balance $0 · 화면 상품 131(Published 125·Unpublished 6), products_count 135 유지",
   "paid_sales": 0,
   "products": [
    {
@@ -3326,7 +3326,7 @@
    }
   ],
   "products_count": 135,
-  "revenue_usd": 0.0,
+  "revenue_usd": 0,
   "views": 345
  },
  "instagram": {
@@ -3817,25 +3817,25 @@
    }
   ],
   "kenp_pages": 0,
-  "reports_note": "KDP(2027-01-01 14:06 KST): This month(January) — Estimated royalties $0.00* · Orders 0 · KENP 0 Pages · Top-earning books 'You have no sales to report.' · Top royalty sources(January)·Top marketplaces(January) No data · MTD(Current month·All Marketplaces) eBook·Paperback 모두 'You have no sales to report.' · 차트 Orders last 30 days · 오류 없음",
-  "royalty_usd": 0.0,
+  "reports_note": "KDP(2027-01-01 15:05 KST): This month(January) — Orders 0 · KENP 0 Pages · Estimated royalties $0.00* · Top-earning books 'You have no sales to report.' · Top royalty sources(January)·Top marketplaces(January) No data · MTD(Current month·All Marketplaces) eBook·Paperback 모두 'You have no sales to report.' · 차트 last 30 days · 오류 없음",
+  "royalty_usd": 0,
   "storybooks_note": "Kindle eBook 29권(아동 1~22권 + 유아 1~7권) · $3.99·70%·KDP Select · Live 8권(아동 1~6권 · 유아 1·3권) · In review 2권(아동 7권 The Starlight Cloud Train 12/27 14:01 A36TPV65IYY1VG · 유아 2권 Where Is the Red Ball? 12/27 14:11 A272TCMT729TQE Book 2) · 등록 대기 19권 · 3권 Pippin’s Snowy Morning Bakery QR 원고 교체 제출(12/27 14:23, Updates in review · youtu.be/K5nIHSJN2AA) · QR 완료: 1·2권(12/11 교체 제출)·유아 3권(QR판 등록·12/13) · QR 대기: 4권(영상 eMaZgTDjU5c 2027-01-01 예약 공개)·5·6권·유아 1권(낭독 영상 없음) · 다음 2027-01-03(일) 09:20 = 유아 4번 Beep, Honk, Zoom! + 아동 8권 Sunny’s Little Garden Picnic",
   "units": 0
  },
  "meta": {
-  "as_of": "2027-01-01 14:09 KST",
+  "as_of": "2027-01-01 15:09 KST",
   "data_basis": "2026-12-19 08:05 KST 회차 · KDP·Gumroad·Pinterest·YouTube Studio 3채널 실측(클릭 전환, '내 채널' 이름 확인) · 12/19 09:35 컬러링북 회차 Cozy Art Studio & Craft Room(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/20 09:34/09:43 KDP 주간 등록: 고양이·강아지 Vol.1·2 In review(ISBN 979-8-15-439161-7 / 979-8-15-441611-2, 시리즈 cozy cats & dogs daily life #01/#02) · 정산표 44·45행 In review 반영 · 12/20 09:52~09:59 KDP 동화책 2권 제출(In review: 아동 6권 A1KD4CSATXFCPE · 유아 1권 A3ILWIW8FTFM4Y) 반영 · 12/20 09:38 컬러링북 회차 Baby Garden & Backyard Friends(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/21 12:30 컬러링북 회차 Magic Circus & Carnival Parade(4~7세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/22 컬러링북 회차 The Cozy Village Library(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/22 저녁 작은방 무드연구소 9편 예약 업로드·6편 공개·조회수 갱신 반영 · 12/23 10:50 격주 동화책 4권 제작(© 2027, 아동 21·22권 + 유아 6·7권) → Drive 업로드·정산표·대기열 반영 · 12/23 컬러링북 회차 Baby's First Winter(1~3세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/23 밤 작은방 무드연구소 ASMR 6편 예약 업로드·조회수 갱신 반영 · 12/25 컬러링북 회차 Little Pirates & Treasure Island(4~7세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 12/27 13:26/13:37 KDP 주간 등록(오전 터널 장애 후 재개): Cats&Dogs Vol.3 In review(ISBN 979-8-15-718632-6, 시리즈 #03) · The Cozy Bakery & Dessert Shop Vol.1 In review(ISBN 979-8-15-719245-7, 신규 시리즈 JXJJPTG1K2R #01) · Cats&Dogs Vol.1 Live(ASIN B0HX7XB2QL) 확인 · 정산표 46·47·48·54행 반영 · 12/27 14:01/14:11 KDP 동화책 2권 제출(In review: 아동 7권 A36TPV65IYY1VG Book 7 · 유아 2권 A272TCMT729TQE Book 2) · 3권 Snowy Morning Bakery QR 원고 교체 제출(14:23) · Live 확인(2권 B0HTKFL6Q8·3권 B0HTZTGZLR·6권 B0HWZQBDGY·유아1권 B0HWZJM2R1) · 정산표 15·16·57·58·21·22·115·116행 반영 · 12/27 밤 작은방 무드연구소 ASMR 7편(밤바다 파도) 예약 업로드·조회수 갱신 반영 · 12/28 컬러링북 회차 Cozy Ice Skating Village(8~13세) 3권 135장 제작·검수 → 드라이브 업로드 · 검로드 5종 게시(Vol.1~3 $4.99·합본 $9.99·무료샘플 $0+) · 핀터레스트 새 보드 5핀 게시 반영 · 정산표 240~247행 반영 · 12/30 새벽 작은방 무드연구소 10편(눈 내리는 오후 한옥 창가) 예약 업로드·8편 공개·조회수 갱신 반영 · 12/30 밤 작은방 무드연구소 ASMR 8편(차박 빗소리) 예약 업로드·6편 공개·조회수 갱신 반영 · 12/30 밤 작은방 무드연구소 ASMR 8편(차박 빗소리) 예약 업로드·6편 공개·조회수 갱신 반영",
   "exchange_rate_krw": 1450,
   "title": "J STUDIO 업무 대시보드",
-  "updated_at": "2027-01-01T14:09:22+09:00"
+  "updated_at": "2027-01-01T15:09:35+09:00"
  },
  "pinterest": {
   "account": "@JSTUDIO1201",
   "board": "Printable Coloring Pages · Cozy Rooms / Cozy Bakery / Baby Animals & Little Rides / Dino Valley Adventure / Cozy Stationery & Bookshop / Fruit & Veggie Friends / Cozy Ocean Friends / First Words & Toddler Stories · Picture Books (그림동화 5핀) / Cozy Winter Cabin / Baby's Cozy Day · Coloring / Cozy Space Adventure · Coloring / Cozy Greenhouse & Plant Shop · Coloring / Baby Zoo Friends · Coloring / Cozy Farm & Barnyard Friends · Coloring / Printable Coloring Pages · Cozy Forest (아마존 페이퍼백 3핀) / Cozy Train Station & Winter Express · Coloring / Baby's Bath Time & Bedtime · Coloring / Cozy Toy Workshop · Coloring / Cozy Art Studio & Craft Room · Coloring / Baby Garden & Backyard Friends · Coloring / Magic Circus & Carnival Parade · Coloring / The Cozy Village Library · Coloring / Baby's First Winter · Coloring / Little Pirates & Treasure Island · Coloring / Cozy Ice Skating Village · Coloring",
   "clicks_24h": 0,
   "engagement_24h": 0,
-  "impressions_24h": 191,
-  "note": "Pinterest(2027-01-01 14:09 KST): 24h(2026.12.31~2027.01.01) 노출 191(190→) · 핀 클릭 0 · 아웃바운드 0 · 저장 0 · 참여 0 · 30일(2026.12.02~2027.01.01) 노출 3,531(3,523→)·핀 클릭 18·참여 18·총 독자 175·참여 독자 4 · 팔로워·총 핀 수 화면에 없음(141 유지)",
+  "impressions_24h": 185,
+  "note": "Pinterest(2027-01-01 15:09 KST): 24h(2026.12.31~2027.01.01) 노출 185(191→) · 핀 클릭 0 · 아웃바운드 0 · 저장 0 · 참여 0 · 30일(2026.12.02~2027.01.01) 노출 3,532(3,531→)·핀 클릭 18·참여 18·총 독자 175·참여 독자 4 · 팔로워·총 핀 수 화면에 없음(141 유지)",
   "outbound_clicks_24h": 0,
   "pins": 141,
   "saves_24h": 0
@@ -4293,6 +4293,11 @@
   ],
   "today": [
    {
+    "time": "15:09",
+    "title": "15시 점검 — 매출·구독 변화 없음, Pinterest 30일 3,532",
+    "detail": "KDP MTD no sales·대시보드 정상 0 · Gumroad Views 345(동일)·유료 0·무료 2·$0 · Pinterest 24h 노출 185(191→)·클릭 0·저장 0·30일 3,532(3,531→) · YouTube 28일 조회 kitchen 3,663·rocket 1,297·mood 260·stories 58·jlog 0 (변화 없음)"
+   },
+   {
     "time": "14:09",
     "title": "14시 점검 — 매출·구독 변화 없음, Pinterest 30일 3,531",
     "detail": "KDP MTD no sales·대시보드 정상 0 · Gumroad Views 345(동일)·유료 0·무료 2·$0 · Pinterest 24h 노출 191(190→)·클릭 0·저장 0·30일 3,531(3,523→) · YouTube 28일 조회 kitchen 3,663·rocket 1,297·mood 260·stories 58·jlog 0 · kitchen 최신 Shorts 36회(35→)"
@@ -4486,11 +4491,6 @@
     "detail": "KDP 0 units·$0 · Gumroad views 335·유료 0 · Pinterest 24h 노출 210(186→)·클릭 0 · YouTube stories 1구독/28일 58, rocket 48h 19(20→)·최신 Shorts 8회, kitchen 48h 53·최신 Shorts 45회",
     "time": "21:06",
     "title": "21시 점검 — 판매 0·24h 노출 소폭↑"
-   },
-   {
-    "detail": "KDP 0 units·$0 · Gumroad views 335·유료 0 · Pinterest 24h 카드 없음(186 유지) · YouTube stories 1구독/28일 58, rocket 48h 20·최신 Shorts 8회, kitchen 48h 53·최신 Shorts 45회",
-    "time": "20:09",
-    "title": "20시 점검 — 판매 0·조회 변동 소폭"
    }
   ],
   "upcoming": [
@@ -4534,7 +4534,7 @@
   "updated": "2027-01-01 04:15 KST"
  },
  "settlement": {
-  "as_of": "2027-01-01 14:09 KST",
+  "as_of": "2027-01-01 15:09 KST",
   "exchange_rate": 1450,
   "monthly": [
    {
@@ -5150,22 +5150,22 @@
   "expected_payout": "KDP 2027-02-28경 · Gumroad 매주 수요일 ($100/₩40,000 이상)",
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales": 0,
-  "gumroad_revenue_usd": 0.0,
+  "gumroad_revenue_usd": 0,
   "gumroad_views": 345,
-  "kdp_royalty_usd": 0.0,
+  "kdp_royalty_usd": 0,
   "kdp_units": 0,
   "kenp_pages": 0,
   "next_kdp_date": "2027-01-03 (일) 09:05 KST",
   "next_kdp_items": "12/27 완료 — 아동 7권 The Starlight Cloud Train(A36TPV65IYY1VG·Book 7)·유아 2권 Where Is the Red Ball?(A272TCMT729TQE·Book 2) 둘 다 In review(14:01·14:11) · 3권 Pippin’s Snowy Morning Bakery QR 원고 교체 제출(Updates in review) · 다음 2027-01-03: 유아 4번 Beep, Honk, Zoom! + 아동 8권 Sunny’s Little Garden Picnic · 이후 매주 같은 방식으로 유아 5·6·7번 + 아동 9~20권 · Cozy Greenhouse & Plant Shop Vol.1~3 · Baby Zoo Friends Vol.1~3 (2027-03-14 이후 대기열) · Cozy Farm & Barnyard Friends Vol.1~3 (2027-04월 이후 대기열) · Cozy Train Station & Winter Express Vol.1~3 (2027-04월 이후 대기열) · Baby's Bath Time & Bedtime Vol.1~3 (2027-05월 이후 대기열) · Cozy Toy Workshop Vol.1~3 (2027-05월 이후 대기열, KDP 46~48번) · Cozy Art Studio & Craft Room Vol.1~3 (2027-05월 이후 대기열, KDP 49~51번) · 12/20 완료 — Cozy Cats & Dogs Daily Life Vol.1(In review)·Vol.2(Live, ASIN B0HWZNW92Z)(ISBN 979-8-15-439161-7 / 979-8-15-441611-2) · 다음 12/27(일): Cozy Cats & Dogs Vol.3 + 빵집·디저트가게 Vol.1 · Baby Garden & Backyard Friends Vol.1~3 (2027-05월 이후 대기열, KDP 52~54번) · Magic Circus & Carnival Parade Vol.1~3 (KDP 등록 대기열 추가 예정 · 4비트 업로드본 준비됨) · The Cozy Village Library Vol.1~3 (KDP 등록 대기열 추가 예정 · 1비트 업로드본 준비됨) · 12/23 격주 4권 대기열 보충(© 2027): 아동 21·22권 The Lighthouse Kitten’s Bedtime Light·The Sleepy Sloth’s Bedtime Song + 유아 6·7권 One, Two, Three, Hop!·Round, Square, Star! · Baby's First Winter Vol.1~3 (KDP 등록 대기열 추가 예정 · 94p 9.30~10.35MB 원본 그대로 업로드 가능) · Little Pirates & Treasure Island Vol.1~3 (KDP 등록 대기열 추가 예정 · 94p 4비트 업로드본 10.5~11.0MB 사용) · 12/27 완료 — Cozy Cats & Dogs Vol.3 In review(ISBN 979-8-15-718632-6) · The Cozy Bakery & Dessert Shop Vol.1 In review(ISBN 979-8-15-719245-7, 신규 시리즈 the cozy bakery & dessert shop #01) · Cats&Dogs Vol.1 Live(ASIN B0HX7XB2QL) · 다음 2027-01-03(일) 컬러링북: 빵집 Vol.2 + 빵집 Vol.3(판권 © 2027 재생성 필요) · Cozy Ice Skating Village Vol.1~3 (KDP 등록 대기열 추가 예정 · 94p 1비트 업로드본 7.2~7.8MB 사용 · 12/28 공개분은 판권 © 2026 → 2027 등록 시 © 2027 재생성 필요)",
   "pinterest_clicks_24h": 0,
-  "pinterest_impressions_24h": 191,
+  "pinterest_impressions_24h": 185,
   "storybooks_in_review": 2,
   "storybooks_live": 8,
   "storybooks_total": 29,
   "storybooks_waiting": 19
  },
  "youtube": {
-  "as_of": "2027-01-01 14:09 KST",
+  "as_of": "2027-01-01 15:09 KST",
   "brands": {
    "count": 10,
    "handle_note": "자취방 꿀템창고 · 주방살림 픽 · 데일리 테크픽 · 오늘의 로켓특가 · 파우치 찐템노트 · 가벼운 한입 연구소 · 작은방 무드연구소 · 5분 자취레시피 · 책상 위 소확행 · 시즌별 선물창고",
@@ -5212,14 +5212,14 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "제이 : 로그(2027-01-01 14:04 KST Studio, 지난 28일 12.03~12.30): 구독자 1 · 28일 조회 0 · 시청 0.0h · 고급 합계 노출·CTR '—' · 48h 데이터 불충분 · 콘텐츠 없음 · 수익 창출 '수익 창출 시작하기'(구독자 1·업로드 0·유효 시청 0h·Shorts 0회) · 누적 조회수·예상 수익 화면에 없음",
+     "note": "제이 : 로그(2027-01-01 15:05 KST Studio, 지난 28일 12.03~12.30): 구독자 1 · 28일 조회 0 · 시청 0.0h · 콘텐츠 없음 · 분석 '데이터 불충분' · 노출·CTR·48h·수익 창출 화면에 없음",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 1,
      "views_28d": 0,
      "views_48h": 0,
      "views_total": 0,
-     "watch_hours": 0.0
+     "watch_hours": 0
     },
     "name": "제이 : 로그",
     "residence": "대한민국",
@@ -5265,7 +5265,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "작은방 무드연구소(2027-01-01 14:04 KST Studio 고급 모드, 지난 28일 12.03~12.30): 구독자 1 · 조회 260 · 시청 6.1h · 노출 3,895·CTR 2.6% · 48h 카드 밤 비행기 9회·국악 4회·빗소리 2회 · 최신 빗소리 ASMR 2회·평균 시청 0:11·2026-12-30 공개 · 28일 인기 1위 사극풍 국악 92회 · 예상 수익 화면에 없음",
+     "note": "작은방 무드연구소(2027-01-01 15:05 KST Studio 고급 모드, 지난 28일 12.03~12.30): 구독자 1 · 조회 260 · 시청 6.1h · 노출 3,895·CTR 2.6% · 48h 카드 밤 비행기 9회·국악 4회·빗소리 2회 · 최신 빗소리 ASMR 2회·평균 시청 0:11·CTR 5%·게시 후 1일 17시간 · 28일 인기 1위 사극풍 국악 92회 · 예상 수익 화면에 없음",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 1,
@@ -5610,7 +5610,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "J STUDIO Stories(2027-01-01 14:04 KST Studio 고급 모드, 지난 28일 12.03~12.30): 구독자 1 · 조회 58 · 시청 1.0h · 노출 2,027·CTR 2.0% · 48h 데이터 불충분 · 최신 동영상 Milo & Coco's Cozy Day 0회(2027-01-01 09:30 공개·게시 후 4시간 33분) · 28일 인기 1위 Pippin's 44회 · 예상 수익 화면에 없음",
+     "note": "J STUDIO Stories(2027-01-01 15:05 KST Studio 고급 모드, 지난 28일 12.03~12.30): 구독자 1 · 조회 58 · 시청 1.0h · 노출 2,027·CTR 2.0% · 48h 미확인 · 최신 동영상 Milo & Coco's Cozy Day 0회(게시 후 5시간 32분·CTR 0%) · 28일 인기 1위 Pippin's 44회 · 예상 수익 화면에 없음",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 1,
@@ -5619,7 +5619,7 @@
      "views_partial": true,
      "views_total": 59,
      "views_total_note": "전체 기간 카드가 화면에 없어 28일 조회수를 하한으로 씀",
-     "watch_hours": 1.0
+     "watch_hours": 1
     },
     "name": "J STUDIO Stories",
     "playlists": [
@@ -5903,7 +5903,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "오늘의 로켓특가(2027-01-01 14:04 KST Studio 고급 모드, 지난 28일 12.03~12.30): 구독자 0 · 조회 1,297(요약 1.3천) · 시청 1.9h · 노출 270·CTR 2.2% · 48h 카드 새해 욕실 5회·연말 홈파티 5회·12/12 자취 장보기 2회 · 최신 Shorts 1/1 새해 욕실 리프레시 5종 5회·평균 조회율 1,791.2%·좋아요 0 · 28일 인기 1위 주방특가 5종 397회",
+     "note": "오늘의 로켓특가(2027-01-01 15:05 KST Studio 고급 모드, 지난 28일 12.03~12.30): 구독자 0 · 조회 1,297(요약 1.3천) · 시청 1.9h · 노출 270·CTR 2.2% · 48h 카드 새해 욕실 5회·연말 홈파티 5회·12/12 자취 장보기 2회 · 최신 Shorts 1/1 새해 욕실 리프레시 5종 5회·평균 조회율 1,791.2%·좋아요 0·게시 후 7시간 18분 · 28일 인기 1위 주방특가 5종 397회 · 수익 창출 다음 목표",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -6258,7 +6258,7 @@
       "subscribers_required": 1000,
       "watch_hours_required": 4000
      },
-     "note": "주방살림 픽(2027-01-01 14:04 KST Studio 고급 모드, 지난 28일 12.03~12.30): 구독자 0 · 조회 3,663(요약 3.7천) · 시청 5.8h · 노출 810·CTR 2.6% · 48h 카드 주방 매트 36회·하부장 5회·주방세제 4회 · 최신 주방 매트 4종 Shorts 대시보드 실적 카드 36회(35→)·평균 조회율 70.5%·좋아요 0 · 28일 인기 1위 밀폐용기 추천 5종 1,190회 · 누적·예상 수익 화면에 없음",
+     "note": "주방살림 픽(2027-01-01 15:05 KST Studio 고급 모드, 지난 28일 12.03~12.30): 구독자 0 · 조회 3,663(요약 3.7천) · 시청 5.8h · 노출 810·CTR 2.6% · 48h 카드 주방 매트 36회·하부장 5회·주방세제 4회 · 최신 주방 매트 4종 대시보드 실적 카드 36회·평균 조회율 70.5%·좋아요 0·게시 후 20시간 34분 · 28일 인기 1위 밀폐용기 추천 5종 1,190회 · 누적·예상 수익 화면에 없음",
      "revenue_krw": 0,
      "revenue_usd": 0,
      "subscribers": 0,
@@ -6498,7 +6498,7 @@
       "views": 396
      },
      {
-      "avg_view_pct": 148.0,
+      "avg_view_pct": 148,
       "date": "2026-12-26",
       "likes": 0,
       "note": "2026-12-31 08:13 KST Studio 콘텐츠 목록 94회",
